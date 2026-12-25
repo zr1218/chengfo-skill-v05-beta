@@ -588,6 +588,31 @@ class GeneratedTruthTableTests(unittest.TestCase):
         self.assertEqual(counts.get("modules_total"), 12, "modules_total")
         self.assertEqual(counts.get("modules_accepted_complete"), 0)
 
+    def test_new_limited_drafts_do_not_repeat_old_blocked_fields(self):
+        truth = _load_generated("v05-project-truth-table.json")
+        rows = {m["module_id"]: m for m in truth.get("modules", [])}
+        self.assertEqual(len(rows), 12)
+        for mid in ("T1-L2", "T1-L3", "T2-L2", "T2-L3"):
+            row = rows[mid]
+            self.assertEqual(row["deliverable_state"], "limited_internal_draft_not_for_learners", mid)
+            self.assertIsNone(row.get("blocked_source_reason"),
+                              f"{mid}: a current limited draft must not carry the old no-draft blocker")
+            self.assertEqual(row["dimensions"]["sources"], "limited_internal_source_drafts", mid)
+            self.assertEqual(row["dimensions"]["course"], "limited_internal_draft_not_for_learners", mid)
+            self.assertFalse(any("尚未形成本模块课程草稿" in b for b in row.get("blockers", [])), mid)
+            self.assertTrue(row["source_registry_context"].get("open_requests"),
+                            f"{mid}: original M4-4 source request must remain visible")
+        still_blocked = {mid for mid, row in rows.items() if row.get("blocked_source_reason")}
+        self.assertEqual(still_blocked, {"T3-L2", "T3-L3", "T4-L3"})
+        self.assertEqual(sum(1 for r in rows.values() if r["acceptance_status"] == "accepted"), 0)
+        tracker = _load_generated("oneshot-module-tracker.json")
+        trows = {r["module_id"]: r for r in tracker.get("rows", [])}
+        for mid in ("T1-L2", "T1-L3", "T2-L2", "T2-L3"):
+            self.assertEqual(trows[mid]["current_local_state"], "limited_internal_draft_not_for_learners", mid)
+            self.assertIsNone(trows[mid].get("blocked_source_reason"), mid)
+        self.assertEqual({mid for mid, r in trows.items() if r.get("blocked_source_reason")},
+                         {"T3-L2", "T3-L3", "T4-L3"})
+
     def test_generated_truth_table_release_blocked_and_not_complete(self):
         truth = _load_generated("v05-project-truth-table.json")
         self.assertEqual(self._decision(truth), "blocked", "release decision must stay blocked")

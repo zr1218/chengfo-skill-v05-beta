@@ -132,6 +132,24 @@ def build_v05(workspace, root=None, prior=None):
                                      "expert_review_received": False, "real_learning_evaluation": False},
                 "v05_note": "作者依据已定位原典新增的有限内部草稿；只新增内容，不继承任何外部验收。",
             })
+            # The predecessor 0.4 snapshot marked these modules as having no
+            # course draft at all.  Once the witness-backed limited draft is
+            # added above, the current 0.5 row must stop repeating that old
+            # blocker in its derived dimensions and blocker list.  Keep the
+            # original M4-4 source-request context verbatim: an existing draft
+            # does not mean the open request was closed, cleared or reviewed.
+            dims = dict(row.get("dimensions", {}))
+            dims["sources"] = "limited_internal_source_drafts"
+            dims["course"] = "limited_internal_draft_not_for_learners"
+            row["dimensions"] = dims
+            row["blocked_source_reason"] = None
+            blockers = ["有限内部草案；缺真实专家签署、清权、模型/人工评测与真实学习证据。"]
+            uncovered_goals = row.get("source_registry_context", {}).get("uncovered_framework_objectives") or []
+            if uncovered_goals:
+                blockers.append("框架中尚未被作者课程覆盖的目标：" + "；".join(uncovered_goals) + "。")
+            if row.get("source_registry_context", {}).get("open_requests"):
+                blockers.append("M4-4 原来源请求仍登记为开放或未核实；本稿仅基于本包已归档见证，不表示来源请求关闭、项目清权、专家认可或验收。")
+            row["blockers"] = blockers
         else:
             row["v05_note"] = "沿用先前候选的本地状态；本轮未对其课程或原典作新的专家验收。"
         rows.append(row)

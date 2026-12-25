@@ -4,7 +4,7 @@
   "ok": true,
   "status": "passed",
   "command": "python3 -m unittest discover -s tests -p test_*.py -v",
-  "tests_run": 56,
+  "tests_run": 57,
   "cases": [
     {
       "test": "test_acceptance_has_seven_views_and_no_passes",
@@ -223,6 +223,11 @@
     },
     {
       "test": "test_generated_truth_table_release_blocked_and_not_complete",
+      "module": "test_v05_deepening.GeneratedTruthTableTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_new_limited_drafts_do_not_repeat_old_blocked_fields",
       "module": "test_v05_deepening.GeneratedTruthTableTests",
       "result": "ok"
     },

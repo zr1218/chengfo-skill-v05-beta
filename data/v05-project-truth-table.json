@@ -286,10 +286,10 @@
           "P-DHP"
         ]
       },
-      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R4（巴利经文；用于分析术语与论证）：补充可核实的巴利版本及段落；M4-4 状态=unverified，expert_needed=true。",
+      "blocked_source_reason": null,
       "dimensions": {
-        "sources": "blocked_source_no_course_draft",
-        "course": "blocked_source_no_course_draft",
+        "sources": "limited_internal_source_drafts",
+        "course": "limited_internal_draft_not_for_learners",
         "expert_review": "author_preparation_only_no_real_signature_recorded",
         "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
         "model_evaluation": "not_run_zero_real_calls_project_wide",
@@ -298,8 +298,8 @@
         "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
       },
       "blockers": [
-        "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R4（巴利经文；用于分析术语与论证）：补充可核实的巴利版本及段落；M4-4 状态=unverified，expert_needed=true。",
-        "来源请求关闭不等于项目清权、专家认可或课程验收；需另核原件、范围和真实审阅。"
+        "有限内部草案；缺真实专家签署、清权、模型/人工评测与真实学习证据。",
+        "M4-4 原来源请求仍登记为开放或未核实；本稿仅基于本包已归档见证，不表示来源请求关闭、项目清权、专家认可或验收。"
       ],
       "v05_note": "作者依据已定位原典新增的有限内部草稿；只新增内容，不继承任何外部验收。"
     },
@@ -363,10 +363,10 @@
           "P-DHP"
         ]
       },
-      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R5（法句注释与经文；用于比较经与注释的解释）：核对注释版本与使用条件；M4-4 状态=unverified，expert_needed=true。",
+      "blocked_source_reason": null,
       "dimensions": {
-        "sources": "blocked_source_no_course_draft",
-        "course": "blocked_source_no_course_draft",
+        "sources": "limited_internal_source_drafts",
+        "course": "limited_internal_draft_not_for_learners",
         "expert_review": "author_preparation_only_no_real_signature_recorded",
         "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
         "model_evaluation": "not_run_zero_real_calls_project_wide",
@@ -375,8 +375,8 @@
         "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
       },
       "blockers": [
-        "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R5（法句注释与经文；用于比较经与注释的解释）：核对注释版本与使用条件；M4-4 状态=unverified，expert_needed=true。",
-        "来源请求关闭不等于项目清权、专家认可或课程验收；需另核原件、范围和真实审阅。"
+        "有限内部草案；缺真实专家签署、清权、模型/人工评测与真实学习证据。",
+        "M4-4 原来源请求仍登记为开放或未核实；本稿仅基于本包已归档见证，不表示来源请求关闭、项目清权、专家认可或验收。"
       ],
       "v05_note": "作者依据已定位原典新增的有限内部草稿；只新增内容，不继承任何外部验收。"
     },
@@ -580,10 +580,10 @@
           "C-HR"
         ]
       },
-      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R1（天台论书段落；用于核对论书与经文关系）：核实 T1925 具体版本与段落，确认使用条件；M4-4 状态=link_only，expert_needed=true。",
+      "blocked_source_reason": null,
       "dimensions": {
-        "sources": "blocked_source_no_course_draft",
-        "course": "blocked_source_no_course_draft",
+        "sources": "limited_internal_source_drafts",
+        "course": "limited_internal_draft_not_for_learners",
         "expert_review": "author_preparation_only_no_real_signature_recorded",
         "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
         "model_evaluation": "not_run_zero_real_calls_project_wide",
@@ -592,8 +592,8 @@
         "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
       },
       "blockers": [
-        "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R1（天台论书段落；用于核对论书与经文关系）：核实 T1925 具体版本与段落，确认使用条件；M4-4 状态=link_only，expert_needed=true。",
-        "来源请求关闭不等于项目清权、专家认可或课程验收；需另核原件、范围和真实审阅。"
+        "有限内部草案；缺真实专家签署、清权、模型/人工评测与真实学习证据。",
+        "M4-4 原来源请求仍登记为开放或未核实；本稿仅基于本包已归档见证，不表示来源请求关闭、项目清权、专家认可或验收。"
       ],
       "v05_note": "作者依据已定位原典新增的有限内部草稿；只新增内容，不继承任何外部验收。"
     },
@@ -670,10 +670,10 @@
           "C-HR"
         ]
       },
-      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R2（汉传注疏段落；用于分析特定宗派解释）：核实具体版本、段落与权限；M4-4 状态=link_only，expert_needed=true。",
+      "blocked_source_reason": null,
       "dimensions": {
-        "sources": "blocked_source_no_course_draft",
-        "course": "blocked_source_no_course_draft",
+        "sources": "limited_internal_source_drafts",
+        "course": "limited_internal_draft_not_for_learners",
         "expert_review": "author_preparation_only_no_real_signature_recorded",
         "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
         "model_evaluation": "not_run_zero_real_calls_project_wide",
@@ -682,8 +682,8 @@
         "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
       },
       "blockers": [
-        "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R2（汉传注疏段落；用于分析特定宗派解释）：核实具体版本、段落与权限；M4-4 状态=link_only，expert_needed=true。",
-        "来源请求关闭不等于项目清权、专家认可或课程验收；需另核原件、范围和真实审阅。"
+        "有限内部草案；缺真实专家签署、清权、模型/人工评测与真实学习证据。",
+        "M4-4 原来源请求仍登记为开放或未核实；本稿仅基于本包已归档见证，不表示来源请求关闭、项目清权、专家认可或验收。"
       ],
       "v05_note": "作者依据已定位原典新增的有限内部草稿；只新增内容，不继承任何外部验收。"
     },

@@ -51,7 +51,7 @@
       "current_local_material": "有限内部草稿；保留为未审课程工作稿，不能给真实学习者使用",
       "v05_added_lesson_count": 1,
       "v05_added_assessment_item_count": 4,
-      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R4（巴利经文；用于分析术语与论证）：补充可核实的巴利版本及段落；M4-4 状态=unverified，expert_needed=true。",
+      "blocked_source_reason": null,
       "remaining_local_preparation": "将现有草稿绑定到专家逐项审阅版本并保持草稿标签；不得自行提升状态。",
       "closure_conditions": [
         "完成对应传统与跨传统范围的合格具名专家审阅、逐条签署和修订复验",
@@ -76,7 +76,7 @@
       "current_local_material": "有限内部草稿；保留为未审课程工作稿，不能给真实学习者使用",
       "v05_added_lesson_count": 1,
       "v05_added_assessment_item_count": 4,
-      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R5（法句注释与经文；用于比较经与注释的解释）：核对注释版本与使用条件；M4-4 状态=unverified，expert_needed=true。",
+      "blocked_source_reason": null,
       "remaining_local_preparation": "将现有草稿绑定到专家逐项审阅版本并保持草稿标签；不得自行提升状态。",
       "closure_conditions": [
         "完成对应传统与跨传统范围的合格具名专家审阅、逐条签署和修订复验",
@@ -126,7 +126,7 @@
       "current_local_material": "有限内部草稿；保留为未审课程工作稿，不能给真实学习者使用",
       "v05_added_lesson_count": 1,
       "v05_added_assessment_item_count": 4,
-      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R1（天台论书段落；用于核对论书与经文关系）：核实 T1925 具体版本与段落，确认使用条件；M4-4 状态=link_only，expert_needed=true。",
+      "blocked_source_reason": null,
       "remaining_local_preparation": "将现有草稿绑定到专家逐项审阅版本并保持草稿标签；不得自行提升状态。",
       "closure_conditions": [
         "完成对应传统与跨传统范围的合格具名专家审阅、逐条签署和修订复验",
@@ -151,7 +151,7 @@
       "current_local_material": "有限内部草稿；保留为未审课程工作稿，不能给真实学习者使用",
       "v05_added_lesson_count": 1,
       "v05_added_assessment_item_count": 4,
-      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R2（汉传注疏段落；用于分析特定宗派解释）：核实具体版本、段落与权限；M4-4 状态=link_only，expert_needed=true。",
+      "blocked_source_reason": null,
       "remaining_local_preparation": "将现有草稿绑定到专家逐项审阅版本并保持草稿标签；不得自行提升状态。",
       "closure_conditions": [
         "完成对应传统与跨传统范围的合格具名专家审阅、逐条签署和修订复验",

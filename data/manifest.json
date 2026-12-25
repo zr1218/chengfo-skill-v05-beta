@@ -13,23 +13,23 @@
     "archive and extracted copies"
   ],
   "file_count": 131,
-  "total_bytes": 3287463,
-  "entries_sha256": "8a9f640d57eece3c0d36b218dcadf064882c5b5db7e585b5daf1d17c17521593",
+  "total_bytes": 3290222,
+  "entries_sha256": "390ca5ddd6775565b0f3958303277f0a1f2cef9b6e2f6fe4c863765bd28d3643",
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 12200,
-      "sha256": "1d6aa19f6fdb1be031708d29f5202ca35f35a102226cbd84b93cbd51c01495b6"
+      "bytes": 14510,
+      "sha256": "e10252d545f67d406aad7f3c1217a3975e6d0c9f9997d23ad798f66b6bb03d93"
     },
     {
       "path": "PUBLIC-BETA-RELEASE.md",
-      "bytes": 8338,
-      "sha256": "a28aacc0f9e902f602c79b7d91cbb51e045d733343e378b09b036fd658d88b2d"
+      "bytes": 8714,
+      "sha256": "643a114404bf7652cc4633aa5998ec34f8a321ba24ee01e94fd4390ded788b84"
     },
     {
       "path": "README.md",
-      "bytes": 10110,
-      "sha256": "51bb6cac2fc472b6c65ff4492971b8d39bcd041d5ac6e613b6e946aade6de67b"
+      "bytes": 10429,
+      "sha256": "775486778551d0649393655bc1d6ab57d5fb1439bd00df4fd64bfacb3eb172f1"
     },
     {
       "path": "chengfo.py",
@@ -149,7 +149,7 @@
     {
       "path": "data/local-completion-module-review.json",
       "bytes": 12513,
-      "sha256": "8a9e715081f1048fbd751aa5d7ec8d4f6856b74d56d06abf80530b01ae0db80b"
+      "sha256": "cf1c895ae985d619f99fa463bb68c42e8160c15edc69324dd409e67fc727135a"
     },
     {
       "path": "data/local-completion-summary.json",
@@ -183,8 +183,8 @@
     },
     {
       "path": "data/oneshot-module-tracker.json",
-      "bytes": 17905,
-      "sha256": "6d200e4f3608604108ad5a6dfd898a87c629f42fe5fcc018295e70447b9ec6a4"
+      "bytes": 16820,
+      "sha256": "54681edd58f60ad6110ce7f4d8aa3249afd9b1b81cd21b16638ed3d60a9f3bcd"
     },
     {
       "path": "data/oneshot-owner-action-pack.json",
@@ -353,8 +353,8 @@
     },
     {
       "path": "data/v05-project-truth-table.json",
-      "bytes": 63709,
-      "sha256": "13430dae0210d86f27ac60a345f348dbdfe3950378daa14622246946a43d5fd2"
+      "bytes": 62143,
+      "sha256": "63ae66578d946ebbd29043ca96e3143054de125f55e4f8cb677bc92c4c55a5e1"
     },
     {
       "path": "data/version-ledger.json",
@@ -393,8 +393,8 @@
     },
     {
       "path": "docs/MODULE-CLOSURE-TRACKER.md",
-      "bytes": 9430,
-      "sha256": "e88f6c78d191b82ba421b263d8bbf0c2ea71e9688b055eb57b7aadf4789624e9"
+      "bytes": 8349,
+      "sha256": "7894a14f1e759f854d64851a44d4974b7d258cc818e3b2384e848cc8362197c9"
     },
     {
       "path": "docs/OWNER-ACTION-PACK.md",
@@ -538,8 +538,8 @@
     },
     {
       "path": "docs/local-completion/modules/T1-L2.md",
-      "bytes": 80461,
-      "sha256": "46a2634136fbc743a70a4652c5889f1495540f07b26f70807ec82c352a560449"
+      "bytes": 80630,
+      "sha256": "a7af4f39b353eb442e276b9c0300e1c51bb9711dd0242bba1c8129162895a624"
     },
     {
       "path": "docs/local-completion/modules/T1-L3.md",
@@ -638,8 +638,8 @@
     },
     {
       "path": "scripts/v05.py",
-      "bytes": 17056,
-      "sha256": "2bc1e3bf2ff3fa2425a91cb51c677bd6d5b484fd0a25165de97f8e1b5db5b0d6"
+      "bytes": 18493,
+      "sha256": "e45f79e23812ebfe2dd4f42fa663ad6940c3b69d082370b7705000ec6fe94c05"
     },
     {
       "path": "scripts/v05_course.py",
@@ -668,8 +668,8 @@
     },
     {
       "path": "tests/test_v05_deepening.py",
-      "bytes": 31131,
-      "sha256": "5ef616dce73e0a4020723e88febad61a9bfc0e0aa65ea4c67cf857b40010c8e9"
+      "bytes": 33011,
+      "sha256": "5d317e4aefa3ad78491c85250ce59cf35a4d3e60c63b3f809d44cc79f22066e8"
     }
   ],
   "issues": []

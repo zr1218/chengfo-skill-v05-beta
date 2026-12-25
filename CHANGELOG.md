@@ -1,5 +1,12 @@
 # 变更记录
 
+## 2026-12-25 — 派生状态口径修复（v0.5.0-beta.4）
+
+- **修正四项 V0.5 新增草稿在派生记录中的旧阻断残留。** `scripts/v05.py` 生成当前 `data/v05-project-truth-table.json` 时，T1-L2、T1-L3、T2-L2、T2-L3 已由作者有限内部草稿覆盖，却仍继承 0.4 快照的 `blocked_source_reason`、`blockers` 首句与 `dimensions.sources/course=blocked_source_no_course_draft`。现对该四项清除陈旧的“尚未形成课程草稿”理由、把来源/课程维度改为 `limited_internal_source_drafts` / `limited_internal_draft_not_for_learners`，并保留有限草案与未覆盖目标等真实阻断说明；重生成后 `data/oneshot-module-tracker.json` 的对应空旧理由也同步消失。原 M4-4 开放来源请求（R1、R2、R4、R5）仍在 `source_registry_context` 中保留为开放或未核实，不等于关闭、清权或专家认可。
+- **旧快照不改写。** `data/project-truth-table.json` 与 `data/module-integration-matrix.json` 继续作为 0.4 历史快照（5 草稿／7 阻断），不作为当前计数；当前口径仍为 9 个有限内部草稿、3 个 `blocked_source`（T3-L2、T3-L3、T4-L3）、10 个草稿单元、37 个作者列出目标、0 个验收。`docs/local-completion/modules/T1-L2.md` 的 7.2 记录限制说明已同步为“当前记录与历史快照的区分”。
+- **回归测试。** `tests/test_v05_deepening.py` 新增断言：四项新草稿的 `blocked_source_reason` 为空、来源/课程维度正确、blockers 不再声称没有草稿、原始开放请求仍可见；仅 T3-L2、T3-L3、T4-L3 保留 `blocked_source_reason`；`oneshot-module-tracker.json` 与当前真相表一致；验收完成仍为 0。重新执行 `python3 chengfo.py all --workspace /Users/ray/Documents`，57 项测试、验证、旧只读基线与干净解压复测通过。
+- 本轮只修记录一致性与测试，**不增删课程内容、不新增来源证据、不改变真实世界门槛**：真实专家签署、项目清权、真实模型运行、独立人工语义评分、真实用户活动仍为 0；正式 V0.5 继续 `blocked`、`v05_complete=false`，公开实验版仅供免费试读与反馈。ZIP 字节数与 SHA-256 以包外 `results/archive-build-report.json` 及该预发布 Release 说明为准。
+
 ## 2026-12-25 — 公开试读入口修复（v0.5.0-beta.3）
 
 - **修复公开文档断链。** 把根目录 `PUBLIC-BETA-RELEASE.md` 纳入随包发布的静态文件与 manifest，使 README、`docs/local-completion/LOCAL-COMPLETION-ENGINEERING.md` 与 `results/closeout-report.md` 中指向它的链接在公开仓库和 ZIP 解压后都能解析；清理统一审计生成文本中对不存在的 `docs/V05-SOURCE-AUDIT.md` 的引用，改为指向已并入的统一审计。
