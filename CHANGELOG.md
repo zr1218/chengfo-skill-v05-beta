@@ -1,5 +1,11 @@
 # 变更记录
 
+## 2026-12-25 — 有限草稿正文状态口径同步（v0.5.0-beta.5）
+
+- **同步四份 V0.5 有限草稿正文中的状态说明。** beta.4 修复了 `data/v05-project-truth-table.json` 与 `oneshot-module-tracker.json` 的派生阻断残留，但 `docs/local-completion/modules/T1-L2.md` 第 1 节仍称当前真相表写 `blocked_source_no_course_draft`；T1-L3、T2-L2、T2-L3 也仍有“当前 `blocked_source_reason` 仍称尚未成稿”的正文表述。本版将四份正文的当前状态说明对齐为有限内部草稿口径，并明确区分：0.4 `project-truth-table.json`、`module-integration-matrix.json` 与旧 M4 绑定的 `expert-review-dossiers.json` 卷宗是滞后历史快照，不代表当前没有草稿，也不构成清权、专家审阅或验收。
+- **保留真实的开放来源请求，不改写历史。** T1-L2 的 R4、T1-L3 的 R5、T2-L2 的 R1、T2-L3 的 R2 仍留在各自 `source_registry_context` 的开放/未核实记录中；0.4 真值表、旧矩阵与旧卷宗未改。`tests/test_v05_deepening.py` 新增正文回归断言，防止四份草稿再次把旧阻断字段描述为“当前”；测试由 57 项增至 58 项。重新执行 `python3 chengfo.py all --workspace /Users/ray/Documents`，58 项测试、验证、只读基线与干净解压复测通过。
+- 本版只同步正文记录说明和回归测试，**不增删课程内容、来源证据或练习，不改变任何真实世界门槛**：真实专家签署、项目清权、真实模型运行、独立人工语义评分、真实用户活动仍为 0；正式 V0.5 继续 `blocked`、`v05_complete=false`，公开实验版仍仅供免费、未审定试读与反馈。ZIP 字节数与 SHA-256 以包外 `results/archive-build-report.json` 与该预发布 Release 说明为准。
+
 ## 2026-12-25 — 派生状态口径修复（v0.5.0-beta.4）
 
 - **修正四项 V0.5 新增草稿在派生记录中的旧阻断残留。** `scripts/v05.py` 生成当前 `data/v05-project-truth-table.json` 时，T1-L2、T1-L3、T2-L2、T2-L3 已由作者有限内部草稿覆盖，却仍继承 0.4 快照的 `blocked_source_reason`、`blockers` 首句与 `dimensions.sources/course=blocked_source_no_course_draft`。现对该四项清除陈旧的“尚未形成课程草稿”理由、把来源/课程维度改为 `limited_internal_source_drafts` / `limited_internal_draft_not_for_learners`，并保留有限草案与未覆盖目标等真实阻断说明；重生成后 `data/oneshot-module-tracker.json` 的对应空旧理由也同步消失。原 M4-4 开放来源请求（R1、R2、R4、R5）仍在 `source_registry_context` 中保留为开放或未核实，不等于关闭、清权或专家认可。

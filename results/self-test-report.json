@@ -4,7 +4,7 @@
   "ok": true,
   "status": "passed",
   "command": "python3 -m unittest discover -s tests -p test_*.py -v",
-  "tests_run": 57,
+  "tests_run": 58,
   "cases": [
     {
       "test": "test_acceptance_has_seven_views_and_no_passes",

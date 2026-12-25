@@ -613,6 +613,36 @@ class GeneratedTruthTableTests(unittest.TestCase):
         self.assertEqual({mid for mid, r in trows.items() if r.get("blocked_source_reason")},
                          {"T3-L2", "T3-L3", "T4-L3"})
 
+    def test_limited_draft_docs_do_not_claim_old_current_blocked_fields(self):
+        """The four finite-draft docs must match the aligned derived records.
+
+        Historical 0.4 snapshots may still be described as historical, but the
+        current-state sections must not tell reviewers that the truth table
+        still contains the old no-draft blocker.
+        """
+        forbidden = {
+            "T1-L2": ["需要在审阅时指出的记录不一致",
+                      "仍写 `blocked_source_no_course_draft`",
+                      "`blocked_source_reason` 仍称“尚未形成本模块课程草稿”"],
+            "T1-L3": ["其 `blocked_source_reason` 仍写“尚未形成本模块课程草稿",
+                      "truth table 旧 `blocked_source_reason`"],
+            "T2-L2": ["另一方面仍保留较早的 `blocked_source_reason`",
+                      "旧字段仍写“尚未形成课程草稿 / blocked_source_no_course_draft”"],
+            "T2-L3": ["`blocked_source_reason` 仍写“尚未形成本模块课程草稿",
+                      "`dimensions.sources` 为 `blocked_source_no_course_draft`"],
+        }
+        for mid, needles in forbidden.items():
+            text = (ROOT / "docs" / "local-completion" / "modules" / f"{mid}.md").read_text(encoding="utf-8")
+            for needle in needles:
+                self.assertNotIn(needle, text, f"{mid}: stale current-state wording: {needle}")
+            self.assertIn("当前记录与历史快照的区分" if mid in ("T1-L2", "T1-L3") else "旧口径残留说明", text, mid)
+        # R4/R5/R1/R2 and all real-world gates must still be recorded as open.
+        truth = _load_generated("v05-project-truth-table.json")
+        rows = {m["module_id"]: m for m in truth.get("modules", [])}
+        for mid in ("T1-L2", "T1-L3", "T2-L2", "T2-L3"):
+            self.assertTrue(rows[mid]["source_registry_context"].get("open_requests"), mid)
+            self.assertFalse(rows[mid].get("acceptance_status") == "accepted", mid)
+
     def test_generated_truth_table_release_blocked_and_not_complete(self):
         truth = _load_generated("v05-project-truth-table.json")
         self.assertEqual(self._decision(truth), "blocked", "release decision must stay blocked")

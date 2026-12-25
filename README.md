@@ -8,7 +8,8 @@
 
 - **公开仓库：** <https://github.com/zr1218/chengfo-skill-v05-beta>（公开；Issues 与 Discussions 已启用）。
 - **已发布预发布（标签与资产各自封存，旧版本不移动、不改写）：**
-  - **最新维护版 [`v0.5.0-beta.4`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.4)**（当前包）：修正四项 V0.5 有限草稿在派生真相表与模块跟踪表中的旧 `blocked_source` 阻断残留；不改变 9 草稿／3 缺源／0 验收或任何真实世界门槛，课程内容与来源证据未增删。ZIP 字节数与 SHA-256 以该 Release 页及包外 `results/archive-build-report.json` 为准。
+  - **最新维护版 [`v0.5.0-beta.5`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.5)**（当前包）：同步 T1-L2、T1-L3、T2-L2、T2-L3 四份草稿正文中的状态说明，区分当前派生记录与 0.4/旧 M4 历史快照；保留 R1/R2/R4/R5 为开放未核实，不改变 9 草稿／3 缺源／0 验收或任何真实世界门槛，课程内容、来源证据与练习未增删。ZIP 字节数与 SHA-256 以该 Release 页及包外 `results/archive-build-report.json` 为准。
+  - [`v0.5.0-beta.4`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.4)：修正四项 V0.5 有限草稿在派生真相表与模块跟踪表中的旧 `blocked_source` 阻断残留。
   - [`v0.5.0-beta.3`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.3)：修复公开文档断链，补上“社区试读不需要代码/前序包”的说明，并新增无需工作区的 `reader-check` 静态包自检。
   - [`v0.5.0-beta.2`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.2)：更新发布实况与反馈入口，ZIP **1,002,180 字节、135 个成员**，SHA-256 `55845867da1189025ad4876dba6aa6767c69c953f5c00944346a2d9b86747b9f`。
   - [`v0.5.0-beta.1`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.1)：首个冻结资产，ZIP **1,001,009 字节、135 个成员**，SHA-256 `646e39ad5e23b55a3d8c866e4666585dbf750534896eab5fbb8cbaef726b50f4`。

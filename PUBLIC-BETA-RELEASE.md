@@ -9,13 +9,14 @@
 > | [`v0.5.0-beta.1`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.1) | 首个冻结资产，不改写 | 1,001,009 / 135 | `646e39ad5e23b55a3d8c866e4666585dbf750534896eab5fbb8cbaef726b50f4` |
 > | [`v0.5.0-beta.2`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.2) | 发布实况与入口修正 | 1,002,180 / 135 | `55845867da1189025ad4876dba6aa6767c69c953f5c00944346a2d9b86747b9f` |
 > | [`v0.5.0-beta.3`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.3) | 修复公开文档断链；说明社区试读与作者复现的分界；新增无需工作区的 `reader-check` | 以该 Release 页与包外逐版构建报告为准（ZIP 不能自含自身哈希） | 同左 |
-> | [`v0.5.0-beta.4`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.4) | **当前包**：修复四项 V0.5 有限草稿的派生记录旧阻断残留；课程与来源证据未增删，状态仍 9 草稿／3 缺源／0 验收 | 以该 Release 页与包外 `results/archive-build-report.json` 为准（ZIP 不能自含自身哈希） | 同左 |
+> | [`v0.5.0-beta.4`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.4) | 修复四项 V0.5 有限草稿的派生记录旧阻断残留；课程与来源证据未增删，状态仍 9 草稿／3 缺源／0 验收 | 1,016,573 / 136 | `ce40f3ba56d7ddc3dbd8b48ef8a364ef4a41bdc55de7ff4517d99405357c0b2d` |
+> | [`v0.5.0-beta.5`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.5) | **当前包**：同步 T1-L2／T1-L3／T2-L2／T2-L3 正文当前状态说明，与派生记录对齐；0.4 与旧 M4 卷宗仅作历史快照，R1/R2/R4/R5 仍开放未核实 | 以该 Release 页与包外 `results/archive-build-report.json` 为准（ZIP 不能自含自身哈希） | 同左 |
 >
 > beta.1 与 beta.2 的公开附件均曾下载后重算，与本记录一致。下文第 3 节“创建远端、推送、上传”是首次发布的审计记录，已经完成，不再是待办；后续维护使用新标签并保留旧标签与旧资产。离线脚本本身仍不联网、不替用户推送，也不联系任何真人。
 
 ## 1. 授权范围与两个状态
 
-项目所有者于 2026-12-25 明确要求：完成全部作者可做的本地工作，并在 GitHub 公开供社区测试；不把专家预签、项目清权或真实用户试用当作此次上传的阻塞。这授权的是**现有作者材料的免费公开实验版**，不是把作者稿认证为正式课程标准或专业教材。后续 beta.2、beta.3、beta.4 仅做维护修正、入口说明与派生记录一致性修复，同样没有取得任何专家、权利方或真实学习者证据。
+项目所有者于 2026-12-25 明确要求：完成全部作者可做的本地工作，并在 GitHub 公开供社区测试；不把专家预签、项目清权或真实用户试用当作此次上传的阻塞。这授权的是**现有作者材料的免费公开实验版**，不是把作者稿认证为正式课程标准或专业教材。后续 beta.2、beta.3、beta.4、beta.5 仅做维护修正、入口说明、派生记录一致性修复与草稿正文状态口径同步，同样没有取得任何专家、权利方或真实学习者证据。
 
 - **作者侧实验版：** `public-beta-readiness.json` 如为 `public_beta_ready=true`、`decision=ready_for_owner_github_upload`，且 9 份教学稿、3 份缺源简报结构通过，即可供所有者上传。当前是 **12/12、91 道新作者练习、128 条具体问题**；该判定是上传前的作者侧离线构建口径，不代表上线动作尚未发生。
 - **正式课程标准：** `release-decision.json` 继续为 `blocked`，验收完成 0、真实专家签署 0、项目清权 0、真实用户/评分 0。实验版不得改写旧事实或把这几个数字写成已取得。
