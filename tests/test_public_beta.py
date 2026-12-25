@@ -117,6 +117,81 @@ class PublicBetaTests(unittest.TestCase):
         self.assertIn("blocked", release)
         self.assertIn("不是", guide)
 
+    def test_public_markdown_relative_links_resolve(self):
+        import re
+        import urllib.parse
+
+        pattern = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
+        broken = []
+        for md in sorted(ROOT.rglob("*.md")):
+            rel_md = md.relative_to(ROOT)
+            if any(part in {".git", "__pycache__"} for part in rel_md.parts):
+                continue
+            text = md.read_text(encoding="utf-8")
+            # Example URLs inside fenced code blocks are not clickable links.
+            text = re.sub(r"```.*?```", "", text, flags=re.S)
+            for match in pattern.finditer(text):
+                target = match.group(1).strip("<>")
+                if target.startswith(("http://", "https://", "mailto:", "#")):
+                    continue
+                path_part = urllib.parse.unquote(target.split("#", 1)[0])
+                if not path_part:
+                    continue
+                if not (md.parent / path_part).exists():
+                    broken.append(f"{rel_md}: {target}")
+        self.assertEqual(broken, [])
+
+    def test_reader_check_runs_without_author_workspace_or_writes(self):
+        guide = (ROOT / "docs/GITHUB-BETA-TESTER-GUIDE.md").read_text(encoding="utf-8")
+        self.assertIn("reader-check", guide)
+        buf = StringIO()
+        with redirect_stdout(buf):
+            status = chengfo.main(["reader-check"])
+        self.assertEqual(status, 0)
+        result = json.loads(buf.getvalue())
+        self.assertTrue(result["ok"])
+        self.assertFalse(result["requires_workspace"])
+        self.assertFalse(result["writes_files"])
+        self.assertEqual(result["issues"], [])
+        self.assertEqual(result["formal_release"], {
+            "release_decision": "blocked", "v05_complete": False, "release_authorized": False,
+        })
+        self.assertEqual(result["reader_counts"]["modules_accepted_complete"], 0)
+        manifest = load("manifest.json")
+        self.assertEqual(result["manifest"]["entries_checked"], manifest["file_count"])
+        self.assertIn("PUBLIC-BETA-RELEASE.md", {r["path"] for r in manifest["files"]})
+        self.assertEqual(result["manifest"]["manifest_sha256"],
+                         chengfo.common.sha256_file(ROOT / "data" / "manifest.json"))
+
+        # A bogus author workspace must not matter for the community-side check.
+        env = dict(os.environ)
+        env["CHENGFO_WORKSPACE"] = "/nonexistent/chengfo-workspace"
+        before = {p.relative_to(ROOT): p.read_bytes() for p in ROOT.rglob("*") if p.is_file()}
+        proc = subprocess.run(
+            [sys.executable, str(ROOT / "chengfo.py"), "reader-check"],
+            cwd=str(ROOT), env=env, capture_output=True, text=True, check=False,
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertTrue(json.loads(proc.stdout)["ok"])
+        after = {p.relative_to(ROOT): p.read_bytes() for p in ROOT.rglob("*") if p.is_file()}
+        self.assertEqual(before, after)
+
+    def test_reader_check_detects_tampered_static_file(self):
+        import shutil
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as td:
+            dst = Path(td) / "package"
+            shutil.copytree(
+                ROOT, dst,
+                ignore=shutil.ignore_patterns("results", "__pycache__", "*.pyc", ".git", "*.zip", ".DS_Store"),
+            )
+            readme = dst / "README.md"
+            readme.write_text(readme.read_text(encoding="utf-8") + "\nchanged\n", encoding="utf-8")
+            tampered = chengfo.reader_check(dst)
+            self.assertFalse(tampered["ok"])
+            self.assertTrue(any("README.md" in issue for issue in tampered["issues"]))
+
 
 if __name__ == "__main__":
     unittest.main()

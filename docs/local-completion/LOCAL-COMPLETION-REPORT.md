@@ -1,6 +1,6 @@
 # 成佛 Skill V0.5：作者侧本地补齐与 GitHub 公开实验版报告
 
-日期：2026-12-25　作者稿状态：**author_local_supplement_pending_expert_review**。本报告用于项目所有者把材料放到 GitHub 做**免费公开实验测试**，收集社区对可读性、练习、来源与需求的第一手反馈。实验版不是正式验收、不是专业认证教材，也不是对教义、心理疗效或学习效果的保证。
+日期：2026-12-25　作者稿状态：**author_local_supplement_pending_expert_review**。本报告记录作者侧为 GitHub **免费公开实验测试**准备的材料，用于收集社区对可读性、练习、来源与需求的第一手反馈。公开 Beta 已由项目所有者授权上线；实际发布标签、资产与追改记录见根目录 `PUBLIC-BETA-RELEASE.md` 与 GitHub Releases 页。实验版不是正式验收、不是专业认证教材，也不是对教义、心理疗效或学习效果的保证。
 
 **发布范围更新：** 项目所有者已明确要求完成作者可做的本地工作并公开到 GitHub，由社区测试；不把取得专家预签、权利清证或真实用户数据当作此实验版上传的前置。旧 `release-decision.json` 继续记录**正式课程标准**的 blocked；它不阻断这个明确标注、免费、未审定的公开实验版。完整说明见候选根目录 `PUBLIC-BETA-RELEASE.md`。
 
@@ -35,12 +35,12 @@
 - 本地自检问题：无
 - 本地自检核对：文件存在、七个规定章节、状态标签、非验收/非专业审定提示、既有 unit ID 与 objective ID 保留、每条模块练习/专家问题数量、所引用证据 ID 是否属于候选已观察集合、缺源模块不产生课程稿。
 - **结构通过不等于教义正确、文本解释获认可、教学有效、心理测量有效或安全有效。** 新增情境、类比、解释和练习均为“作者教学编写稿”，待具资格专家逐条审阅。没有真实专家签署、权利许可、真实用户学习数据、真实或付费模型调用、真实人工语义评分。
-- **两个状态分开记录：** 正式课程标准仍为 `blocked`（未取得专家、项目权利、真实评测、真实用户与治理证据，0 个模块验收）；`v05_complete=false`、`release_authorized=false`、正式冻结未授予。**公开实验测试版**由项目所有者明确授权，范围是免费试读现有作者材料、收集反馈和指出错误；本地文件齐备后即可上传，不声称是正式 V0.5 完成。
+- **两个状态分开记录：** 正式课程标准仍为 `blocked`（未取得专家、项目权利、真实评测、真实用户与治理证据，0 个模块验收）；`v05_complete=false`、`release_authorized=false`、正式冻结未授予。**公开实验测试版**由项目所有者明确授权，范围是免费试读现有作者材料、形成性自测、收集反馈和指出错误；作者离线构建判定本地材料具备可公开封包的结构条件，随后已由所有者授权发布，不声称是正式 V0.5 完成。
 - 公开实验版的读者可见提示：内容由作者编写且未经专业审定；练习是形成性作者稿，不是考试、疗效或觉悟承诺；若涉及情绪危机、医疗、法律或个人重大决定，以合格专业人员为准；来源许可以各原文/译本附带声明为准，项目清权/法律意见未取得。
 
 ## 四、可选的专业与社区后续（不是公开测试的停等条件）
 
-[真人最终收尾总清单](REAL-PERSON-FINAL-HANDOFF.md) 及集中外部材料现在用作**以后可选的专业/授权/评测准备与反馈途径**，而不是 GitHub 公开实验版的发布闸门。具资格专家、权利人、伦理/隐私/安全人员与真实学习者如日后自愿参与并正式同意，其实际意见应另建记录、实名/权限按同意范围保存，不能回填为历史已经取得。当前本离线构建没有联系他们、没有派人、没有付费、没有创建远端仓库或推送、没有伪造任何专家签署、许可、评分或学习效果；所有者上传并自行选择是否启用 GitHub Issues/Discussions，即是最后的物理交付动作。
+[真人最终收尾总清单](REAL-PERSON-FINAL-HANDOFF.md) 及集中外部材料现在用作**以后可选的专业/授权/评测准备与反馈途径**，而不是 GitHub 公开实验版的发布闸门。具资格专家、权利人、伦理/隐私/安全人员与真实学习者如日后自愿参与并正式同意，其实际意见应另建记录、实名/权限按同意范围保存，不能回填为历史已经取得。本离线构建命令本身不联网、没有联系他们、没有派人、没有付费、没有伪造任何专家签署、许可、评分或学习效果；公开 Beta 及其维护更新由项目所有者随后授权并在 GitHub 发布，实际记录见根目录 `PUBLIC-BETA-RELEASE.md` 与 Releases 页。
 
 ## 五、可复核入口
 
@@ -48,6 +48,6 @@
 - [课程闭环补齐工程说明](LOCAL-COMPLETION-ENGINEERING.md)
 - [教师实施与学习评估指引](TEACHER-ASSESSMENT-GUIDE.md)
 - [集中外部材料索引](../external-preparation/CENTRAL-EXTERNAL-CHECKLIST.md)
-- 机器读数：`data/public-beta-readiness.json`、`data/local-completion-summary.json`、`data/local-completion-module-review.json`、`data/acceptance-matrix.json`、`data/release-decision.json`、`data/manifest.json`。包 SHA-256 在包外 `results/archive-build-report.json`，独立临时解压复验在 `results/independent-extraction-verification.json`。
+- 机器读数：`data/public-beta-readiness.json`、`data/local-completion-summary.json`、`data/local-completion-module-review.json`、`data/acceptance-matrix.json`、`data/release-decision.json`、`data/package-summary.json`、`data/manifest.json`。其中 `public-beta-readiness.json` 是构建时离线判定快照，`package-summary.json` 已标明离线口径；实际发布实况见 `PUBLIC-BETA-RELEASE.md`。ZIP 构建报告与独立临时解压复验记录只保存在作者构建存档，不随公开仓库分发；下载发布资产后可在本地运行 `python3 chengfo.py reader-check` 校验静态清单。
 
 自检/验证日志由 `chengfo.py test/all` 生成在 `results/`，不预写“通过”。同作者的机器测试不是独立验收；如后续要求独立复核，应将本候选 ZIP/SHA 交给复核方，绝不能用本报告替代其回执。

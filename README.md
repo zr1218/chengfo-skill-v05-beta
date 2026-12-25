@@ -7,8 +7,11 @@
 ## 实际发布与反馈入口
 
 - **公开仓库：** <https://github.com/zr1218/chengfo-skill-v05-beta>（公开；Issues 与 Discussions 已启用）。
-- **预发布页：** <https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.1> 是首个已封存资产，ZIP **1,001,009 字节、135 个成员**，SHA-256 `646e39ad5e23b55a3d8c866e4666585dbf750534896eab5fbb8cbaef726b50f4`；从公开下载地址取回后的哈希与本地一致。
-- **本页更新：** 仓库主分支上的发布实况与入口修正作为后续维护提交保存，不移动 `v0.5.0-beta.1` 标签，也不改写其冻结资产。新版本资产见 Releases；每个发布附件的 SHA-256 以该页说明和包外报告为准。
+- **已发布预发布（标签与资产各自封存，旧版本不移动、不改写）：**
+  - **最新维护版 [`v0.5.0-beta.3`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.3)**（当前包）：修复公开文档断链，补上“社区试读不需要代码/前序包”的说明，并新增无需工作区的 `reader-check` 静态包自检。ZIP 字节数与 SHA-256 以该 Release 页及包外 `results/archive-build-report.json` 为准。
+  - [`v0.5.0-beta.2`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.2)：更新发布实况与反馈入口，ZIP **1,002,180 字节、135 个成员**，SHA-256 `55845867da1189025ad4876dba6aa6767c69c953f5c00944346a2d9b86747b9f`。
+  - [`v0.5.0-beta.1`](https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.1)：首个冻结资产，ZIP **1,001,009 字节、135 个成员**，SHA-256 `646e39ad5e23b55a3d8c866e4666585dbf750534896eab5fbb8cbaef726b50f4`。
+- **本页更新：** 仓库主分支上的发布实况与入口修正作为后续维护提交保存。每个附件的 SHA-256 以对应 Release 页说明和下载后重算结果为准；ZIP 内不能自含自身哈希，包外 `results/archive-build-report.json` 记录当前构建。
 - **反馈：** 可在 [Issues](https://github.com/zr1218/chengfo-skill-v05-beta/issues) 报告具体错误或提出修订，在 [Discussions](https://github.com/zr1218/chengfo-skill-v05-beta/discussions) 讨论开放问题。提交前先读试读者指南；不要公开个人健康资料、未成年人信息、联系方式或未获同意的截图。真实反馈只有实际收到并保留原始记录后才计入。
 
 ## 当前可核读数
@@ -22,7 +25,7 @@
 | 来源资产 | 11 份来源见证哈希、28 个文本锚点通过定位核对；统一观察 26 条来源，项目清权 0、已核授权记录 0；公开可读不等同于项目完成清权 |
 | 真实活动 | 36 个模型槽 `not_run`；真实模型运行、付费调用、独立人工语义评分、真实学习者十类活动均为 0；真实专家签署 0 |
 
-机器读数以 `data/public-beta-readiness.json`、`data/local-completion-summary.json`、`data/local-completion-module-review.json` 和 `data/package-summary.json` 为准。它们是作者侧离线结构检查，不是独立专家或法律意见。
+机器读数以 `data/public-beta-readiness.json`、`data/local-completion-summary.json`、`data/local-completion-module-review.json` 和 `data/package-summary.json` 为准。它们是作者侧离线结构检查，不是独立专家或法律意见。其中 `public-beta-readiness.json` 的 `status`/`decision` 与 `package-summary.json` 的 `status` 都是**离线构建时的判定快照**（`recorded_scope: offline_build_snapshot`），不代表 GitHub 的实时状态；`package-summary.json` 的模块/课程口径取自 V0.5 真相表与本地补齐摘要，实际发布标签、资产与追改记录见 [公开 Beta 发布记录](PUBLIC-BETA-RELEASE.md) 与 [Releases](https://github.com/zr1218/chengfo-skill-v05-beta/releases)。
 
 ## 试读与可做的事
 
@@ -31,9 +34,21 @@
 - **真实专家、权利人、独立评测者或学习者如日后自愿参与：** [集中外部材料](docs/external-preparation/CENTRAL-EXTERNAL-CHECKLIST.md) 与 [真人最终收尾总清单](docs/local-completion/REAL-PERSON-FINAL-HANDOFF.md) 提供可选的质量改进/证据路径。它们不再是此次实验版的上传前置。实际联系、授权、签署、评分、招募尚未发生，不能写成已有。
 - **项目所有者与后续维护者：** [公开实验版发布步骤](PUBLIC-BETA-RELEASE.md) 保留为发布审计记录；其中“创建仓库、首次上传”的历史步骤已经由项目所有者授权在本会话实际完成。后续发布使用新的预发布标签并保留旧标签与资产，不覆盖首个冻结版。收到的真实反馈另按日期、版本和原件留痕。
 
-## 统一入口
+## 两条路径：社区试读与作者侧复现
 
-需要 Python 3（标准库即可）。默认只读工作区 `/Users/ray/Documents`；所有子命令共用同一 `--workspace`。
+### A. 社区试读者（不需要运行代码，也不需要作者的前序包）
+
+克隆或下载后直接读 Markdown 即可；试读者不需要任何前序包、原始工作区或环境配置。想确认下载完整，可在仓库根目录（任意机器、Python 3 标准库即可，**不需要 `--workspace`**）运行：
+
+```bash
+python3 chengfo.py reader-check
+```
+
+它只核对包内静态文件与 `data/manifest.json` 的成员、字节数和 SHA-256，并打印公开实验版与正式 `blocked` 的边界摘要；不重算作者数据、不联网、不写文件，也不是独立验收。只想阅读的话可以跳过。
+
+### B. 作者/维护者复现（依赖作者本机只读工作区，不是试读者前置）
+
+以下命令是作者机器上的工程复现入口，默认只读工作区 `/Users/ray/Documents` 中保留的前序 22 个包与 M4-13 等只读证据，**这些前序包不随公开仓库发布**。在普通克隆中用空目录运行会因缺少 `/Users/ray/Documents/chengfo-v05-m4-13/data/version-ledger.json` 等而失败；`test`/`validate`/`baseline` 还会改写本目录 `results/` 的运行日志。因此社区试读者与只读浏览者无需运行，也不要把它当作下载自检——下载自检用上面的 `reader-check`。所有子命令共用同一 `--workspace`。
 
 ```bash
 cd /Users/ray/Documents/chengfo-v05-local-completion-candidate
@@ -47,9 +62,10 @@ python3 chengfo.py archive --workspace /Users/ray/Documents
 python3 chengfo.py all --workspace /Users/ray/Documents
 ```
 
-| 命令 | 行为 |
+| 命令（作者机器） | 行为 |
 |---|---|
-| `public-beta` | 输出**当前作者侧实验版**是否结构齐备、是否可交所有者上传，以及正式 blocked 状态 |
+| `reader-check` | 社区侧静态包自检，不需要工作区、不写文件（任意机器均可运行） |
+| `public-beta` | 输出**当前作者侧实验版**是否结构齐备（离线构建口径：ready_for_owner_github_upload），以及正式 blocked 状态 |
 | `truth` | 输出 V0.5 机器事实表（正式状态仍 `blocked`） |
 | `test` / `baseline` | 离线测试；核对旧 22 包/77 行只读基线 |
 | `validate` | 重算、核对生成数据、公开实验版边界与 manifest |

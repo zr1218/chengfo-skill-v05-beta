@@ -343,7 +343,9 @@ class CloseoutTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             root = Path(td) / "mini"
             root.mkdir()
-            for rel, text in {"README.md": "a\n", "CHANGELOG.md": "b\n", "chengfo.py": "# entry\n"}.items():
+            for rel, text in {"README.md": "a\n", "CHANGELOG.md": "b\n",
+                              "PUBLIC-BETA-RELEASE.md": "发布说明\n",
+                              "chengfo.py": "# entry\n"}.items():
                 (root / rel).write_text(text, encoding="utf-8")
             first = chengfo.build_manifest(root)
             self.assertEqual(first["issues"], [])
@@ -364,6 +366,7 @@ class CloseoutTests(unittest.TestCase):
             root.mkdir()
             (root / "README.md").write_text("说明\n", encoding="utf-8")
             (root / "CHANGELOG.md").write_text("变更\n", encoding="utf-8")
+            (root / "PUBLIC-BETA-RELEASE.md").write_text("发布说明\n", encoding="utf-8")
             (root / "chengfo.py").write_text("print('entry')\n", encoding="utf-8")
             chengfo.write_manifest(root)
             (root / "results").mkdir()
@@ -376,7 +379,8 @@ class CloseoutTests(unittest.TestCase):
             r2 = chengfo.write_archive(root, out)
             self.assertEqual(out.read_bytes(), first)
             self.assertEqual(r1["zip_sha256"], r2["zip_sha256"])
-            self.assertEqual(set(first_members), {"README.md", "CHANGELOG.md", "chengfo.py", "data/manifest.json",
+            self.assertEqual(set(first_members), {"README.md", "CHANGELOG.md", "PUBLIC-BETA-RELEASE.md",
+                                                  "chengfo.py", "data/manifest.json",
                                                   "results/self-test-report.json"})
             self.assertTrue(r1["zip_crc_ok"])
             self.assertEqual(r1["zip_duplicate_names"], 0)

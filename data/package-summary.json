@@ -1,16 +1,18 @@
 {
-  "schema_version": "chengfo-v05-completion-candidate-v0.4-package-summary",
+  "schema_version": "chengfo-v05-package-summary-v0.5",
   "generated_date": "2026-12-25",
   "status": "author_side_public_beta_candidate_ready_for_owner_upload",
+  "recorded_scope": "offline_build_snapshot",
+  "status_interpretation": "Offline build-time judgment only. Actual release history and live repository/tag status are recorded in README.md, CHANGELOG.md and PUBLIC-BETA-RELEASE.md; this JSON does not claim to observe GitHub.",
   "counts": {
     "work_packages_total": 22,
     "upstream_preexisting_m4_13_status": "technical_review_and_rerun_reported_passed_not_formally_frozen",
     "modules_total": 12,
-    "limited_internal_draft_modules": 5,
-    "blocked_source_modules": 7,
+    "limited_internal_draft_modules": 9,
+    "blocked_source_modules": 3,
     "modules_accepted_complete": 0,
-    "draft_course_units": 6,
-    "author_listed_objectives_not_normalized": 25,
+    "draft_course_units": 10,
+    "author_listed_objectives_not_normalized": 37,
     "model_slots": 36,
     "model_slots_not_run": 36,
     "completed_model_runs_in_records": 0,
@@ -24,20 +26,40 @@
     "real_user_trial_categories_nonzero": 0,
     "real_learning_evidence_records_m4_6": 0,
     "release_blocked": true,
-    "v05_complete": false
+    "v05_complete": false,
+    "authoritative_module_course_source": "data/v05-project-truth-table.json",
+    "author_listed_course_objectives": 37,
+    "new_authored_exercises": 91,
+    "expert_decision_questions": 128,
+    "model_activity_source": "data/observation-metrics.json (all model/real-activity fields remain 0 or not_run)"
+  },
+  "count_sources": {
+    "modules_course_units_and_objectives": "data/v05-project-truth-table.json",
+    "author_supplements_exercises_and_feedback_questions": "data/local-completion-summary.json",
+    "model_and_real_activity_zero_fields": "data/observation-metrics.json (historical snapshot; unchanged zeros)",
+    "rights_and_sources": "data/oneshot-source-rights-unified.json",
+    "external_gates": "data/oneshot-owner-action-pack.json",
+    "legacy_m4_records": "data/external-actions.json, data/outbound-email-templates.json, data/form-checklist.json, data/expert-review-dossiers.json"
   },
   "handoff_counts": {
     "open_gaps": 11,
-    "external_actions_not_sent": 11,
-    "email_templates_not_sent": 11,
-    "forms_observed": 24,
-    "review_questions": 43,
+    "external_gates_not_received": 11,
+    "external_action_items_not_sent": 11,
+    "author_feedback_questions": 128,
+    "author_activity_exercises": 91,
     "acceptance_items": 14,
     "acceptance_accepted": 0,
     "release_blocking_reasons": 10,
-    "external_evidence_gates_not_received": 11,
-    "rights_sources_observed": 20,
-    "user_decisions_awaiting": 6
+    "rights_sources_observed_unified": 26,
+    "rights_sources_legacy_m4_10": 20,
+    "rights_sources_cleared": 0,
+    "user_decisions_awaiting": 6,
+    "legacy_m4_external_actions_not_sent": 11,
+    "legacy_m4_email_templates_not_sent": 11,
+    "legacy_m4_forms_observed": 24,
+    "legacy_m4_expert_review_questions": 43,
+    "legacy_m4_rights_sources_observed": 20,
+    "namespace_note": "Legacy M4-10 source IDs and V0.5 witness-archive source IDs retain their original namespaces. A similar title or edition is not merged into a prior clearance."
   },
   "release_decision": "blocked",
   "v05_complete": false,
@@ -45,6 +67,7 @@
   "public_beta": {
     "status": "author_side_experimental_beta_ready_for_owner_upload",
     "decision": "ready_for_owner_github_upload",
+    "recorded_scope": "offline_build_snapshot",
     "ready_for_owner_github_upload": true,
     "owner_authorization_observed": true,
     "author_supplements_structurally_valid": 9,
@@ -67,5 +90,5 @@
     "timestamps_fixed": true,
     "archive_sha256_not_embedded": true
   },
-  "scope": "Derived from supplied local records and the finished author-side materials. The owner has authorized a free public GitHub experimental beta for community feedback. This is not a formal V0.5 acceptance certificate and does not claim expert approval, rights clearance, or measured learning outcomes."
+  "scope": "Derived from supplied local records and the finished author-side materials. The owner has authorized a free public GitHub experimental beta for community feedback; actual release history is tracked in PUBLIC-BETA-RELEASE.md. This is not a formal V0.5 acceptance certificate and does not claim expert approval, rights clearance, or measured learning outcomes."
 }

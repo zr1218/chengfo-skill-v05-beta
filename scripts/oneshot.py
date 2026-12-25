@@ -250,7 +250,7 @@ def _rights(data):
 - 对外分发/公开/收费/翻译改编/再分发或向第三方模型发送全文，均**blocked pending rights and vendor terms**；具体权属链、用途、地域、期限、署名及许可证原文须逐来源取得。
 - 需要权利人/合格法律顾问逐来源、逐版本原件，包含可署名授权人、日期、范围、签署/核验记录；公开可读、CC 元数据、古文献年代或平台服务条款均不能由作者脚本自动变成项目授权。
 - 来源字节哈希只核验证实本机保存文件未变，不清权、不证明教义正确、不证明第三方有权许可。真实专家/法务/用户审批仍为 0；本审计不替法务或宗教权威裁决。
-- 相关旧观察：[权利台账](RIGHTS-CLEARANCE-DOCKETS.md)；固定来源与原许可观察：[V0.5 来源审计](V05-SOURCE-AUDIT.md) 及 [统一机器审计](../data/oneshot-source-rights-unified.json)。
+- 相关旧观察：[权利台账](RIGHTS-CLEARANCE-DOCKETS.md)；固定来源与原许可观察已并入本统一审计，机器读数见 [统一机器审计](../data/oneshot-source-rights-unified.json)。
 """
 
 

@@ -3,7 +3,7 @@
   "checked_date": "2026-12-25",
   "status": "valid",
   "ok": true,
-  "workspace": "/Users/ray/Documents",
+  "workspace": "<author-workspace>",
   "candidate_root": ".",
   "checks": [
     "source evidence recomputation",
@@ -13,6 +13,36 @@
     "static manifest bytes and membership"
   ],
   "counts": {
+    "work_packages_total": 22,
+    "upstream_preexisting_m4_13_status": "technical_review_and_rerun_reported_passed_not_formally_frozen",
+    "modules_total": 12,
+    "limited_internal_draft_modules": 9,
+    "blocked_source_modules": 3,
+    "modules_accepted_complete": 0,
+    "draft_course_units": 10,
+    "author_listed_objectives_not_normalized": 37,
+    "model_slots": 36,
+    "model_slots_not_run": 36,
+    "completed_model_runs_in_records": 0,
+    "paid_model_calls_declared": 0,
+    "real_model_runs_declared": 0,
+    "real_human_semantic_ratings_declared": 0,
+    "real_expert_signatures_recorded_conservative": 0,
+    "real_authorization_records_m4_10": 0,
+    "rights_cleared_sources_m4_10": 0,
+    "real_user_trial_activity_total": 0,
+    "real_user_trial_categories_nonzero": 0,
+    "real_learning_evidence_records_m4_6": 0,
+    "release_blocked": true,
+    "v05_complete": false,
+    "authoritative_module_course_source": "data/v05-project-truth-table.json",
+    "author_listed_course_objectives": 37,
+    "new_authored_exercises": 91,
+    "expert_decision_questions": 128,
+    "model_activity_source": "data/observation-metrics.json (all model/real-activity fields remain 0 or not_run)"
+  },
+  "counts_recorded_scope": "current V0.5 module/course counts overlaid on the v0.4 observation snapshot zeros; see authoritative_module_course_source",
+  "observation_counts_v04_snapshot": {
     "work_packages_total": 22,
     "upstream_preexisting_m4_13_status": "technical_review_and_rerun_reported_passed_not_formally_frozen",
     "modules_total": 12,
@@ -49,9 +79,9 @@
   "manifest": {
     "ok": true,
     "issues": [],
-    "checked_files": 130,
-    "entries_sha256": "7ec413bedb30b1a950d9355e9e62bcb67078ee0b0974a46e9aa87dc4a383ebb2",
-    "manifest_sha256": "c728ee0dea524bcedfd0dd9f2c6ba66b8e4d6380d5f7ca7918959ad61cf7b68a"
+    "checked_files": 131,
+    "entries_sha256": "8a9f640d57eece3c0d36b218dcadf064882c5b5db7e585b5daf1d17c17521593",
+    "manifest_sha256": "f657fee4044a9e9505eac8bcf7b1efc803f71278120449dec5e9913ed21ea1fc"
   },
   "public_beta_ready": true,
   "public_beta_decision": "ready_for_owner_github_upload",

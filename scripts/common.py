@@ -104,7 +104,10 @@ def tree_digest_from_rows(rows):
 
 def static_files(root=None):
     root = Path(root) if root is not None else ROOT
-    out = ["README.md", "CHANGELOG.md", "chengfo.py"]
+    # PUBLIC-BETA-RELEASE.md is linked from the public README and from
+    # generated reports, so it must ship with the package instead of living
+    # only on the author's machine.
+    out = ["README.md", "CHANGELOG.md", "PUBLIC-BETA-RELEASE.md", "chengfo.py"]
     for folder in ("data", "docs", "scripts", "tests"):
         for p in (root / folder).rglob("*"):
             if is_included_file(p, root):

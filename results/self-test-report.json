@@ -4,7 +4,7 @@
   "ok": true,
   "status": "passed",
   "command": "python3 -m unittest discover -s tests -p test_*.py -v",
-  "tests_run": 53,
+  "tests_run": 56,
   "cases": [
     {
       "test": "test_acceptance_has_seven_views_and_no_passes",
@@ -168,6 +168,21 @@
     },
     {
       "test": "test_public_beta_guide_and_release_notes_exist_and_state_unreviewed_status",
+      "module": "test_public_beta.PublicBetaTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_public_markdown_relative_links_resolve",
+      "module": "test_public_beta.PublicBetaTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_reader_check_detects_tampered_static_file",
+      "module": "test_public_beta.PublicBetaTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_reader_check_runs_without_author_workspace_or_writes",
       "module": "test_public_beta.PublicBetaTests",
       "result": "ok"
     },

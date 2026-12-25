@@ -3,6 +3,8 @@
   "generated_date": "2026-12-25",
   "status": "author_side_experimental_beta_ready_for_owner_upload",
   "decision": "ready_for_owner_github_upload",
+  "recorded_scope": "offline_build_snapshot",
+  "status_interpretation": "Offline build-time judgment that the author-side files are structurally ready to be packaged for a public experimental beta. It is not a live query of GitHub; actual release history is recorded in PUBLIC-BETA-RELEASE.md, CHANGELOG.md and README.md.",
   "public_beta_ready": true,
   "publication_target": "free public experimental test beta on GitHub for community feedback",
   "owner_authorization_observed": true,

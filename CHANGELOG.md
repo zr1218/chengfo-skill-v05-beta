@@ -1,5 +1,13 @@
 # 变更记录
 
+## 2026-12-25 — 公开试读入口修复（v0.5.0-beta.3）
+
+- **修复公开文档断链。** 把根目录 `PUBLIC-BETA-RELEASE.md` 纳入随包发布的静态文件与 manifest，使 README、`docs/local-completion/LOCAL-COMPLETION-ENGINEERING.md` 与 `results/closeout-report.md` 中指向它的链接在公开仓库和 ZIP 解压后都能解析；清理统一审计生成文本中对不存在的 `docs/V05-SOURCE-AUDIT.md` 的引用，改为指向已并入的统一审计。
+- **区分社区试读与作者复现。** README 与 `PUBLIC-BETA-RELEASE.md` 现在明确：社区试读者只需下载/克隆后直接读 Markdown，不需要前序包、原始工作区或运行代码；`truth`/`public-beta`/`test`/`baseline`/`validate`/`manifest`/`archive`/`all` 是作者机器上依赖 `/Users/ray/Documents` 只读前序证据的复现入口，在普通克隆中用空工作区会失败，且 `test`/`validate`/`baseline` 会写 `results/` 运行日志。这些命令不再被描述为试读者上传前置。
+- **新增 `python3 chengfo.py reader-check`。** 无需 `--workspace`、不联网、不写文件，只核对包内静态文件与 `data/manifest.json` 的成员、字节数、SHA-256，并回显已记录的公开实验版与正式 `blocked` 边界；不重算作者数据，不是独立验收、不等于专家审定或学习效果。
+- **测试与验证。** 新增公开文档相对链接可解析测试、reader-check 脱离工作区可运行且能发现篡改的测试，以及清单包含发布说明的断言；重新执行数据结构生成、测试、旧只读基线、验证、manifest、归档与全新临时目录解压复测。包外 `results/archive-build-report.json` 与 GitHub Release 页记录本轮 ZIP 字节数与 SHA-256。
+- 这是对 beta.1/beta.2 的维护修正：旧标签、旧资产与其记录不改写；课程内容、来源与权利状态、练习与待反馈问题没有增删或增证，仍为 9 个有限内部草稿、3 个 `blocked_source`、91 道作者编写练习、128 条问题、0 个正式验收，真实专家/清权/模型与人工评分/学习者数据 0；正式 V0.5 继续 `blocked`、`v05_complete=false`、未授权正式发布。
+
 ## 2026-12-25 — 公开实验版上线后的入口维护与发布实况回填
 
 - 首个公开实验版已由项目所有者授权实际发布：仓库 `zr1218/chengfo-skill-v05-beta`，预发布 `v0.5.0-beta.1`，提交 `b85b1a7880d5e62d8da4b6bf2808d0aa1c4ed181`。冻结 ZIP 为 **1,001,009 字节、135 个成员**，SHA-256 `646e39ad5e23b55a3d8c866e4666585dbf750534896eab5fbb8cbaef726b50f4`；从公开地址取回后的字节哈希一致。

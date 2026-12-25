@@ -62,26 +62,63 @@ def _load_data_file(root, rel, default=None):
 
 
 def build_package_summary(data):
-    c = data["observation-metrics.json"]["counts"]
+    # The v0.4 observation snapshot is kept verbatim for history; current
+    # module/course counts come from the authoritative V0.5 truth table.
+    obs = data["observation-metrics.json"]["counts"]
     beta = data["public-beta-readiness.json"]
     local = data["local-completion-summary.json"]
+    v05 = data["v05-project-truth-table.json"]["counts"]
+    unified = data["oneshot-source-rights-unified.json"]["counts"]
+    owner = data["oneshot-owner-action-pack.json"]["counts"]
+    counts = dict(obs)
+    counts.update({
+        "authoritative_module_course_source": "data/v05-project-truth-table.json",
+        "work_packages_total": v05["work_packages_preserved"],
+        "modules_total": v05["modules_total"],
+        "limited_internal_draft_modules": v05["limited_internal_draft_modules"],
+        "blocked_source_modules": v05["blocked_source_modules"],
+        "modules_accepted_complete": v05["modules_accepted_complete"],
+        "draft_course_units": v05["draft_course_units"],
+        "author_listed_course_objectives": v05["author_listed_course_objectives"],
+        "author_listed_objectives_not_normalized": v05["author_listed_course_objectives"],
+        "new_authored_exercises": local["new_authored_exercises_total"],
+        "expert_decision_questions": local["expert_decision_questions_total"],
+        "model_activity_source": "data/observation-metrics.json (all model/real-activity fields remain 0 or not_run)",
+    })
     return {
-        "schema_version": integrated.SCHEMA + "-package-summary",
+        "schema_version": "chengfo-v05-package-summary-v0.5",
         "generated_date": DATE,
         "status": "author_side_public_beta_candidate_ready_for_owner_upload",
-        "counts": c,
+        "recorded_scope": "offline_build_snapshot",
+        "status_interpretation": "Offline build-time judgment only. Actual release history and live repository/tag status are recorded in README.md, CHANGELOG.md and PUBLIC-BETA-RELEASE.md; this JSON does not claim to observe GitHub.",
+        "counts": counts,
+        "count_sources": {
+            "modules_course_units_and_objectives": "data/v05-project-truth-table.json",
+            "author_supplements_exercises_and_feedback_questions": "data/local-completion-summary.json",
+            "model_and_real_activity_zero_fields": "data/observation-metrics.json (historical snapshot; unchanged zeros)",
+            "rights_and_sources": "data/oneshot-source-rights-unified.json",
+            "external_gates": "data/oneshot-owner-action-pack.json",
+            "legacy_m4_records": "data/external-actions.json, data/outbound-email-templates.json, data/form-checklist.json, data/expert-review-dossiers.json",
+        },
         "handoff_counts": {
             "open_gaps": data["gap-register.json"]["counts"]["total"],
-            "external_actions_not_sent": data["external-actions.json"]["counts"]["total"],
-            "email_templates_not_sent": data["outbound-email-templates.json"]["counts"]["templates"],
-            "forms_observed": data["form-checklist.json"]["counts"]["listed"],
-            "review_questions": data["expert-review-dossiers.json"]["counts"]["questions"],
+            "external_gates_not_received": data["external-evidence-registry.json"]["counts"]["not_received"],
+            "external_action_items_not_sent": owner["external_gates"],
+            "author_feedback_questions": local["expert_decision_questions_total"],
+            "author_activity_exercises": local["new_authored_exercises_total"],
             "acceptance_items": data["acceptance-matrix.json"]["counts"]["items"],
             "acceptance_accepted": data["acceptance-matrix.json"]["counts"]["accepted"],
             "release_blocking_reasons": data["release-decision.json"]["blocking_reason_count"],
-            "external_evidence_gates_not_received": data["external-evidence-registry.json"]["counts"]["not_received"],
-            "rights_sources_observed": data["rights-clearance-dockets.json"]["counts"]["sources_observed"],
+            "rights_sources_observed_unified": unified["sources_total"],
+            "rights_sources_legacy_m4_10": unified["legacy_m4_10_sources"],
+            "rights_sources_cleared": unified["project_cleared"],
             "user_decisions_awaiting": data["user-decision-pack.json"]["counts"]["decisions"],
+            "legacy_m4_external_actions_not_sent": data["external-actions.json"]["counts"]["total"],
+            "legacy_m4_email_templates_not_sent": data["outbound-email-templates.json"]["counts"]["templates"],
+            "legacy_m4_forms_observed": data["form-checklist.json"]["counts"]["listed"],
+            "legacy_m4_expert_review_questions": data["expert-review-dossiers.json"]["counts"]["questions"],
+            "legacy_m4_rights_sources_observed": data["rights-clearance-dockets.json"]["counts"]["sources_observed"],
+            "namespace_note": data["oneshot-source-rights-unified.json"]["namespace_note"],
         },
         "release_decision": data["release-decision.json"]["decision"],
         "v05_complete": False,
@@ -89,6 +126,7 @@ def build_package_summary(data):
         "public_beta": {
             "status": beta["status"],
             "decision": beta["decision"],
+            "recorded_scope": "offline_build_snapshot",
             "ready_for_owner_github_upload": beta["public_beta_ready"],
             "owner_authorization_observed": beta["owner_authorization_observed"],
             "author_supplements_structurally_valid": local["draft_teaching_supplements_structurally_valid"],
@@ -101,7 +139,7 @@ def build_package_summary(data):
         "external_action_performed_by_build": False,
         "archive": {"file": integrated.ARCHIVE_NAME, "manifest_rel": MANIFEST_REL,
                     "timestamps_fixed": True, "archive_sha256_not_embedded": True},
-        "scope": "Derived from supplied local records and the finished author-side materials. The owner has authorized a free public GitHub experimental beta for community feedback. This is not a formal V0.5 acceptance certificate and does not claim expert approval, rights clearance, or measured learning outcomes.",
+        "scope": "Derived from supplied local records and the finished author-side materials. The owner has authorized a free public GitHub experimental beta for community feedback; actual release history is tracked in PUBLIC-BETA-RELEASE.md. This is not a formal V0.5 acceptance certificate and does not claim expert approval, rights clearance, or measured learning outcomes.",
     }
 
 
@@ -420,6 +458,7 @@ def validate_workspace(workspace, root=None, write_report=True):
     root = Path(root or ROOT).resolve()
     ws = Path(workspace).resolve()
     issues = []
+    obs_counts = {}
     try:
         data = build_all_data(ws, root)
     except Exception as exc:
@@ -441,7 +480,24 @@ def validate_workspace(workspace, root=None, write_report=True):
         issues.extend(build_invariants(ws, data, baseline_check))
         manifest_check = verify_manifest(root)
         issues.extend(manifest_check["issues"])
-        counts = data["observation-metrics.json"]["counts"]
+        obs_counts = data["observation-metrics.json"]["counts"]
+        v05_counts = data["v05-project-truth-table.json"]["counts"]
+        local_counts = data["local-completion-summary.json"]
+        counts = dict(obs_counts)
+        counts.update({
+            "authoritative_module_course_source": "data/v05-project-truth-table.json",
+            "work_packages_total": v05_counts["work_packages_preserved"],
+            "modules_total": v05_counts["modules_total"],
+            "limited_internal_draft_modules": v05_counts["limited_internal_draft_modules"],
+            "blocked_source_modules": v05_counts["blocked_source_modules"],
+            "modules_accepted_complete": v05_counts["modules_accepted_complete"],
+            "draft_course_units": v05_counts["draft_course_units"],
+            "author_listed_course_objectives": v05_counts["author_listed_course_objectives"],
+            "author_listed_objectives_not_normalized": v05_counts["author_listed_course_objectives"],
+            "new_authored_exercises": local_counts["new_authored_exercises_total"],
+            "expert_decision_questions": local_counts["expert_decision_questions_total"],
+            "model_activity_source": "data/observation-metrics.json (all model/real-activity fields remain 0 or not_run)",
+        })
         decision = data["release-decision.json"]
     else:
         baseline_check = {"ok": False}
@@ -451,7 +507,7 @@ def validate_workspace(workspace, root=None, write_report=True):
     report = {
         "schema_version": "chengfo-v05-closeout-validation-report-v0.1",
         "checked_date": DATE, "status": "valid" if not issues else "invalid",
-        "ok": not issues, "workspace": str(ws),
+        "ok": not issues, "workspace": "<author-workspace>",
         # Do not embed the invocation's absolute directory in the archived
         # report: a validated clean extraction should rebuild the same bytes
         # regardless of where it was unpacked.
@@ -459,7 +515,9 @@ def validate_workspace(workspace, root=None, write_report=True):
         "checks": ["source evidence recomputation", "stored generated data equality",
                    "original read-only baseline", "fail-closed acceptance/release invariants",
                    "static manifest bytes and membership"],
-        "counts": counts, "baseline": baseline_check, "manifest": manifest_check,
+        "counts": counts, "counts_recorded_scope": "current V0.5 module/course counts overlaid on the v0.4 observation snapshot zeros; see authoritative_module_course_source",
+        "observation_counts_v04_snapshot": obs_counts if data else {},
+        "baseline": baseline_check, "manifest": manifest_check,
         "public_beta_ready": bool(data and data.get("public-beta-readiness.json", {}).get("public_beta_ready")),
         "public_beta_decision": (data.get("public-beta-readiness.json", {}).get("decision")
                                  if data else None),
@@ -792,12 +850,12 @@ def write_closeout_markdown(workspace, root=None):
     beta = data["public-beta-readiness.json"]
     text = f"""# 成佛 Skill V0.5：作者侧本地补齐与 GitHub 公开实验版构建结果
 
-日期：{DATE}　作者稿层状态：**{local['status']}**　构建判定：**{beta['decision']}**
+日期：{DATE}　作者稿层状态：**{local['status']}**　离线构建判定（当时快照）：**{beta['decision']}**
 
 ## 一、当前交付判定
 
 - **本地作者侧工作已经收齐：** 9 个有限内部草稿模块各有教学补齐稿，3 个缺源模块各有缺口与作者方法准备简报；共 12/12 份文件通过七节、状态、原目标/unit ID、证据 ID 和计数结构检查。
-- **公开实验测试版：** 项目所有者已在 2026-12-25 明确指定在 GitHub 免费公开供社区测试，不再等专家预签或真实试用才发布。**当前内容可进入所有者上传步骤**；本离线构建不会创建仓库、推送、联系任何人或收费。
+- **公开实验测试版：** 项目所有者已在 2026-12-25 明确指定在 GitHub 免费公开供社区测试，不再等专家预签或真实试用才发布。本离线构建只检查并封包公开实验版材料，不联网创建仓库、推送、联系任何人或收费；公开 Beta 已由所有者授权上线，实际发布实况见 [PUBLIC-BETA-RELEASE.md](../PUBLIC-BETA-RELEASE.md) 与 GitHub Releases 页。旧 `beta['decision']` 与 `public-beta-readiness.json` 的 `ready_for_owner_upload` 是**离线构建时的判定口径**，不是对 GitHub 当前状态的实时查询。
 - **材料数量：** 新增作者练习 **{local['new_authored_exercises_total']}** 道，面向专家/权利方或方法反馈的具体问题 **{local['expert_decision_questions_total']}** 条。它们是作者教学编写稿，尚未经过专业逐条审定，不是已验证题库或标准成绩。
 - **没有冒充正式完成：** 正式课程标准仍为 `{data['release-decision.json']['decision']}`，`v05_complete=false`、`release_authorized=false`、正式冻结未授予、验收通过 0。公开实验版明确标注未审定、免费测试、非正式认证；两者不是同一个发布决定。
 
@@ -813,7 +871,7 @@ def write_closeout_markdown(workspace, root=None):
 
 读者看到的是作者为社区测试准备的未审定教学稿：可反馈哪段不清楚、哪里可能误读、练习是否歧义、哪项需要具资格专家、如何改得更有用。它不是权威佛法教材、正式大学学分课程、心理治疗/危机服务、医疗法律建议或“开悟/疗效”承诺。碰到现实健康、法律、危机或重大决定，应转向当地合格专业人员。已观察来源按其实际条件署名/标注；公开实验版免费，不冒称商业授权或权利清证。
 
-## 四、以后可以继续做、但不阻止现在上传的工作
+## 四、以后可以继续做、但不阻止公开 beta 的改进项
 
 - 专家、权利方、真实评测与真实学习者如自愿参与并正式同意，可按 [集中外部材料](../docs/external-preparation/CENTRAL-EXTERNAL-CHECKLIST.md) 与 [后续专业协作清单](../docs/local-completion/REAL-PERSON-FINAL-HANDOFF.md) 另立记录；它们是提高质量的可选证据，不是此次实验版发布的前置。
 - 社区反馈可直接开 GitHub Issues/Discussions（由所有者启用）；已有作者练习可在收到真实反馈后修订，原版本保留。收到真实纠正不得伪称已由权威审定，但应记录、核对、感谢和更新。
@@ -823,7 +881,7 @@ def write_closeout_markdown(workspace, root=None):
 
 - [GitHub 公开实验版说明](../README.md)、[所有者发布步骤](../PUBLIC-BETA-RELEASE.md)、[试读者指南](../docs/GITHUB-BETA-TESTER-GUIDE.md)
 - [模块补齐索引](../docs/local-completion/COURSE-EXPANSION-INDEX.md)、[作者稿报告](../docs/local-completion/LOCAL-COMPLETION-REPORT.md)
-- 机器读数：`data/public-beta-readiness.json`、`data/local-completion-summary.json`、`data/local-completion-module-review.json`、`data/package-summary.json`、`data/manifest.json`。ZIP SHA-256 在包外 `results/archive-build-report.json`，独立解压复测在 `results/independent-extraction-verification.json`。
+- 机器读数：`data/public-beta-readiness.json`、`data/local-completion-summary.json`、`data/local-completion-module-review.json`、`data/package-summary.json`、`data/manifest.json`。其中 `package-summary.json` 的当前模块/课程口径取自 V0.5 真相表与本地补齐摘要，`recorded_scope` 标明为离线构建快照。ZIP 构建报告与独立临时解压复验记录只保存在作者构建存档，不随公开仓库分发；下载发布资产后可在本地运行 `python3 chengfo.py reader-check` 校验静态清单。
 
 本构建结果由同一作者侧离线程序生成；它是工程/内容结构结论，不是独立验证或真实世界认证。
 """
@@ -831,6 +889,135 @@ def write_closeout_markdown(workspace, root=None):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
     return path
+
+
+def reader_check(root=None):
+    """Community-side integrity check that needs no author workspace.
+
+    It only reads files inside this package: verifies the static manifest's
+    membership/size/SHA-256 and echoes the already-published boundary records.
+    It does not recompute author data, run upstream evidence checks, write
+    anything, or grant any formal acceptance.
+    """
+    root = Path(root or ROOT).resolve()
+    issues = []
+    entries_checked = 0
+    manifest_path = root / MANIFEST_REL
+    manifest_sha256 = None
+    entries_sha256 = None
+    declared_entries = None
+    if not manifest_path.is_file():
+        issues.append(f"manifest missing: {MANIFEST_REL}")
+    else:
+        manifest_sha256 = common.sha256_file(manifest_path)
+        manifest = common.read_json(manifest_path)
+        rows = manifest.get("files", [])
+        declared_entries = manifest.get("file_count")
+        entries_sha256 = manifest.get("entries_sha256")
+        paths = [r.get("path") for r in rows]
+        if len(paths) != len(set(paths)):
+            issues.append("duplicate manifest paths")
+        expected_paths = [p for p in common.static_files(root) if p != MANIFEST_REL]
+        if sorted(paths) != sorted(expected_paths):
+            issues.append("manifest path set differs from current static file set")
+        for r in rows:
+            rel = r.get("path", "")
+            p = root / rel
+            if (not rel or rel == MANIFEST_REL or rel.startswith("results/")
+                    or ".." in Path(rel).parts or Path(rel).is_absolute()):
+                issues.append(f"forbidden manifest path: {rel}")
+                continue
+            if p.is_symlink() or not p.is_file():
+                issues.append(f"listed file missing or symlink: {rel}")
+                continue
+            if p.stat().st_size != r.get("bytes"):
+                issues.append(f"size mismatch: {rel}")
+                continue
+            if common.sha256_file(p) != r.get("sha256"):
+                issues.append(f"sha256 mismatch: {rel}")
+                continue
+            entries_checked += 1
+        if declared_entries != len(rows):
+            issues.append("manifest file_count differs from its file list")
+        rows_text = "".join(
+            f"{r.get('path')}\t{r.get('bytes')}\t{r.get('sha256')}\n" for r in rows
+        )
+        if common.sha256_bytes(rows_text.encode("utf-8")) != entries_sha256:
+            issues.append("manifest entries_sha256 does not match its own file list")
+
+    def _read(name):
+        path = root / "data" / name
+        if not path.is_file():
+            issues.append(f"missing data file: data/{name}")
+            return {}
+        try:
+            return common.read_json(path)
+        except (ValueError, OSError) as exc:
+            issues.append(f"unreadable data file: data/{name}: {type(exc).__name__}")
+            return {}
+
+    local = _read("local-completion-summary.json")
+    beta = _read("public-beta-readiness.json")
+    decision = _read("release-decision.json")
+    reader_summary = {
+        "limited_internal_draft_modules": local.get("limited_internal_draft_modules"),
+        "blocked_source_modules": local.get("blocked_source_modules"),
+        "new_authored_exercises_total": local.get("new_authored_exercises_total"),
+        "expert_decision_questions_total": local.get("expert_decision_questions_total"),
+        "modules_accepted_complete": local.get("modules_accepted_complete"),
+    }
+    beta_summary = {
+        "public_beta_ready": beta.get("public_beta_ready"),
+        "decision": beta.get("decision"),
+        "formal_curriculum_release_decision_unchanged": beta.get(
+            "formal_curriculum_release_decision_unchanged"),
+    }
+    formal_summary = {
+        "release_decision": decision.get("decision"),
+        "v05_complete": local.get("v05_complete"),
+        "release_authorized": local.get("release_authorized"),
+    }
+    if beta_summary["public_beta_ready"] is not True:
+        issues.append("public-beta-readiness.json does not record a ready experimental beta")
+    if beta_summary["decision"] != "ready_for_owner_github_upload":
+        issues.append("public-beta decision is not the author-authorized experimental beta value")
+    if beta_summary["formal_curriculum_release_decision_unchanged"] != "blocked":
+        issues.append("public-beta record does not keep the formal release blocked")
+    if formal_summary["release_decision"] != "blocked":
+        issues.append("release-decision.json is not blocked")
+    if formal_summary["v05_complete"] is not False or formal_summary["release_authorized"] is not False:
+        issues.append("formal v05_complete/release_authorized boundary changed")
+    if reader_summary["modules_accepted_complete"] != 0:
+        issues.append("formal accepted module count is not zero")
+    return {
+        "schema_version": "chengfo-v05-public-reader-check-v0.1",
+        "checked_date": DATE,
+        "ok": not issues,
+        "status": "static_package_integrity_ok" if not issues else "invalid",
+        "requires_workspace": False,
+        "writes_files": False,
+        "command": "reader-check",
+        "manifest": {
+            "rel": MANIFEST_REL,
+            "file_count": declared_entries,
+            "entries_checked": entries_checked,
+            "entries_sha256": entries_sha256,
+            "manifest_sha256": manifest_sha256,
+        },
+        "public_beta": beta_summary,
+        "reader_counts": reader_summary,
+        "formal_release": formal_summary,
+        "not_claimed": [
+            "formal V0.5 acceptance", "professional expert approval", "rights clearance",
+            "real model or human evaluation", "real learner outcomes",
+        ],
+        "limits": (
+            "Community-side static package check only: manifest membership/size/SHA-256 "
+            "and stored boundary fields. It does not recompute author-side data, verify "
+            "teaching quality, or replace independent review; it needs no author workspace."
+        ),
+        "issues": issues,
+    }
 
 
 def parser():
@@ -841,6 +1028,7 @@ def parser():
     p.add_argument("--workspace", default=None, help="同一只读工作区；可放在子命令前或后")
     sub = p.add_subparsers(dest="command", required=True)
     for name, help_text in [
+        ("reader-check", "社区侧静态包完整性自检（不需要作者工作区、不写文件）"),
         ("validate", "重算并核对生成数据、基线、发布判定和 manifest"),
         ("test", "运行离线自测并写结果日志"),
         ("baseline", "核对原 22 包和 M4-13 的只读基线"),
@@ -862,6 +1050,10 @@ def emit(value):
 def main(argv=None):
     args = parser().parse_args(argv)
     try:
+        if args.command == "reader-check":
+            result = reader_check(ROOT)
+            emit(result)
+            return 0 if result["ok"] else 1
         ws = common.workspace_from_arg(getattr(args, "workspace", None))
         cmd = args.command
         if cmd == "generate":
