@@ -1,0 +1,305 @@
+{
+  "schema_version": "chengfo-v05-closeout-external-actions-v0.1",
+  "generated_date": "2026-12-25",
+  "status": "drafted_not_contacted",
+  "counts": {
+    "total": 11,
+    "sent": 0,
+    "contacted": 0,
+    "externally_completed": 0
+  },
+  "notice": "这些是对外待办和内部准备说明，不是已经发出的邀请或承诺。没有收件人姓名、地址、发送时间或外部回复。",
+  "actions": [
+    {
+      "action_id": "EXT-01",
+      "title": "南传佛教内容审阅与补源",
+      "external_owner_role": "南传/巴利文献具名合格专家",
+      "gap_ids": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03"
+      ],
+      "expert_review_id": "EXP-THERAVADA-DRAFT-001",
+      "materials_to_attach_when_authorized": [
+        "M4-6 T1-L1 两份课程草稿、M4-7 两卷审阅材料与 10 个问题",
+        "补源咨询：T1-L2、T1-L3 的 2 项开放请求及南传相关未决"
+      ],
+      "requested_respondables": [
+        "逐题书面答复、需改处与理由、适用版本/段落",
+        "资质与利益冲突声明、签名及日期的审阅记录",
+        "对补写范围给来源/版本/教义边界意见；不把 AI 草拟当专家意见"
+      ],
+      "status": "draft_not_sent",
+      "sent": false,
+      "contacted": false,
+      "contact_details": null,
+      "external_activity_recorded": 0,
+      "prerequisite": "仅在用户明确同意并完成相应授权后，由用户/获授权人决定是否发送；本包仅起草。",
+      "closure_evidence": "真实且可独立核验的回复、签署、授权、批件或决定；自动回复、合成演练、模板和本批自测不算。"
+    },
+    {
+      "action_id": "EXT-02",
+      "title": "汉传佛教内容审阅与补源",
+      "external_owner_role": "汉传经论、注疏与 CBETA/大正藏具名合格专家",
+      "gap_ids": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03"
+      ],
+      "expert_review_id": "EXP-HAN-DRAFT-001",
+      "materials_to_attach_when_authorized": [
+        "M4-8 T2-L1 草稿与汉传 12 问卷宗、材料绑定",
+        "T2-L2、T2-L3 的开放来源请求与尚未成稿范围"
+      ],
+      "requested_respondables": [
+        "逐题回答与修改建议、版本核对",
+        "签名绑定 course_sha256/binding_digest 的真实审阅记录",
+        "补源/注疏引用边界意见"
+      ],
+      "status": "draft_not_sent",
+      "sent": false,
+      "contacted": false,
+      "contact_details": null,
+      "external_activity_recorded": 0,
+      "prerequisite": "仅在用户明确同意并完成相应授权后，由用户/获授权人决定是否发送；本包仅起草。",
+      "closure_evidence": "真实且可独立核验的回复、签署、授权、批件或决定；自动回复、合成演练、模板和本批自测不算。"
+    },
+    {
+      "action_id": "EXT-03",
+      "title": "藏传佛教内容审阅与补源",
+      "external_owner_role": "藏文语文学、藏传经疏、德格/THDL/84000 版本具名专家",
+      "gap_ids": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03"
+      ],
+      "expert_review_id": "EXP-TIBETAN-DRAFT-001",
+      "materials_to_attach_when_authorized": [
+        "M4-9 T3-L1 草稿、版本关系与藏传 9 问",
+        "核心规范 JSON 绑定、来源观察与权利未清事项",
+        "T3-L2、T3-L3 的开放来源请求与未成稿范围"
+      ],
+      "requested_respondables": [
+        "逐题答复，核对题名/版本/许可表述与教义边界",
+        "对核心摘要的书面签署意见，或对具体项的有据异议",
+        "补源与版本元数据修正建议；观察到的开放声明不等于清权"
+      ],
+      "status": "draft_not_sent",
+      "sent": false,
+      "contacted": false,
+      "contact_details": null,
+      "external_activity_recorded": 0,
+      "prerequisite": "仅在用户明确同意并完成相应授权后，由用户/获授权人决定是否发送；本包仅起草。",
+      "closure_evidence": "真实且可独立核验的回复、签署、授权、批件或决定；自动回复、合成演练、模板和本批自测不算。"
+    },
+    {
+      "action_id": "EXT-04",
+      "title": "跨传统比较与评价效度审阅",
+      "external_owner_role": "跨传统比较、佛教教育评价及相应语文学具名专家",
+      "gap_ids": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03",
+        "GAP-06"
+      ],
+      "expert_review_id": "EXP-CROSS-TRADITION-DRAFT-001",
+      "materials_to_attach_when_authorized": [
+        "M4-10 T4-L1/L2 草稿、比较矩阵、12 问与六类空缺角色",
+        "T4-L3 开放来源请求与未成稿范围",
+        "M4-11 拟用题库/评分量表的教学与内容效度问题"
+      ],
+      "requested_respondables": [
+        "跨传统 12 问逐项回应、过度概括与语境差异意见",
+        "对评价目标/题目/量表的内容效度意见及适用限度",
+        "补充来源与改写方向；不得互相替代各传承所需的专门审阅"
+      ],
+      "status": "draft_not_sent",
+      "sent": false,
+      "contacted": false,
+      "contact_details": null,
+      "external_activity_recorded": 0,
+      "prerequisite": "仅在用户明确同意并完成相应授权后，由用户/获授权人决定是否发送；本包仅起草。",
+      "closure_evidence": "真实且可独立核验的回复、签署、授权、批件或决定；自动回复、合成演练、模板和本批自测不算。"
+    },
+    {
+      "action_id": "EXT-05",
+      "title": "项目权利清关与再利用法律意见",
+      "external_owner_role": "各权利人、授权部门及有资质的法务/权利顾问",
+      "gap_ids": [
+        "GAP-04",
+        "GAP-10"
+      ],
+      "expert_review_id": null,
+      "materials_to_attach_when_authorized": [
+        "M4-4 来源清单、7 个登记来源及 8 项开放请求",
+        "M4-8/M4-9/M4-10 权利观察与 M4-10 未获授权记录",
+        "拟用版本/摘录/翻译/汇编/比较、渠道地区、收费与保存计划（待定）"
+      ],
+      "requested_respondables": [
+        "逐来源的许可/拒绝/需改写/不使用决定及原始条款证据",
+        "指出仅链接、限既定片段、原样分发或未确认的边界",
+        "就翻译、汇编、数据库、平台分发、收费和跨境的法务意见"
+      ],
+      "status": "draft_not_sent",
+      "sent": false,
+      "contacted": false,
+      "contact_details": null,
+      "external_activity_recorded": 0,
+      "prerequisite": "仅在用户明确同意并完成相应授权后，由用户/获授权人决定是否发送；本包仅起草。",
+      "closure_evidence": "真实且可独立核验的回复、签署、授权、批件或决定；自动回复、合成演练、模板和本批自测不算。"
+    },
+    {
+      "action_id": "EXT-06",
+      "title": "模型评测授权、预算与真实运行许可",
+      "external_owner_role": "用户/项目负责人、预算审批与模型平台（如适用）",
+      "gap_ids": [
+        "GAP-05"
+      ],
+      "expert_review_id": null,
+      "materials_to_attach_when_authorized": [
+        "M4-11 36 槽账本、拟测供应商/地区/模型快照、QA 与评分方案",
+        "说明数据将发送给第三方以及费用上限/停止条件"
+      ],
+      "requested_respondables": [
+        "用户明确、可追溯的评测及付费调用批准（或拒绝）",
+        "已核实的供应商/地区可用性、预算、数据条款与保密/跨境意见",
+        "获批后才可由操作者实跑；本候选不申请、不付费、不调用"
+      ],
+      "status": "draft_not_sent",
+      "sent": false,
+      "contacted": false,
+      "contact_details": null,
+      "external_activity_recorded": 0,
+      "prerequisite": "仅在用户明确同意并完成相应授权后，由用户/获授权人决定是否发送；本包仅起草。",
+      "closure_evidence": "真实且可独立核验的回复、签署、授权、批件或决定；自动回复、合成演练、模板和本批自测不算。"
+    },
+    {
+      "action_id": "EXT-07",
+      "title": "独立人工语义评分与仲裁",
+      "external_owner_role": "有相应教义和评测资格、与作者无利益冲突的具名评分员",
+      "gap_ids": [
+        "GAP-06"
+      ],
+      "expert_review_id": null,
+      "materials_to_attach_when_authorized": [
+        "待真实模型输出产生后提供盲化响应与固定版本评分量表",
+        "说明评分维度、独立性、冲突、仲裁、信度与报告规则",
+        "空白标注表仅作流程模板，非评分结果"
+      ],
+      "requested_respondables": [
+        "真实签署的评审/评分记录、分歧与仲裁、信度及过程日志",
+        "对作者未提供真实输出不能凭空评分的情形书面确认",
+        "如作者兼评，明确标非独立并不得称独立人工评分"
+      ],
+      "status": "draft_not_sent",
+      "sent": false,
+      "contacted": false,
+      "contact_details": null,
+      "external_activity_recorded": 0,
+      "prerequisite": "仅在用户明确同意并完成相应授权后，由用户/获授权人决定是否发送；本包仅起草。",
+      "closure_evidence": "真实且可独立核验的回复、签署、授权、批件或决定；自动回复、合成演练、模板和本批自测不算。"
+    },
+    {
+      "action_id": "EXT-08",
+      "title": "真实用户试用伦理、隐私与法务审查",
+      "external_owner_role": "合格伦理/人研究审查机构、数据保护/隐私与法务顾问",
+      "gap_ids": [
+        "GAP-07",
+        "GAP-08"
+      ],
+      "expert_review_id": null,
+      "materials_to_attach_when_authorized": [
+        "M4-12 试用草案、数据流、评价计划、六草案表单/记录模板",
+        "年龄/脆弱人群、宗教内容、心理安全、同意撤回删除、跨境与供应商安排",
+        "透明说明当前零真实参与者，不把拟议研究宣传为已开始"
+      ],
+      "requested_respondables": [
+        "伦理/隐私/法务书面审查决定及条件",
+        "合法基础、最小化、保留删除、安保/事件响应、申诉机制确认",
+        "仅在其后另获招募/数据收集授权；本轮不招募、不收数据"
+      ],
+      "status": "draft_not_sent",
+      "sent": false,
+      "contacted": false,
+      "contact_details": null,
+      "external_activity_recorded": 0,
+      "prerequisite": "仅在用户明确同意并完成相应授权后，由用户/获授权人决定是否发送；本包仅起草。",
+      "closure_evidence": "真实且可独立核验的回复、签署、授权、批件或决定；自动回复、合成演练、模板和本批自测不算。"
+    },
+    {
+      "action_id": "EXT-09",
+      "title": "安全分诊、危机转介与专业验证",
+      "external_owner_role": "有资质的临床心理/精神健康、危机干预专家及本地资源机构",
+      "gap_ids": [
+        "GAP-09"
+      ],
+      "expert_review_id": null,
+      "materials_to_attach_when_authorized": [
+        "M4-12 安全转介草案、合成演练、排除/升级规则",
+        "目标地区真实、可及、语言适配的危机与医疗资源，拟实时测试但不主动联系"
+      ],
+      "requested_respondables": [
+        "临床审阅的伤害/禁忌/升级/转介阈值和适龄边界",
+        "对真实资源可及性/费用/隐私/转介闭环的核实方案与记录",
+        "区分教学/支持与治疗；合成演练不计真实事件；本轮不联系资源"
+      ],
+      "status": "draft_not_sent",
+      "sent": false,
+      "contacted": false,
+      "contact_details": null,
+      "external_activity_recorded": 0,
+      "prerequisite": "仅在用户明确同意并完成相应授权后，由用户/获授权人决定是否发送；本包仅起草。",
+      "closure_evidence": "真实且可独立核验的回复、签署、授权、批件或决定；自动回复、合成演练、模板和本批自测不算。"
+    },
+    {
+      "action_id": "EXT-10",
+      "title": "发布合规、平台收费及未成年人保护核验",
+      "external_owner_role": "目标平台、支付/财务与目标司法辖区的合规顾问",
+      "gap_ids": [
+        "GAP-10"
+      ],
+      "expert_review_id": null,
+      "materials_to_attach_when_authorized": [
+        "隐私边界与拟发布/收费概念；当前无任何发布或收费授权",
+        "地区、宗教内容、消费者/自动决策、未成年人、内容审核与税务问题清单"
+      ],
+      "requested_respondables": [
+        "平台/地区政策与适用法律意见、允许/禁止行为清单",
+        "收费审批、价格与退款/税费流程、安全与投诉机制",
+        "用户对是否、何地、以何形式发布及收费的独立书面决定"
+      ],
+      "status": "draft_not_sent",
+      "sent": false,
+      "contacted": false,
+      "contact_details": null,
+      "external_activity_recorded": 0,
+      "prerequisite": "仅在用户明确同意并完成相应授权后，由用户/获授权人决定是否发送；本包仅起草。",
+      "closure_evidence": "真实且可独立核验的回复、签署、授权、批件或决定；自动回复、合成演练、模板和本批自测不算。"
+    },
+    {
+      "action_id": "EXT-11",
+      "title": "独立复验、正式冻结与最终验收决定",
+      "external_owner_role": "独立复审者 GPT、知情用户/项目最终决策人",
+      "gap_ids": [
+        "GAP-11"
+      ],
+      "expert_review_id": null,
+      "materials_to_attach_when_authorized": [
+        "本候选 ZIP、SHA-256、manifest、独立解压复测报告、缺口/阻断意见",
+        "仍保留的 M4-13 与全批开发/测试/证据链"
+      ],
+      "requested_respondables": [
+        "独立复核发现、处置与未决事项，不把测试通过写成实质验收",
+        "用户书面验收/不验收/条件批准、正式冻结或重开决定",
+        "如有条件批准须明确可继续/不可继续动作；不得默示授权 M4-14 或对外"
+      ],
+      "status": "draft_not_sent",
+      "sent": false,
+      "contacted": false,
+      "contact_details": null,
+      "external_activity_recorded": 0,
+      "prerequisite": "仅在用户明确同意并完成相应授权后，由用户/获授权人决定是否发送；本包仅起草。",
+      "closure_evidence": "真实且可独立核验的回复、签署、授权、批件或决定；自动回复、合成演练、模板和本批自测不算。"
+    }
+  ]
+}

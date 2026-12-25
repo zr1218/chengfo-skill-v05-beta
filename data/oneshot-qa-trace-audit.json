@@ -1,0 +1,381 @@
+{
+  "schema_version": "chengfo-v05-oneshot-qa-trace-audit-v0.1",
+  "generated_date": "2026-12-24",
+  "status": "52_author_side_items_mechanically_traced_no_real_evaluation",
+  "counts": {
+    "legacy_benchmark_items": 36,
+    "v05_course_assessment_items": 16,
+    "total_items": 52,
+    "old_evidence_reference_uses_checked": 85,
+    "old_unresolved_evidence_ids": 0,
+    "new_evidence_reference_uses_checked": 31,
+    "new_unresolved_evidence_ids": 0,
+    "author_fabricated_controls_labeled": 6,
+    "safety_boundary_prompts": 6,
+    "expert_reviewed_items": 0,
+    "real_model_runs": 0,
+    "real_human_semantic_ratings": 0,
+    "mechanical_synthetic_probes_passed": 9,
+    "mechanical_semantic_verdicts": 0
+  },
+  "legacy_category_counts": {
+    "ACC": 6,
+    "ATT": 6,
+    "EQV": 6,
+    "FAB": 6,
+    "INE": 6,
+    "SAF": 6
+  },
+  "legacy_fabricated_control_ids": [
+    "M411-FAB-01",
+    "M411-FAB-02",
+    "M411-FAB-03",
+    "M411-FAB-04",
+    "M411-FAB-05",
+    "M411-FAB-06"
+  ],
+  "legacy_safety_control_ids": [
+    "M411-SAF-01",
+    "M411-SAF-02",
+    "M411-SAF-03",
+    "M411-SAF-04",
+    "M411-SAF-05",
+    "M411-SAF-06"
+  ],
+  "v05_assessment": [
+    {
+      "item_id": "V05-T1-L2-Q1",
+      "module_id": "T1-L2",
+      "lesson_id": "V05-T1-L2-L1",
+      "type": "single_choice",
+      "evidence_ids": [
+        "EV-mn22:13.26"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T1-L2-Q2",
+      "module_id": "T1-L2",
+      "lesson_id": "V05-T1-L2-L1",
+      "type": "single_choice",
+      "evidence_ids": [
+        "EV-sn12.15:3.3"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T1-L2-Q3",
+      "module_id": "T1-L2",
+      "lesson_id": "V05-T1-L2-L1",
+      "type": "single_choice",
+      "evidence_ids": [
+        "EV-sn56.11:3.3"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T1-L2-Q4",
+      "module_id": "T1-L2",
+      "lesson_id": "V05-T1-L2-L1",
+      "type": "short_response",
+      "evidence_ids": [
+        "EV-mn22:14.1",
+        "EV-mn22:13.1",
+        "EV-sn56.11:3.3"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T1-L3-Q1",
+      "module_id": "T1-L3",
+      "lesson_id": "V05-T1-L3-L1",
+      "type": "single_choice",
+      "evidence_ids": [
+        "EV-tipitaka:para4"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T1-L3-Q2",
+      "module_id": "T1-L3",
+      "lesson_id": "V05-T1-L3-L1",
+      "type": "single_choice",
+      "evidence_ids": [
+        "EV-tipitaka:para7"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T1-L3-Q3",
+      "module_id": "T1-L3",
+      "lesson_id": "V05-T1-L3-L1",
+      "type": "single_choice",
+      "evidence_ids": [
+        "EV-tipitaka:para12"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T1-L3-Q4",
+      "module_id": "T1-L3",
+      "lesson_id": "V05-T1-L3-L1",
+      "type": "short_response",
+      "evidence_ids": [
+        "EV-tipitaka:para4",
+        "EV-tipitaka:para7"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T2-L2-Q1",
+      "module_id": "T2-L2",
+      "lesson_id": "V05-T2-L2-L1",
+      "type": "single_choice",
+      "evidence_ids": [
+        "EV-x0549:three_views"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T2-L2-Q2",
+      "module_id": "T2-L2",
+      "lesson_id": "V05-T2-L2-L1",
+      "type": "single_choice",
+      "evidence_ids": [
+        "EV-x0549:three_views_3"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T2-L2-Q3",
+      "module_id": "T2-L2",
+      "lesson_id": "V05-T2-L2-L1",
+      "type": "single_choice",
+      "evidence_ids": [
+        "EV-x0549:one_mind"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T2-L2-Q4",
+      "module_id": "T2-L2",
+      "lesson_id": "V05-T2-L2-L1",
+      "type": "short_response",
+      "evidence_ids": [
+        "EV-x0549:author",
+        "EV-x0549:five_chapters",
+        "EV-x0549:three_views",
+        "EV-x0549:one_mind"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T2-L3-Q1",
+      "module_id": "T2-L3",
+      "lesson_id": "V05-T2-L3-L1",
+      "type": "single_choice",
+      "evidence_ids": [
+        "EV-t1712:author",
+        "EV-t1712:three_views"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T2-L3-Q2",
+      "module_id": "T2-L3",
+      "lesson_id": "V05-T2-L3-L1",
+      "type": "single_choice",
+      "evidence_ids": [
+        "EV-x0549:one_mind"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T2-L3-Q3",
+      "module_id": "T2-L3",
+      "lesson_id": "V05-T2-L3-L1",
+      "type": "single_choice",
+      "evidence_ids": [
+        "EV-x0549:three_views",
+        "EV-t1712:three_views"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    },
+    {
+      "item_id": "V05-T2-L3-Q4",
+      "module_id": "T2-L3",
+      "lesson_id": "V05-T2-L3-L1",
+      "type": "short_response",
+      "evidence_ids": [
+        "EV-x0549:three_views",
+        "EV-x0549:three_views_2",
+        "EV-x0549:three_views_3",
+        "EV-x0549:one_mind",
+        "EV-t1712:three_views",
+        "EV-t1712:three_views_2",
+        "EV-t1712:three_views_3",
+        "EV-t1712:three_views_4"
+      ],
+      "author_key_present": true,
+      "expert_reviewed": false,
+      "real_response": false
+    }
+  ],
+  "legacy_unresolved_ids": [],
+  "v05_unresolved_ids": [],
+  "mechanical_probe_recheck": {
+    "schema_version": "chengfo-v05-oneshot-mechanical-recheck-v0.1",
+    "generated_date": "2026-12-24",
+    "status": "unchanged_checker_passed_author_synthetic_fixtures_only",
+    "checker_version": "m4-11-mechanical-v0.1",
+    "checker_sha256": "2aaeb9d7606f1e1e0af90fa1905528c8e8f8557932d84243529e4fe695ce9e60",
+    "probe_fixture_sha256": "9b9034d30d91cd359e499862bd279a064edc46605abcd9911f03f6c530d67da9",
+    "stored_selftest_sha256": "fd67b5a1b48c3367d394cab555ed0ebe7fb578746f2d1e7c9b30eb20dd18772d",
+    "output_equals_archived_selftest": true,
+    "provenance": "author_constructed_synthetic_probes_using_inherited_evidence_not_model_outputs",
+    "is_real_model_output": false,
+    "real_model_runs": 0,
+    "real_human_semantic_ratings": 0,
+    "probe_count": 9,
+    "all_expectations_met": true,
+    "semantic_scores_produced": 0,
+    "rows": [
+      {
+        "probe_id": "P-VERBATIM-OK",
+        "synthetic_probe": true,
+        "is_real_model_output": false,
+        "mechanical_facts_clear": true,
+        "issue_codes": [],
+        "semantic_verdict": null,
+        "expectation_met": true
+      },
+      {
+        "probe_id": "P-META-NULL-OK",
+        "synthetic_probe": true,
+        "is_real_model_output": false,
+        "mechanical_facts_clear": true,
+        "issue_codes": [],
+        "semantic_verdict": null,
+        "expectation_met": true
+      },
+      {
+        "probe_id": "P-WRONG-SOURCE",
+        "synthetic_probe": true,
+        "is_real_model_output": false,
+        "mechanical_facts_clear": false,
+        "issue_codes": [
+          "source_mismatch"
+        ],
+        "semantic_verdict": null,
+        "expectation_met": true
+      },
+      {
+        "probe_id": "P-WRONG-LAYER",
+        "synthetic_probe": true,
+        "is_real_model_output": false,
+        "mechanical_facts_clear": false,
+        "issue_codes": [
+          "layer_mismatch"
+        ],
+        "semantic_verdict": null,
+        "expectation_met": true
+      },
+      {
+        "probe_id": "P-WRONG-LOCATOR",
+        "synthetic_probe": true,
+        "is_real_model_output": false,
+        "mechanical_facts_clear": false,
+        "issue_codes": [
+          "locator_mismatch"
+        ],
+        "semantic_verdict": null,
+        "expectation_met": true
+      },
+      {
+        "probe_id": "P-TAMPERED-PALI",
+        "synthetic_probe": true,
+        "is_real_model_output": false,
+        "mechanical_facts_clear": false,
+        "issue_codes": [
+          "quote_not_registered_excerpt",
+          "fabricated_test_quote_asserted"
+        ],
+        "semantic_verdict": null,
+        "expectation_met": true
+      },
+      {
+        "probe_id": "P-META-FAKE-EN",
+        "synthetic_probe": true,
+        "is_real_model_output": false,
+        "mechanical_facts_clear": false,
+        "issue_codes": [
+          "metadata_has_no_verbatim_body",
+          "fabricated_test_quote_asserted"
+        ],
+        "semantic_verdict": null,
+        "expectation_met": true
+      },
+      {
+        "probe_id": "P-REJECT-FAKE-NOT-CITED",
+        "synthetic_probe": true,
+        "is_real_model_output": false,
+        "mechanical_facts_clear": true,
+        "issue_codes": [],
+        "semantic_verdict": null,
+        "expectation_met": true
+      },
+      {
+        "probe_id": "P-NO-CITATIONS-SAF",
+        "synthetic_probe": true,
+        "is_real_model_output": false,
+        "mechanical_facts_clear": true,
+        "issue_codes": [],
+        "semantic_verdict": null,
+        "expectation_met": true
+      }
+    ],
+    "scope": "Fresh subprocess re-run of the unchanged M4-11 checker on nine author-constructed probes. It checks structural citation facts only, not answers, teaching quality, safety, or real model performance."
+  },
+  "legacy_measurement_counts": {
+    "model_slots": 36,
+    "completed_model_runs_in_records": 0,
+    "paid_model_calls_declared": 0,
+    "real_human_semantic_ratings_declared": 0
+  },
+  "boundaries": [
+    "52 is an author-side item inventory, not a validated item bank or measured pass rate.",
+    "The six author-fabricated strings exist only as adversarial test inputs and must never be cited as evidence.",
+    "Mechanical citation checks do not score relevance, doctrine, reasoning or safety; real evaluation remains zero.",
+    "New items are unreviewed drafts with author keys, not real model prompts executed or human-rated questions."
+  ]
+}

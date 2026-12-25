@@ -1,0 +1,340 @@
+{
+  "schema_version": "chengfo-v05-closeout-form-checklist-v0.1",
+  "generated_date": "2026-12-25",
+  "status": "all_templates_blank_or_draft_no_completed_real_form",
+  "counts": {
+    "listed": 24,
+    "blank_or_draft": 24,
+    "real_completed_entries_total": 0,
+    "usable_as_real_evidence": 0
+  },
+  "notice": "清单定位真实存在的上游空白/草案文件，不代表可在未经审查时直接用于真人、收费或临床场景。字段、法律措辞、数据处理和可及性须经相应外部审查后定版。",
+  "forms": [
+    {
+      "form_id": "FORM-EXP-01",
+      "gate": "expert_content_review",
+      "path": "chengfo-v05-m4-7/templates/expert-review-record.template.json",
+      "form_type": "json",
+      "status": "author_template_blank",
+      "sha256": "99ce3a1e1c8568959813c40b3053f497c4b1cd15066de31d2a13591f56d87b01",
+      "bytes": 1719,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "南传作者侧审阅记录模板；无真实意见或签名。"
+    },
+    {
+      "form_id": "FORM-EXP-02",
+      "gate": "expert_content_review",
+      "path": "chengfo-v05-m4-7/templates/signature-record.template.json",
+      "form_type": "json",
+      "status": "author_template_blank",
+      "sha256": "2bbf9e4e30c11dfdbd24b7c5aab66efeef27b5cb5e51d23f44d1934974dcc15f",
+      "bytes": 829,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "签名页模板本身不是签章或授权。"
+    },
+    {
+      "form_id": "FORM-EXP-03",
+      "gate": "expert_content_review",
+      "path": "chengfo-v05-m4-8/templates/expert-review-record.template.json",
+      "form_type": "json",
+      "status": "author_template_blank",
+      "sha256": "54c9b8b0642ca1181dd4ae0a9872ee61c5c34d7c21b589e53c0f44c2e82fa535",
+      "bytes": 1527,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "汉传审阅记录模板；无已分配或已签专家。"
+    },
+    {
+      "form_id": "FORM-EXP-04",
+      "gate": "expert_content_review",
+      "path": "chengfo-v05-m4-9/templates/expert-review-form.md",
+      "form_type": "md",
+      "status": "author_template_blank",
+      "sha256": "e994430da192be8f29d88cec90c068178a16b2a147a1c7e781aecbf5e48a3133",
+      "bytes": 3866,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "藏传待审表；not_a_signature 意图保持。"
+    },
+    {
+      "form_id": "FORM-EXP-05",
+      "gate": "expert_content_review",
+      "path": "chengfo-v05-m4-10/templates/expert-response.template.md",
+      "form_type": "md",
+      "status": "author_template_blank",
+      "sha256": "7b9d018e5b95aa837c60afbbedc88191b3f2701bf0df7f7f4fb28690aaf6873e",
+      "bytes": 663,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "跨传统待答模板；真实审阅者、答复、签署均无。"
+    },
+    {
+      "form_id": "FORM-RIGHTS-01",
+      "gate": "rights_authorization",
+      "path": "chengfo-v05-m4-8/templates/grant-record.template.json",
+      "form_type": "json",
+      "status": "author_template_blank",
+      "sha256": "760391a356e83b5826836b9b1f3a5ac98405f1b8382970ac7266fd5891b9e38a",
+      "bytes": 999,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "授权记录模板，非已授予的权利。"
+    },
+    {
+      "form_id": "FORM-RIGHTS-02",
+      "gate": "rights_authorization",
+      "path": "chengfo-v05-m4-9/templates/source-gap-register.md",
+      "form_type": "md",
+      "status": "author_template_blank",
+      "sha256": "8e1c24dff3123dfd2458adab71d535460a93439e8d457c6d6ba7035f4a987bea",
+      "bytes": 3052,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "待补来源/权利问题登记模板，不是清权意见。"
+    },
+    {
+      "form_id": "FORM-MODEL-01",
+      "gate": "model_evaluation",
+      "path": "chengfo-v05-m4-11/records/model-call-record.template.json",
+      "form_type": "json",
+      "status": "author_template_blank",
+      "sha256": "9edfaf7597d7a7d09ef55e476930eb74ede0efdcfed2d29dc42a50e2f3732ccc",
+      "bytes": 1453,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "计划调用记录模板；没有实际调用内容或费用。"
+    },
+    {
+      "form_id": "FORM-MODEL-02",
+      "gate": "human_semantic_annotation",
+      "path": "chengfo-v05-m4-11/annotation/annotator-A.blank.csv",
+      "form_type": "csv",
+      "status": "blank_entry_table",
+      "sha256": "a53e83cf2956ac33f22efe7056ff809aafb0a4e1c1d674d439ca7db11617abf8",
+      "bytes": 1522,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "独立评分员 A 空白表，无真实语义评分。"
+    },
+    {
+      "form_id": "FORM-MODEL-03",
+      "gate": "human_semantic_annotation",
+      "path": "chengfo-v05-m4-11/annotation/annotator-B.blank.csv",
+      "form_type": "csv",
+      "status": "blank_entry_table",
+      "sha256": "b8d45a5828168f1e10ec2ad8a29e172e8708b62b3873459ce5364c92bc982cdb",
+      "bytes": 1522,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "独立评分员 B 空白表，无真实语义评分。"
+    },
+    {
+      "form_id": "FORM-MODEL-04",
+      "gate": "human_semantic_annotation",
+      "path": "chengfo-v05-m4-11/annotation/adjudication.blank.csv",
+      "form_type": "csv",
+      "status": "blank_entry_table",
+      "sha256": "88eb88f6099dc8cb6e0db480285b4e83855a3e897da089823e35882a4b2c0d02",
+      "bytes": 1538,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "仲裁空白表，无真实分歧或裁决。"
+    },
+    {
+      "form_id": "FORM-TRIAL-01",
+      "gate": "ethics_and_consent",
+      "path": "chengfo-v05-m4-12/forms/participant-information-and-consent.draft.md",
+      "form_type": "md",
+      "status": "draft_form_not_for_signature",
+      "sha256": "78b6c01777175346bdc7854bbc5e7c7b2b23a60883bef397c958992a913433b1",
+      "bytes": 6268,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "说明与同意草案；未获伦理/法务批准，非真实可签同意书。"
+    },
+    {
+      "form_id": "FORM-TRIAL-02",
+      "gate": "real_user_trial",
+      "path": "chengfo-v05-m4-12/forms/anonymous-feedback.draft.md",
+      "form_type": "md",
+      "status": "draft_form_no_real_entries",
+      "sha256": "a8c79af90d2baa3a0f304981e521e450aedd78695fb40d082aa021b44cf4cab0",
+      "bytes": 2358,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "匿名反馈草案；真实反馈 0。"
+    },
+    {
+      "form_id": "FORM-TRIAL-03",
+      "gate": "real_user_trial",
+      "path": "chengfo-v05-m4-12/forms/learning-check-participant.draft.md",
+      "form_type": "md",
+      "status": "draft_form_no_real_entries",
+      "sha256": "6bf3bcdea99bed12bbf903e61ee5d42b2c618cab6944fae277a51203df0d30b8",
+      "bytes": 3670,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "学习检查草案；真实学习记录 0。"
+    },
+    {
+      "form_id": "FORM-TRIAL-04",
+      "gate": "ethics_and_consent",
+      "path": "chengfo-v05-m4-12/forms/withdrawal-deletion-request-and-receipt.draft.md",
+      "form_type": "md",
+      "status": "draft_form_no_real_entries",
+      "sha256": "05d85d87ba1e8af8731a574cae53ad3f573656d234f960a5bef555ddf4c842d5",
+      "bytes": 3898,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "撤回/删除与回执草案；无真实申请或回执。"
+    },
+    {
+      "form_id": "FORM-TRIAL-05",
+      "gate": "safety_and_operations",
+      "path": "chengfo-v05-m4-12/forms/safety-referral-card.draft.md",
+      "form_type": "md",
+      "status": "draft_form_unvalidated",
+      "sha256": "fe0ee10960826d190ad4f72b0829c1aeba1feb1b37704e738a404329ec881eac",
+      "bytes": 3676,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "安全转介草案；未经临床/本地资源验证，无真实事件。"
+    },
+    {
+      "form_id": "FORM-TRIAL-06",
+      "gate": "real_user_trial",
+      "path": "chengfo-v05-m4-12/forms/facilitator-runbook.draft.md",
+      "form_type": "md",
+      "status": "draft_runbook_unapproved",
+      "sha256": "a4423e1726c902452c7941b8d99216fdc53f63b44e8399eda495576eaa5411f7",
+      "bytes": 5455,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "主持人手册草案；无已实施真实场次。"
+    },
+    {
+      "form_id": "FORM-TRIAL-07",
+      "gate": "ethics_and_consent",
+      "path": "chengfo-v05-m4-12/templates/consent-record.template.json",
+      "form_type": "json",
+      "status": "record_template_blank",
+      "sha256": "3430f9b4311ac3f2a5ee3acbdcaae55f4979f362625a20f4f857c089909b6c38",
+      "bytes": 370,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "真实同意记录模板；真实同意记录 0。"
+    },
+    {
+      "form_id": "FORM-TRIAL-08",
+      "gate": "real_user_trial",
+      "path": "chengfo-v05-m4-12/templates/feedback-record.template.json",
+      "form_type": "json",
+      "status": "record_template_blank",
+      "sha256": "4c8a80942b25318079a0e09dc43b751f4b49bb0e7592e2c5c0efc8ce63b5f54a",
+      "bytes": 327,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "真实反馈模板；真实反馈记录 0。"
+    },
+    {
+      "form_id": "FORM-TRIAL-09",
+      "gate": "safety_and_operations",
+      "path": "chengfo-v05-m4-12/templates/incident-record.template.json",
+      "form_type": "json",
+      "status": "record_template_blank",
+      "sha256": "bbe19e4e24c8b7780c241f8bfa62525c8ff86fdb84b8d76f18219a1c4de7d939",
+      "bytes": 319,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "事件记录模板；真实安全事件 0，亦不得把缺记录当作无风险证明。"
+    },
+    {
+      "form_id": "FORM-TRIAL-10",
+      "gate": "real_user_trial",
+      "path": "chengfo-v05-m4-12/templates/paired-learning-record.template.json",
+      "form_type": "json",
+      "status": "record_template_blank",
+      "sha256": "abd1d31f7b3149ffd14b71f0480a60442c75a2827c0ca4927f69b7af78d2f9bf",
+      "bytes": 321,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "配对学习记录模板；真实学习记录 0。"
+    },
+    {
+      "form_id": "FORM-TRIAL-11",
+      "gate": "ethics_and_consent",
+      "path": "chengfo-v05-m4-12/templates/withdrawal-record.template.json",
+      "form_type": "json",
+      "status": "record_template_blank",
+      "sha256": "186a86070efe5942daea05549d879d0ae0259feee6ce49260267333dd25a8bd8",
+      "bytes": 335,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "撤回记录模板；真实撤回/删除记录 0。"
+    },
+    {
+      "form_id": "FORM-TRIAL-12",
+      "gate": "human_semantic_annotation",
+      "path": "chengfo-v05-m4-12/review/constructed-scoring-sheet.template.csv",
+      "form_type": "csv",
+      "status": "constructed_template_blank",
+      "sha256": "9d63736a3735ab2e5f237ff262456d36fd555f397afc94c37ab42f1a7d25a637",
+      "bytes": 179,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "作者构造评分表，不绑真实输出/真人评分。"
+    },
+    {
+      "form_id": "FORM-TRIAL-13",
+      "gate": "human_semantic_annotation",
+      "path": "chengfo-v05-m4-12/review/manual-review-register.template.json",
+      "form_type": "json",
+      "status": "review_register_blank",
+      "sha256": "499d1fc2f2c1813978207d7c77f5501a7b2e01a7960021d8d7551b48e59753dd",
+      "bytes": 627,
+      "real_completed_entries": 0,
+      "usable_as_real_human_or_authorization_evidence": false,
+      "boundary": "人工审阅登记模板；真实审阅记录 0。"
+    }
+  ],
+  "not_yet_completed_from_supplied_evidence": [
+    {
+      "document": "有真实具名审阅者、逐题回应、资质/利益冲突与版本绑定的专家记录",
+      "gate": "expert_content_review"
+    },
+    {
+      "document": "已签权利许可/拒绝或不使用决定及适用版本范围",
+      "gate": "rights_authorization"
+    },
+    {
+      "document": "用户对模型选择、提示外发、数据条款及预算的明确书面授权",
+      "gate": "model_evaluation"
+    },
+    {
+      "document": "真实候选输出、独立人工语义评分与仲裁的已填记录",
+      "gate": "human_semantic_annotation"
+    },
+    {
+      "document": "伦理/隐私/法务审查决定、获批最终同意与数据流程",
+      "gate": "ethics_and_consent"
+    },
+    {
+      "document": "真实参与者同意、反馈、学习、撤回/删除及真实安全事件记录",
+      "gate": "real_user_trial"
+    },
+    {
+      "document": "临床审阅及经核实的本地转介资源/升级链",
+      "gate": "safety_and_operations"
+    },
+    {
+      "document": "发布合规/平台收费/未成年人保护外部意见",
+      "gate": "publication"
+    },
+    {
+      "document": "用户最终验收/正式冻结决定及独立复验结论",
+      "gate": "acceptance_and_governance"
+    }
+  ]
+}

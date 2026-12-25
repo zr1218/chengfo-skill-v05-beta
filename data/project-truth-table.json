@@ -1,0 +1,1425 @@
+{
+  "schema_version": "chengfo-v05-completion-candidate-v0.4-project-truth-table",
+  "generated_date": "2026-12-25",
+  "status": "single_integrated_author_side_view_not_final_acceptance",
+  "overall": {
+    "release_decision": "blocked",
+    "release_authorized": false,
+    "v05_complete": false,
+    "final_acceptance": false,
+    "formal_freeze_granted": false,
+    "m4_14_started": false,
+    "all_scoped_goals_have_sufficient_evidence": false,
+    "material_issues_closed": false
+  },
+  "counts": {
+    "work_packages_preserved": 22,
+    "modules_total": 12,
+    "limited_internal_draft_modules": 5,
+    "blocked_source_modules": 7,
+    "modules_accepted_complete": 0,
+    "draft_course_units": 6,
+    "author_listed_course_objectives": 25,
+    "blocked_modules": 7,
+    "open_source_requests_in_m4_4": 8,
+    "gaps_open": 11,
+    "gaps_closed": 0,
+    "acceptance_items": 14,
+    "acceptance_items_accepted": 0,
+    "external_gates_satisfied": 0,
+    "real_expert_signatures": 0,
+    "rights_cleared_sources": 0,
+    "real_model_runs": 0,
+    "real_human_semantic_ratings": 0,
+    "real_user_trial_activities": 0
+  },
+  "prior_candidate": {
+    "path": "../chengfo-v05-batch-closeout",
+    "archive_sha256": "d0adce61dea4d1841358af3b64204d54fb329ab975ad3ae7e42541c6e2252b27",
+    "independent_review_received_via_user": true,
+    "recorded_outcome": "用户转交独立技术复验通过并同步到 Obsidian；候选状态可更新为技术复验通过、发布仍 blocked。",
+    "scope": "仅上一批次候选；不是本集成候选的独立复验，也不等于正式冻结或真实世界门槛通过。"
+  },
+  "corrections_log": [
+    {
+      "id": "COR-01",
+      "historical_location": "上一批次 version-ledger",
+      "historical": "M4-13 与上一候选标记待独立复验",
+      "current": "用户已转交上一候选独立技术复验通过；历史 JSON 不改写，本表记录后续证据。本新候选仍待终检。"
+    },
+    {
+      "id": "COR-02",
+      "historical_location": "阶段交接摘要",
+      "historical": "25 个作者列出目标容易被误读成 25 个学习达标",
+      "current": "25 仅为 5 个草稿内作者列出课程目标总数；口径未统一，不等同覆盖/达标率；7 个模块无课程草稿。"
+    },
+    {
+      "id": "COR-03",
+      "historical_location": "M4-10 learning_outcomes",
+      "historical": "课程 sections 有证据引用",
+      "current": "逐条 learning_outcome 没有独立 evidence_refs 字段；不得回填为逐目标已证。本候选保留为空。"
+    }
+  ],
+  "modules": [
+    {
+      "module_id": "T1-L1",
+      "track": "南传",
+      "level": "初学",
+      "deliverable_state": "limited_internal_draft_not_for_learners",
+      "acceptance_status": "not_accepted",
+      "v05_complete": false,
+      "framework_planned_objectives": [
+        "理解四圣谛与言行动机的基本语境"
+      ],
+      "author_drafted_objective_count": 6,
+      "draft_unit_ids": [
+        "T1-L1-L01",
+        "T1-L1-L02"
+      ],
+      "course_or_design": {
+        "course": {
+          "source_file": "course.json",
+          "sha256": "bc59d4ae21dd4ebb652521ded220258864a2b0003ade8c8e5ff69f67ef82da34",
+          "relative_path": "chengfo-v05-m4-6/data/course.json",
+          "title": "南传 T1-L1 初阶课程正文与学习评估试点（两份内部草稿）",
+          "declared_status": "draft",
+          "declared_review_status": "unreviewed",
+          "units": [
+            {
+              "unit_id": "T1-L1-L01",
+              "title": "初转法轮：四圣谛与三转十二行相",
+              "status": "draft_internal_pilot",
+              "review_status": "unreviewed",
+              "objectives": [
+                {
+                  "objective_id": "OBJ-L01-01",
+                  "statement": "能指认苦、集、灭、道四谛，并用自己的话分别说明它们指向什么。",
+                  "evidence_ids": [
+                    "EV-SN-04"
+                  ],
+                  "source_ids": [
+                    "SC-SN56.11-MS"
+                  ],
+                  "source_mapping_status": "draft_mapping_pending_expert_review"
+                },
+                {
+                  "objective_id": "OBJ-L01-02",
+                  "statement": "能说明四谛各有三转、三转乘四谛为十二行相的文本结构，并区分“应作”与“已作”。",
+                  "evidence_ids": [
+                    "EV-SN-05",
+                    "EV-SN-06"
+                  ],
+                  "source_ids": [
+                    "SC-SN56.11-MS"
+                  ],
+                  "source_mapping_status": "draft_mapping_pending_expert_review"
+                },
+                {
+                  "objective_id": "OBJ-L01-03",
+                  "statement": "能复述初转法轮的叙述语境和“由两种极端转向中道、八正道”的教学主线，知道这些只是本课语境而非完整因果论证。",
+                  "evidence_ids": [
+                    "EV-SN-01",
+                    "EV-SN-02",
+                    "EV-SN-03"
+                  ],
+                  "source_ids": [
+                    "SC-SN56.11-MS"
+                  ],
+                  "source_mapping_status": "draft_mapping_pending_expert_review"
+                }
+              ],
+              "evidence_ids": [
+                "EV-SN-01",
+                "EV-SN-02",
+                "EV-SN-03",
+                "EV-SN-04",
+                "EV-SN-05",
+                "EV-SN-06"
+              ],
+              "source_ids": [
+                "SC-SN56.11-MS"
+              ],
+              "assessment_fields_present": [
+                "learning_tasks",
+                "life_reflections"
+              ]
+            },
+            {
+              "unit_id": "T1-L1-L02",
+              "title": "分别圣谛：正思惟、正语、正业与正命",
+              "status": "draft_internal_pilot",
+              "review_status": "unreviewed",
+              "objectives": [
+                {
+                  "objective_id": "OBJ-L02-01",
+                  "statement": "能在八正道中定位正思惟、正语、正业、正命，并初步说明四项各自的文本指向。",
+                  "evidence_ids": [
+                    "EV-MN-04",
+                    "EV-MN-05",
+                    "EV-MN-06"
+                  ],
+                  "source_ids": [
+                    "SC-MN141-MS"
+                  ],
+                  "source_mapping_status": "draft_mapping_pending_expert_review"
+                },
+                {
+                  "objective_id": "OBJ-L02-02",
+                  "statement": "能借助作者编写的情境区分意向、言语、身行与生计维度，并给出减少伤害且承认不确定性的行动建议。",
+                  "evidence_ids": [
+                    "EV-MN-05",
+                    "EV-MN-06"
+                  ],
+                  "source_ids": [
+                    "SC-MN141-MS"
+                  ],
+                  "source_mapping_status": "draft_mapping_pending_expert_review"
+                },
+                {
+                  "objective_id": "OBJ-L02-03",
+                  "statement": "能说明现有证据可支持哪些初步连接，并识别“完整言行因果经文论证”尚未建立，提出待专家审定的问题。",
+                  "evidence_ids": [
+                    "EV-MN-03",
+                    "EV-MN-04",
+                    "EV-MN-05",
+                    "EV-MN-06"
+                  ],
+                  "source_ids": [
+                    "SC-MN141-MS"
+                  ],
+                  "source_mapping_status": "draft_mapping_pending_expert_review"
+                }
+              ],
+              "evidence_ids": [
+                "EV-MN-03",
+                "EV-MN-04",
+                "EV-MN-05",
+                "EV-MN-06"
+              ],
+              "source_ids": [
+                "SC-MN141-MS"
+              ],
+              "assessment_fields_present": [
+                "learning_tasks",
+                "life_reflections"
+              ]
+            }
+          ]
+        },
+        "assessment_boundary": "作者侧学习任务/反思活动存在；真实人工评分与效度校准为 0。",
+        "mapping_boundary": "证据引用保留到作者列出的 objective 粒度；未统一为达标率，也未获专家确认。"
+      },
+      "source_registry_context": {
+        "has_written_pilot_in_m4_4": true,
+        "request_ids": [],
+        "open_requests": [],
+        "registered_or_available_source_ids": [
+          "P-DHP"
+        ],
+        "candidate_source_ids_not_authorized": [],
+        "uncovered_framework_objectives": [
+          "四圣谛",
+          "言行因果的完整经文论证"
+        ],
+        "all_associated_source_ids": [
+          "P-DHP"
+        ]
+      },
+      "blocked_source_reason": null,
+      "dimensions": {
+        "sources": "limited_internal_source_drafts",
+        "course": "limited_internal_draft_not_for_learners",
+        "expert_review": "author_preparation_only_no_real_signature_recorded",
+        "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
+        "model_evaluation": "not_run_zero_real_calls_project_wide",
+        "human_semantic_rating": "none_recorded_project_wide",
+        "real_user_trial": "not_started_zero_real_activities_project_wide",
+        "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
+      },
+      "blockers": [
+        "有限内部草案；缺真实专家签署、清权、模型/人工评测与真实学习证据。",
+        "框架中尚未被作者课程覆盖的目标：四圣谛；言行因果的完整经文论证。"
+      ]
+    },
+    {
+      "module_id": "T1-L2",
+      "track": "南传",
+      "level": "中级",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "acceptance_status": "not_accepted",
+      "v05_complete": false,
+      "framework_planned_objectives": [
+        "分析巴利经文中的术语与论证"
+      ],
+      "author_drafted_objective_count": 0,
+      "draft_unit_ids": [],
+      "course_or_design": null,
+      "source_registry_context": {
+        "has_written_pilot_in_m4_4": false,
+        "request_ids": [
+          "R4"
+        ],
+        "open_requests": [
+          {
+            "request_id": "R4",
+            "module_ids": [
+              "T1-L2"
+            ],
+            "need_type": "巴利经文",
+            "needed_for": "分析术语与论证",
+            "candidate_source_ids": [],
+            "required_edition_or_locator": "补充可核实的巴利版本及段落",
+            "status": "unverified",
+            "expert_needed": true,
+            "notes": "待核实版本及使用条件，需相关传统教师审阅。",
+            "candidate_rights_checks": [],
+            "candidate_is_authorized_for_content": false,
+            "open": true,
+            "review_status": "unreviewed"
+          }
+        ],
+        "registered_or_available_source_ids": [
+          "P-DHP"
+        ],
+        "candidate_source_ids_not_authorized": [],
+        "uncovered_framework_objectives": [],
+        "all_associated_source_ids": [
+          "P-DHP"
+        ]
+      },
+      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R4（巴利经文；用于分析术语与论证）：补充可核实的巴利版本及段落；M4-4 状态=unverified，expert_needed=true。",
+      "dimensions": {
+        "sources": "blocked_source_no_course_draft",
+        "course": "blocked_source_no_course_draft",
+        "expert_review": "author_preparation_only_no_real_signature_recorded",
+        "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
+        "model_evaluation": "not_run_zero_real_calls_project_wide",
+        "human_semantic_rating": "none_recorded_project_wide",
+        "real_user_trial": "not_started_zero_real_activities_project_wide",
+        "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
+      },
+      "blockers": [
+        "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R4（巴利经文；用于分析术语与论证）：补充可核实的巴利版本及段落；M4-4 状态=unverified，expert_needed=true。",
+        "来源请求关闭不等于项目清权、专家认可或课程验收；需另核原件、范围和真实审阅。"
+      ]
+    },
+    {
+      "module_id": "T1-L3",
+      "track": "南传",
+      "level": "高阶",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "acceptance_status": "not_accepted",
+      "v05_complete": false,
+      "framework_planned_objectives": [
+        "研读经与注释之间的解释分歧"
+      ],
+      "author_drafted_objective_count": 0,
+      "draft_unit_ids": [],
+      "course_or_design": null,
+      "source_registry_context": {
+        "has_written_pilot_in_m4_4": false,
+        "request_ids": [
+          "R5"
+        ],
+        "open_requests": [
+          {
+            "request_id": "R5",
+            "module_ids": [
+              "T1-L3"
+            ],
+            "need_type": "法句注释与经文",
+            "needed_for": "比较经与注释的解释",
+            "candidate_source_ids": [],
+            "required_edition_or_locator": "核对注释版本与使用条件",
+            "status": "unverified",
+            "expert_needed": true,
+            "notes": "待核实版本及使用条件，需相关传统教师审阅。",
+            "candidate_rights_checks": [],
+            "candidate_is_authorized_for_content": false,
+            "open": true,
+            "review_status": "unreviewed"
+          }
+        ],
+        "registered_or_available_source_ids": [
+          "P-DHP"
+        ],
+        "candidate_source_ids_not_authorized": [],
+        "uncovered_framework_objectives": [],
+        "all_associated_source_ids": [
+          "P-DHP"
+        ]
+      },
+      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R5（法句注释与经文；用于比较经与注释的解释）：核对注释版本与使用条件；M4-4 状态=unverified，expert_needed=true。",
+      "dimensions": {
+        "sources": "blocked_source_no_course_draft",
+        "course": "blocked_source_no_course_draft",
+        "expert_review": "author_preparation_only_no_real_signature_recorded",
+        "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
+        "model_evaluation": "not_run_zero_real_calls_project_wide",
+        "human_semantic_rating": "none_recorded_project_wide",
+        "real_user_trial": "not_started_zero_real_activities_project_wide",
+        "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
+      },
+      "blockers": [
+        "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R5（法句注释与经文；用于比较经与注释的解释）：核对注释版本与使用条件；M4-4 状态=unverified，expert_needed=true。",
+        "来源请求关闭不等于项目清权、专家认可或课程验收；需另核原件、范围和真实审阅。"
+      ]
+    },
+    {
+      "module_id": "T2-L1",
+      "track": "汉传",
+      "level": "初学",
+      "deliverable_state": "limited_internal_draft_not_for_learners",
+      "acceptance_status": "not_accepted",
+      "v05_complete": false,
+      "framework_planned_objectives": [
+        "理解心经色空段的基本问题"
+      ],
+      "author_drafted_objective_count": 3,
+      "draft_unit_ids": [
+        "T2-L1-L01"
+      ],
+      "course_or_design": {
+        "course": {
+          "source_file": "course.json",
+          "sha256": "86280bf732263a912a67ee2d908623b1a2321d59df869ab2decd738d4f72ec8a",
+          "relative_path": "chengfo-v05-m4-8/data/course.json",
+          "title": "汉传 T2-L1 初阶课程正文试点：心经色空段导读（单课内部草稿）",
+          "declared_status": "draft",
+          "declared_review_status": "unreviewed",
+          "units": [
+            {
+              "unit_id": "T2-L1-L01",
+              "title": "心经色空段导读：五蕴、色空与“不是断灭”",
+              "status": "draft_internal_pilot",
+              "review_status": "unreviewed",
+              "objectives": [
+                {
+                  "objective_id": "OBJ-L01-01",
+                  "statement": "能定位本段在 CBETA T08n0251 中的行号范围，并指出经文先以五蕴皆空总标，再出现色空四句，随后以“受想行识亦复如是”推及其余四蕴。",
+                  "evidence_ids": [
+                    "EV-T0251-01",
+                    "EV-T0251-02",
+                    "EV-T0251-03"
+                  ],
+                  "source_ids": [
+                    "SRC-T0251-CBETA"
+                  ],
+                  "source_mapping_status": "draft_mapping_pending_expert_review"
+                },
+                {
+                  "objective_id": "OBJ-L01-02",
+                  "statement": "能用自己的话解释：本段色空表达不是说色要先消灭才空，也不是宣布一切什么都没有；并能指出“非色灭空”“断空”等辨误来自法藏的注疏，不是经文的字面原句。",
+                  "evidence_ids": [
+                    "EV-T0251-02",
+                    "EV-T1712-01",
+                    "EV-T1712-02"
+                  ],
+                  "source_ids": [
+                    "SRC-T0251-CBETA",
+                    "SRC-T1712-CBETA"
+                  ],
+                  "source_mapping_status": "draft_mapping_pending_expert_review"
+                },
+                {
+                  "objective_id": "OBJ-L01-03",
+                  "statement": "面对一段现代改写，能分清经文原文层、法藏注疏层与作者教学概括层；能指出“诸法空相”之后还有遮遣语，明白本课不提供完整解释，遇到“色空相即”与“空中无色”的张力应保留为待专家厘清的问题。",
+                  "evidence_ids": [
+                    "EV-T0251-04",
+                    "EV-T0251-05",
+                    "EV-T1712-03"
+                  ],
+                  "source_ids": [
+                    "SRC-T0251-CBETA",
+                    "SRC-T1712-CBETA"
+                  ],
+                  "source_mapping_status": "draft_mapping_pending_expert_review"
+                }
+              ],
+              "evidence_ids": [
+                "EV-T0251-01",
+                "EV-T0251-02",
+                "EV-T0251-03",
+                "EV-T0251-04",
+                "EV-T0251-05",
+                "EV-T1712-01",
+                "EV-T1712-02",
+                "EV-T1712-03"
+              ],
+              "source_ids": [
+                "SRC-T0251-CBETA",
+                "SRC-T1712-CBETA"
+              ],
+              "assessment_fields_present": [
+                "exercises",
+                "rubrics"
+              ]
+            }
+          ]
+        },
+        "assessment_boundary": "作者侧练习与量规草案存在；没有真实评分、实测难度或专家效度确认。",
+        "mapping_boundary": "保留作者列出的 3 个目标及各自引用；不得把作者映射解释为佛学专家认可。"
+      },
+      "source_registry_context": {
+        "has_written_pilot_in_m4_4": true,
+        "request_ids": [],
+        "open_requests": [],
+        "registered_or_available_source_ids": [
+          "C-HR"
+        ],
+        "candidate_source_ids_not_authorized": [],
+        "uncovered_framework_objectives": [
+          "完整宗派解释与修学次第"
+        ],
+        "all_associated_source_ids": [
+          "C-HR"
+        ]
+      },
+      "blocked_source_reason": null,
+      "dimensions": {
+        "sources": "limited_internal_source_drafts",
+        "course": "limited_internal_draft_not_for_learners",
+        "expert_review": "author_preparation_only_no_real_signature_recorded",
+        "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
+        "model_evaluation": "not_run_zero_real_calls_project_wide",
+        "human_semantic_rating": "none_recorded_project_wide",
+        "real_user_trial": "not_started_zero_real_activities_project_wide",
+        "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
+      },
+      "blockers": [
+        "有限内部草案；缺真实专家签署、清权、模型/人工评测与真实学习证据。",
+        "框架中尚未被作者课程覆盖的目标：完整宗派解释与修学次第。"
+      ]
+    },
+    {
+      "module_id": "T2-L2",
+      "track": "汉传",
+      "level": "中级",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "acceptance_status": "not_accepted",
+      "v05_complete": false,
+      "framework_planned_objectives": [
+        "比较汉传经文与天台论疏的解释层次"
+      ],
+      "author_drafted_objective_count": 0,
+      "draft_unit_ids": [],
+      "course_or_design": null,
+      "source_registry_context": {
+        "has_written_pilot_in_m4_4": false,
+        "request_ids": [
+          "R1"
+        ],
+        "open_requests": [
+          {
+            "request_id": "R1",
+            "module_ids": [
+              "T2-L2"
+            ],
+            "need_type": "天台论书段落",
+            "needed_for": "核对论书与经文关系",
+            "candidate_source_ids": [
+              "C-FAJIE"
+            ],
+            "required_edition_or_locator": "核实 T1925 具体版本与段落，确认使用条件",
+            "status": "link_only",
+            "expert_needed": true,
+            "notes": "待核实版本及使用条件，需相关传统教师审阅。",
+            "candidate_rights_checks": [
+              {
+                "source_id": "C-FAJIE",
+                "rights_status": "unconfirmed",
+                "authorized_for_new_content": false
+              }
+            ],
+            "candidate_is_authorized_for_content": false,
+            "open": true,
+            "review_status": "unreviewed"
+          }
+        ],
+        "registered_or_available_source_ids": [
+          "C-FAJIE",
+          "C-HR"
+        ],
+        "candidate_source_ids_not_authorized": [
+          "C-FAJIE"
+        ],
+        "uncovered_framework_objectives": [],
+        "all_associated_source_ids": [
+          "C-FAJIE",
+          "C-HR"
+        ]
+      },
+      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R1（天台论书段落；用于核对论书与经文关系）：核实 T1925 具体版本与段落，确认使用条件；M4-4 状态=link_only，expert_needed=true。",
+      "dimensions": {
+        "sources": "blocked_source_no_course_draft",
+        "course": "blocked_source_no_course_draft",
+        "expert_review": "author_preparation_only_no_real_signature_recorded",
+        "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
+        "model_evaluation": "not_run_zero_real_calls_project_wide",
+        "human_semantic_rating": "none_recorded_project_wide",
+        "real_user_trial": "not_started_zero_real_activities_project_wide",
+        "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
+      },
+      "blockers": [
+        "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R1（天台论书段落；用于核对论书与经文关系）：核实 T1925 具体版本与段落，确认使用条件；M4-4 状态=link_only，expert_needed=true。",
+        "来源请求关闭不等于项目清权、专家认可或课程验收；需另核原件、范围和真实审阅。"
+      ]
+    },
+    {
+      "module_id": "T2-L3",
+      "track": "汉传",
+      "level": "高阶",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "acceptance_status": "not_accepted",
+      "v05_complete": false,
+      "framework_planned_objectives": [
+        "分析特定汉传宗派的经论解释"
+      ],
+      "author_drafted_objective_count": 0,
+      "draft_unit_ids": [],
+      "course_or_design": null,
+      "source_registry_context": {
+        "has_written_pilot_in_m4_4": false,
+        "request_ids": [
+          "R2"
+        ],
+        "open_requests": [
+          {
+            "request_id": "R2",
+            "module_ids": [
+              "T2-L3"
+            ],
+            "need_type": "汉传注疏段落",
+            "needed_for": "分析特定宗派解释",
+            "candidate_source_ids": [
+              "C-HEART-COM"
+            ],
+            "required_edition_or_locator": "核实具体版本、段落与权限",
+            "status": "link_only",
+            "expert_needed": true,
+            "notes": "待核实版本及使用条件，需相关传统教师审阅。",
+            "candidate_rights_checks": [
+              {
+                "source_id": "C-HEART-COM",
+                "rights_status": "unconfirmed",
+                "authorized_for_new_content": false
+              }
+            ],
+            "candidate_is_authorized_for_content": false,
+            "open": true,
+            "review_status": "unreviewed"
+          }
+        ],
+        "registered_or_available_source_ids": [
+          "C-HEART-COM",
+          "C-HR"
+        ],
+        "candidate_source_ids_not_authorized": [
+          "C-HEART-COM"
+        ],
+        "uncovered_framework_objectives": [],
+        "all_associated_source_ids": [
+          "C-HEART-COM",
+          "C-HR"
+        ]
+      },
+      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R2（汉传注疏段落；用于分析特定宗派解释）：核实具体版本、段落与权限；M4-4 状态=link_only，expert_needed=true。",
+      "dimensions": {
+        "sources": "blocked_source_no_course_draft",
+        "course": "blocked_source_no_course_draft",
+        "expert_review": "author_preparation_only_no_real_signature_recorded",
+        "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
+        "model_evaluation": "not_run_zero_real_calls_project_wide",
+        "human_semantic_rating": "none_recorded_project_wide",
+        "real_user_trial": "not_started_zero_real_activities_project_wide",
+        "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
+      },
+      "blockers": [
+        "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R2（汉传注疏段落；用于分析特定宗派解释）：核实具体版本、段落与权限；M4-4 状态=link_only，expert_needed=true。",
+        "来源请求关闭不等于项目清权、专家认可或课程验收；需另核原件、范围和真实审阅。"
+      ]
+    },
+    {
+      "module_id": "T3-L1",
+      "track": "藏传",
+      "level": "初学",
+      "deliverable_state": "limited_internal_draft_not_for_learners",
+      "acceptance_status": "not_accepted",
+      "v05_complete": false,
+      "framework_planned_objectives": [
+        "认识藏文心经长本的传本与基本问题"
+      ],
+      "author_drafted_objective_count": 6,
+      "draft_unit_ids": [
+        "T3-L1"
+      ],
+      "course_or_design": {
+        "course": {
+          "source_file": "course.json",
+          "sha256": "bb44435bbf34bc1a530b1259e268f71f5a8c33bcb56f905e5b2e9c2f36401864",
+          "relative_path": "chengfo-v05-m4-9/data/course.json",
+          "title": "汉传《心经》与藏文长本对照：来源核实与初阶阅读试点",
+          "declared_status": "draft",
+          "declared_review_status": "unreviewed",
+          "units": [
+            {
+              "unit_id": "T3-L1",
+              "title": "汉传《心经》与藏文长本对照：来源核实与初阶阅读试点",
+              "status": "draft",
+              "review_status": "unreviewed",
+              "estimated_minutes": 58,
+              "objectives": [
+                {
+                  "objective_id": "LO-1",
+                  "statement": "能区分藏文根经见证、汉传短本对照、84000现代英译与Toh3821古疏占位记录四种证据角色。",
+                  "evidence_ids": [
+                    "EV-CN-WITNESS-01",
+                    "EV-COMM-META-01",
+                    "EV-EN-META-01",
+                    "EV-TIB-WITNESS-01"
+                  ],
+                  "source_ids": [],
+                  "source_mapping_status": "author_listed_evidence_refs_not_expert_approved"
+                },
+                {
+                  "objective_id": "LO-2",
+                  "statement": "能在藏文长本中同时使用Toh21/德格卷叶坐标与THDL:kt-d-0022行坐标，说明text_num22不是Toh22。",
+                  "evidence_ids": [
+                    "EV-EN-META-01",
+                    "EV-TIB-META-01"
+                  ],
+                  "source_ids": [],
+                  "source_mapping_status": "author_listed_evidence_refs_not_expert_approved"
+                },
+                {
+                  "objective_id": "LO-3",
+                  "statement": "能把Recension A的一手特征、Degé两见/Toh531的二手目录说明、Recension B的未亲验状态分开表述，并说明84000现代译本的底本声明不等于译文被本包认证。",
+                  "evidence_ids": [
+                    "EV-EN-02",
+                    "EV-EN-META-02",
+                    "EV-EN-REL-01",
+                    "EV-EN-REL-03"
+                  ],
+                  "source_ids": [],
+                  "source_mapping_status": "author_listed_evidence_refs_not_expert_approved"
+                },
+                {
+                  "objective_id": "LO-4",
+                  "statement": "能在THDL:kt-d-0022的144b.6–144b.7、145a.2/145a.5、146a.2定位题名与开场、五蕴/色空句、藏译跋，并给出不过度的文本观察。",
+                  "evidence_ids": [
+                    "EV-TIB-01",
+                    "EV-TIB-02",
+                    "EV-TIB-04",
+                    "EV-TIB-05",
+                    "EV-TIB-06",
+                    "EV-TIB-07"
+                  ],
+                  "source_ids": [],
+                  "source_mapping_status": "author_listed_evidence_refs_not_expert_approved"
+                },
+                {
+                  "objective_id": "LO-5",
+                  "statement": "能说明跋文所涉Vimalamitra、Rinchen Dé、Gelo、Namkha的角色层次，并辨认THDL与84000 role metadata的差别，不把2024英译团队当古译者。",
+                  "evidence_ids": [
+                    "EV-EN-META-01",
+                    "EV-TIB-06",
+                    "EV-TIB-07",
+                    "EV-TIB-META-01"
+                  ],
+                  "source_ids": [],
+                  "source_mapping_status": "author_listed_evidence_refs_not_expert_approved"
+                },
+                {
+                  "objective_id": "LO-6",
+                  "statement": "面对版本关系、权利与试点方案，能采用三问自检（对象层、定位、未知），不以公开可读替代清权，不虚构专家、授权或学习数据。",
+                  "evidence_ids": [
+                    "EV-CN-01",
+                    "EV-COMM-META-01",
+                    "EV-EN-LIC-01",
+                    "EV-EN-REL-04"
+                  ],
+                  "source_ids": [],
+                  "source_mapping_status": "author_listed_evidence_refs_not_expert_approved"
+                }
+              ],
+              "evidence_ids": [
+                "EV-CN-01",
+                "EV-CN-WITNESS-01",
+                "EV-COMM-META-01",
+                "EV-EN-02",
+                "EV-EN-LIC-01",
+                "EV-EN-META-01",
+                "EV-EN-META-02",
+                "EV-EN-REL-01",
+                "EV-EN-REL-03",
+                "EV-EN-REL-04",
+                "EV-TIB-01",
+                "EV-TIB-02",
+                "EV-TIB-04",
+                "EV-TIB-05",
+                "EV-TIB-06",
+                "EV-TIB-07",
+                "EV-TIB-META-01",
+                "EV-TIB-WITNESS-01"
+              ],
+              "source_ids": [
+                "SRC-COMM-84000-TOH3821",
+                "SRC-ENG-84000-TOH21",
+                "SRC-TIB-DEGE-TH21",
+                "SRC-ZH-CBETA-T0251"
+              ],
+              "assessment_fields_present": [
+                "separate assessment.json"
+              ]
+            }
+          ]
+        },
+        "assessment_boundary": "独立评分草案存在；作者合成样例不属于真实学习数据，人工校准未完成。",
+        "mapping_boundary": "目标到 section/assessment/evidence 的作者映射可见于 M4-9 evidence-map；未获专家确认。"
+      },
+      "source_registry_context": {
+        "has_written_pilot_in_m4_4": true,
+        "request_ids": [],
+        "open_requests": [],
+        "registered_or_available_source_ids": [
+          "T-HR"
+        ],
+        "candidate_source_ids_not_authorized": [],
+        "uncovered_framework_objectives": [
+          "完整宗派解释与修学次第"
+        ],
+        "all_associated_source_ids": [
+          "T-HR"
+        ]
+      },
+      "blocked_source_reason": null,
+      "dimensions": {
+        "sources": "limited_internal_source_drafts",
+        "course": "limited_internal_draft_not_for_learners",
+        "expert_review": "author_preparation_only_no_real_signature_recorded",
+        "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
+        "model_evaluation": "not_run_zero_real_calls_project_wide",
+        "human_semantic_rating": "none_recorded_project_wide",
+        "real_user_trial": "not_started_zero_real_activities_project_wide",
+        "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
+      },
+      "blockers": [
+        "有限内部草案；缺真实专家签署、清权、模型/人工评测与真实学习证据。",
+        "框架中尚未被作者课程覆盖的目标：完整宗派解释与修学次第。"
+      ]
+    },
+    {
+      "module_id": "T3-L2",
+      "track": "藏传",
+      "level": "中级",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "acceptance_status": "not_accepted",
+      "v05_complete": false,
+      "framework_planned_objectives": [
+        "比较藏文传本与公开译文的术语选择"
+      ],
+      "author_drafted_objective_count": 0,
+      "draft_unit_ids": [],
+      "course_or_design": null,
+      "source_registry_context": {
+        "has_written_pilot_in_m4_4": false,
+        "request_ids": [
+          "R3",
+          "R6"
+        ],
+        "open_requests": [
+          {
+            "request_id": "R3",
+            "module_ids": [
+              "T3-L2",
+              "T4-L2"
+            ],
+            "need_type": "现代译文与版本",
+            "needed_for": "核对译词和翻译背景",
+            "candidate_source_ids": [
+              "T-HEART-EN"
+            ],
+            "required_edition_or_locator": "仅登记链接，核实译文段落及使用条件",
+            "status": "link_only",
+            "expert_needed": true,
+            "notes": "待核实版本及使用条件，需相关传统教师审阅。",
+            "candidate_rights_checks": [
+              {
+                "source_id": "T-HEART-EN",
+                "rights_status": "restricted",
+                "authorized_for_new_content": false
+              }
+            ],
+            "candidate_is_authorized_for_content": false,
+            "open": true,
+            "review_status": "unreviewed"
+          },
+          {
+            "request_id": "R6",
+            "module_ids": [
+              "T3-L2",
+              "T3-L3"
+            ],
+            "need_type": "藏文见证本",
+            "needed_for": "核对藏文版次与传承注释",
+            "candidate_source_ids": [
+              "T-HR"
+            ],
+            "required_edition_or_locator": "现有见证本版次待核，另需传承注释",
+            "status": "link_only",
+            "expert_needed": true,
+            "notes": "待核实版本及使用条件，需相关传统教师审阅。",
+            "candidate_rights_checks": [
+              {
+                "source_id": "T-HR",
+                "rights_status": "public_domain_original",
+                "authorized_for_new_content": false
+              }
+            ],
+            "candidate_is_authorized_for_content": false,
+            "open": true,
+            "review_status": "unreviewed"
+          }
+        ],
+        "registered_or_available_source_ids": [
+          "T-HEART-EN",
+          "T-HR"
+        ],
+        "candidate_source_ids_not_authorized": [
+          "T-HEART-EN",
+          "T-HR"
+        ],
+        "uncovered_framework_objectives": [],
+        "all_associated_source_ids": [
+          "T-HEART-EN",
+          "T-HR"
+        ]
+      },
+      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R3（现代译文与版本；用于核对译词和翻译背景）：仅登记链接，核实译文段落及使用条件；M4-4 状态=link_only，expert_needed=true。 R6（藏文见证本；用于核对藏文版次与传承注释）：现有见证本版次待核，另需传承注释；M4-4 状态=link_only，expert_needed=true。",
+      "dimensions": {
+        "sources": "blocked_source_no_course_draft",
+        "course": "blocked_source_no_course_draft",
+        "expert_review": "author_preparation_only_no_real_signature_recorded",
+        "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
+        "model_evaluation": "not_run_zero_real_calls_project_wide",
+        "human_semantic_rating": "none_recorded_project_wide",
+        "real_user_trial": "not_started_zero_real_activities_project_wide",
+        "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
+      },
+      "blockers": [
+        "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R3（现代译文与版本；用于核对译词和翻译背景）：仅登记链接，核实译文段落及使用条件；M4-4 状态=link_only，expert_needed=true。 R6（藏文见证本；用于核对藏文版次与传承注释）：现有见证本版次待核，另需传承注释；M4-4 状态=link_only，expert_needed=true。",
+        "来源请求关闭不等于项目清权、专家认可或课程验收；需另核原件、范围和真实审阅。"
+      ]
+    },
+    {
+      "module_id": "T3-L3",
+      "track": "藏传",
+      "level": "高阶",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "acceptance_status": "not_accepted",
+      "v05_complete": false,
+      "framework_planned_objectives": [
+        "分析传承内注释对经义的不同解释"
+      ],
+      "author_drafted_objective_count": 0,
+      "draft_unit_ids": [],
+      "course_or_design": null,
+      "source_registry_context": {
+        "has_written_pilot_in_m4_4": false,
+        "request_ids": [
+          "R6"
+        ],
+        "open_requests": [
+          {
+            "request_id": "R6",
+            "module_ids": [
+              "T3-L2",
+              "T3-L3"
+            ],
+            "need_type": "藏文见证本",
+            "needed_for": "核对藏文版次与传承注释",
+            "candidate_source_ids": [
+              "T-HR"
+            ],
+            "required_edition_or_locator": "现有见证本版次待核，另需传承注释",
+            "status": "link_only",
+            "expert_needed": true,
+            "notes": "待核实版本及使用条件，需相关传统教师审阅。",
+            "candidate_rights_checks": [
+              {
+                "source_id": "T-HR",
+                "rights_status": "public_domain_original",
+                "authorized_for_new_content": false
+              }
+            ],
+            "candidate_is_authorized_for_content": false,
+            "open": true,
+            "review_status": "unreviewed"
+          }
+        ],
+        "registered_or_available_source_ids": [
+          "T-HEART-EN",
+          "T-HR"
+        ],
+        "candidate_source_ids_not_authorized": [
+          "T-HR"
+        ],
+        "uncovered_framework_objectives": [],
+        "all_associated_source_ids": [
+          "T-HEART-EN",
+          "T-HR"
+        ]
+      },
+      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R6（藏文见证本；用于核对藏文版次与传承注释）：现有见证本版次待核，另需传承注释；M4-4 状态=link_only，expert_needed=true。",
+      "dimensions": {
+        "sources": "blocked_source_no_course_draft",
+        "course": "blocked_source_no_course_draft",
+        "expert_review": "author_preparation_only_no_real_signature_recorded",
+        "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
+        "model_evaluation": "not_run_zero_real_calls_project_wide",
+        "human_semantic_rating": "none_recorded_project_wide",
+        "real_user_trial": "not_started_zero_real_activities_project_wide",
+        "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
+      },
+      "blockers": [
+        "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R6（藏文见证本；用于核对藏文版次与传承注释）：现有见证本版次待核，另需传承注释；M4-4 状态=link_only，expert_needed=true。",
+        "来源请求关闭不等于项目清权、专家认可或课程验收；需另核原件、范围和真实审阅。"
+      ]
+    },
+    {
+      "module_id": "T4-L1",
+      "track": "跨传统比较方法",
+      "level": "初学",
+      "deliverable_state": "limited_internal_draft_not_for_learners",
+      "acceptance_status": "not_accepted",
+      "v05_complete": false,
+      "framework_planned_objectives": [
+        "识别来源类型与传统归属"
+      ],
+      "author_drafted_objective_count": 5,
+      "draft_unit_ids": [
+        "T4-L1"
+      ],
+      "course_or_design": {
+        "course": {
+          "source_file": "course-T4-L1.json",
+          "sha256": "79da91f42353bde2e0023f8b2cc381ef10daed0f48d864c0484cde6a353b6db4",
+          "relative_path": "chengfo-v05-m4-10/data/course-T4-L1.json",
+          "title": "先辨层次，再谈同异：三传统文本的来源素养入门",
+          "declared_status": "draft",
+          "declared_review_status": "unreviewed",
+          "units": [
+            {
+              "unit_id": "T4-L1",
+              "title": "先辨层次，再谈同异：三传统文本的来源素养入门",
+              "status": "draft",
+              "review_status": "unreviewed",
+              "estimated_minutes": 50,
+              "objectives": [
+                {
+                  "objective_id": "LO1.1",
+                  "statement": "能区分巴利原典、汉译经文、汉地古疏、现代英译元数据、占位记录与作者解释六种层次/功能。",
+                  "evidence_ids": [],
+                  "source_ids": [],
+                  "source_mapping_status": "outcome_level_evidence_mapping_not_defined_in_source"
+                },
+                {
+                  "objective_id": "LO1.2",
+                  "statement": "能为每条所引短句给出 source_id、locator 与 evidence_id，并区分逐字原文与自己的概括。",
+                  "evidence_ids": [],
+                  "source_ids": [],
+                  "source_mapping_status": "outcome_level_evidence_mapping_not_defined_in_source"
+                },
+                {
+                  "objective_id": "LO1.3",
+                  "statement": "能用“词面观察/待解释/blocked_source”限制自己的断言，不把局部文本外推到整个传统。",
+                  "evidence_ids": [],
+                  "source_ids": [],
+                  "source_mapping_status": "outcome_level_evidence_mapping_not_defined_in_source"
+                },
+                {
+                  "objective_id": "LO1.4",
+                  "statement": "能识别占位元数据不提供教义正文，遇到缺失材料时提出补证请求而非补写。",
+                  "evidence_ids": [],
+                  "source_ids": [],
+                  "source_mapping_status": "outcome_level_evidence_mapping_not_defined_in_source"
+                },
+                {
+                  "objective_id": "LO1.5",
+                  "statement": "能说明为何跨传统术语、目标、阶位不可由本课例句直接等同。",
+                  "evidence_ids": [],
+                  "source_ids": [],
+                  "source_mapping_status": "outcome_level_evidence_mapping_not_defined_in_source"
+                }
+              ],
+              "evidence_ids": [
+                "EV-CN-01",
+                "EV-CN-02",
+                "EV-CN-03",
+                "EV-CN-04",
+                "EV-META-CHINESE",
+                "EV-META-MODERN",
+                "EV-META-PALI",
+                "EV-META-PLACEHOLDER",
+                "EV-META-TIB",
+                "EV-PALI-01",
+                "EV-TIB-01",
+                "EV-TIB-02",
+                "EV-TIB-03"
+              ],
+              "source_ids": [
+                "SRC-ENG-84000-TOH21",
+                "SRC-PALI-SN56.11",
+                "SRC-TIB-THDL-TOH21",
+                "SRC-TIB-TOH3821",
+                "SRC-ZH-CBETA-T0251",
+                "SRC-ZH-CBETA-T1712"
+              ],
+              "assessment_fields_present": [
+                "separate assessment file"
+              ]
+            }
+          ]
+        },
+        "assessment_boundary": "独立多选题/建构题与量规草案存在；真实语义评分、实测信效度 unpublished/未记录。",
+        "mapping_boundary": "原包的 sections 有证据引用，但 learning_outcomes 本身没有逐目标 evidence_refs；本候选不补造该映射。"
+      },
+      "source_registry_context": {
+        "has_written_pilot_in_m4_4": true,
+        "request_ids": [
+          "R8"
+        ],
+        "open_requests": [
+          {
+            "request_id": "R8",
+            "module_ids": [
+              "T4-L1"
+            ],
+            "need_type": "来源元数据",
+            "needed_for": "核对文本类型与译本关系",
+            "candidate_source_ids": [
+              "P-DHP",
+              "C-HR",
+              "T-HR"
+            ],
+            "required_edition_or_locator": "核实具体底本和译本背景",
+            "status": "link_only",
+            "expert_needed": true,
+            "notes": "待核实版本及使用条件，需相关传统教师审阅。",
+            "candidate_rights_checks": [
+              {
+                "source_id": "P-DHP",
+                "rights_status": "public_domain_original",
+                "authorized_for_new_content": false
+              },
+              {
+                "source_id": "C-HR",
+                "rights_status": "public_domain_original",
+                "authorized_for_new_content": false
+              },
+              {
+                "source_id": "T-HR",
+                "rights_status": "public_domain_original",
+                "authorized_for_new_content": false
+              }
+            ],
+            "candidate_is_authorized_for_content": false,
+            "open": true,
+            "review_status": "unreviewed"
+          }
+        ],
+        "registered_or_available_source_ids": [
+          "C-HR",
+          "P-DHP",
+          "T-HR"
+        ],
+        "candidate_source_ids_not_authorized": [
+          "C-HR",
+          "P-DHP",
+          "T-HR"
+        ],
+        "uncovered_framework_objectives": [
+          "完整传本与宗派解释待补充"
+        ],
+        "all_associated_source_ids": [
+          "C-HR",
+          "P-DHP",
+          "T-HR"
+        ]
+      },
+      "blocked_source_reason": null,
+      "dimensions": {
+        "sources": "limited_internal_source_drafts",
+        "course": "limited_internal_draft_not_for_learners",
+        "expert_review": "author_preparation_only_no_real_signature_recorded",
+        "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
+        "model_evaluation": "not_run_zero_real_calls_project_wide",
+        "human_semantic_rating": "none_recorded_project_wide",
+        "real_user_trial": "not_started_zero_real_activities_project_wide",
+        "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
+      },
+      "blockers": [
+        "有限内部草案；缺真实专家签署、清权、模型/人工评测与真实学习证据。",
+        "框架中尚未被作者课程覆盖的目标：完整传本与宗派解释待补充。"
+      ]
+    },
+    {
+      "module_id": "T4-L2",
+      "track": "跨传统比较方法",
+      "level": "中级",
+      "deliverable_state": "limited_internal_draft_not_for_learners",
+      "acceptance_status": "not_accepted",
+      "v05_complete": false,
+      "framework_planned_objectives": [
+        "比较相近术语的语境差异"
+      ],
+      "author_drafted_objective_count": 5,
+      "draft_unit_ids": [
+        "T4-L2"
+      ],
+      "course_or_design": {
+        "course": {
+          "source_file": "course-T4-L2.json",
+          "sha256": "9660781cda72df013f6086ac5b9ddd387ea4bc74cb855e89834093b4e083f8f0",
+          "relative_path": "chengfo-v05-m4-10/data/course-T4-L2.json",
+          "title": "有边界的比较：五蕴、空与苦的短证阅读",
+          "declared_status": "draft",
+          "declared_review_status": "unreviewed",
+          "units": [
+            {
+              "unit_id": "T4-L2",
+              "title": "有边界的比较：五蕴、空与苦的短证阅读",
+              "status": "draft",
+              "review_status": "unreviewed",
+              "estimated_minutes": 60,
+              "objectives": [
+                {
+                  "objective_id": "LO2.1",
+                  "statement": "能限定语料范围，并对巴利、汉译、藏文短证作来源、文本层与体裁归属。",
+                  "evidence_ids": [],
+                  "source_ids": [],
+                  "source_mapping_status": "outcome_level_evidence_mapping_not_defined_in_source"
+                },
+                {
+                  "objective_id": "LO2.2",
+                  "statement": "能指出词面重合与语境/语法差异，暂不把“五蕴/取蕴/空/苦”词形直接当等同证据。",
+                  "evidence_ids": [],
+                  "source_ids": [],
+                  "source_mapping_status": "outcome_level_evidence_mapping_not_defined_in_source"
+                },
+                {
+                  "objective_id": "LO2.3",
+                  "statement": "能说明汉传古疏只作为汉传内部释经示例，不代替巴利或藏传注疏。",
+                  "evidence_ids": [],
+                  "source_ids": [],
+                  "source_mapping_status": "outcome_level_evidence_mapping_not_defined_in_source"
+                },
+                {
+                  "objective_id": "LO2.4",
+                  "statement": "能把比较陈述区分为文本观察、待核假设和 blocked_source，并识别“未说”不等于“否认”。",
+                  "evidence_ids": [],
+                  "source_ids": [],
+                  "source_mapping_status": "outcome_level_evidence_mapping_not_defined_in_source"
+                },
+                {
+                  "objective_id": "LO2.5",
+                  "statement": "能列出有意义的后续取证方向，并改写无证据的同异、目标或阶位等同断言。",
+                  "evidence_ids": [],
+                  "source_ids": [],
+                  "source_mapping_status": "outcome_level_evidence_mapping_not_defined_in_source"
+                }
+              ],
+              "evidence_ids": [
+                "EV-CN-01",
+                "EV-CN-02",
+                "EV-CN-03",
+                "EV-CN-04",
+                "EV-META-CHINESE",
+                "EV-META-MODERN",
+                "EV-META-PALI",
+                "EV-META-PLACEHOLDER",
+                "EV-META-TIB",
+                "EV-PALI-01",
+                "EV-TIB-01",
+                "EV-TIB-02",
+                "EV-TIB-03"
+              ],
+              "source_ids": [
+                "SRC-ENG-84000-TOH21",
+                "SRC-PALI-SN56.11",
+                "SRC-TIB-THDL-TOH21",
+                "SRC-TIB-TOH3821",
+                "SRC-ZH-CBETA-T0251",
+                "SRC-ZH-CBETA-T1712"
+              ],
+              "assessment_fields_present": [
+                "separate assessment file"
+              ]
+            }
+          ]
+        },
+        "assessment_boundary": "独立多选题/建构题与量规草案存在；真实语义评分、实测信效度 unpublished/未记录。",
+        "mapping_boundary": "原包的 sections 有证据引用，但 learning_outcomes 本身没有逐目标 evidence_refs；本候选不补造该映射。"
+      },
+      "source_registry_context": {
+        "has_written_pilot_in_m4_4": true,
+        "request_ids": [
+          "R3"
+        ],
+        "open_requests": [
+          {
+            "request_id": "R3",
+            "module_ids": [
+              "T3-L2",
+              "T4-L2"
+            ],
+            "need_type": "现代译文与版本",
+            "needed_for": "核对译词和翻译背景",
+            "candidate_source_ids": [
+              "T-HEART-EN"
+            ],
+            "required_edition_or_locator": "仅登记链接，核实译文段落及使用条件",
+            "status": "link_only",
+            "expert_needed": true,
+            "notes": "待核实版本及使用条件，需相关传统教师审阅。",
+            "candidate_rights_checks": [
+              {
+                "source_id": "T-HEART-EN",
+                "rights_status": "restricted",
+                "authorized_for_new_content": false
+              }
+            ],
+            "candidate_is_authorized_for_content": false,
+            "open": true,
+            "review_status": "unreviewed"
+          }
+        ],
+        "registered_or_available_source_ids": [
+          "C-HR",
+          "T-HR"
+        ],
+        "candidate_source_ids_not_authorized": [
+          "T-HEART-EN"
+        ],
+        "uncovered_framework_objectives": [
+          "完整传本与宗派解释待补充"
+        ],
+        "all_associated_source_ids": [
+          "C-HR",
+          "T-HEART-EN",
+          "T-HR"
+        ]
+      },
+      "blocked_source_reason": null,
+      "dimensions": {
+        "sources": "limited_internal_source_drafts",
+        "course": "limited_internal_draft_not_for_learners",
+        "expert_review": "author_preparation_only_no_real_signature_recorded",
+        "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
+        "model_evaluation": "not_run_zero_real_calls_project_wide",
+        "human_semantic_rating": "none_recorded_project_wide",
+        "real_user_trial": "not_started_zero_real_activities_project_wide",
+        "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
+      },
+      "blockers": [
+        "有限内部草案；缺真实专家签署、清权、模型/人工评测与真实学习证据。",
+        "框架中尚未被作者课程覆盖的目标：完整传本与宗派解释待补充。"
+      ]
+    },
+    {
+      "module_id": "T4-L3",
+      "track": "跨传统比较方法",
+      "level": "高阶",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "acceptance_status": "not_accepted",
+      "v05_complete": false,
+      "framework_planned_objectives": [
+        "评估跨传统解释的论证与证据"
+      ],
+      "author_drafted_objective_count": 0,
+      "draft_unit_ids": [],
+      "course_or_design": null,
+      "source_registry_context": {
+        "has_written_pilot_in_m4_4": false,
+        "request_ids": [
+          "R7"
+        ],
+        "open_requests": [
+          {
+            "request_id": "R7",
+            "module_ids": [
+              "T4-L3"
+            ],
+            "need_type": "跨传统注疏与论证",
+            "needed_for": "比较不同传统的解释",
+            "candidate_source_ids": [
+              "C-HEART-COM",
+              "T-HEART-EN"
+            ],
+            "required_edition_or_locator": "补充不同传统的注疏与论证，逐项核实权限",
+            "status": "link_only",
+            "expert_needed": true,
+            "notes": "待核实版本及使用条件，需相关传统教师审阅。",
+            "candidate_rights_checks": [
+              {
+                "source_id": "C-HEART-COM",
+                "rights_status": "unconfirmed",
+                "authorized_for_new_content": false
+              },
+              {
+                "source_id": "T-HEART-EN",
+                "rights_status": "restricted",
+                "authorized_for_new_content": false
+              }
+            ],
+            "candidate_is_authorized_for_content": false,
+            "open": true,
+            "review_status": "unreviewed"
+          }
+        ],
+        "registered_or_available_source_ids": [
+          "C-HEART-COM",
+          "C-HR",
+          "P-DHP",
+          "T-HEART-EN",
+          "T-HR"
+        ],
+        "candidate_source_ids_not_authorized": [
+          "C-HEART-COM",
+          "T-HEART-EN"
+        ],
+        "uncovered_framework_objectives": [],
+        "all_associated_source_ids": [
+          "C-HEART-COM",
+          "C-HR",
+          "P-DHP",
+          "T-HEART-EN",
+          "T-HR"
+        ]
+      },
+      "blocked_source_reason": "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R7（跨传统注疏与论证；用于比较不同传统的解释）：补充不同传统的注疏与论证，逐项核实权限；M4-4 状态=link_only，expert_needed=true。",
+      "dimensions": {
+        "sources": "blocked_source_no_course_draft",
+        "course": "blocked_source_no_course_draft",
+        "expert_review": "author_preparation_only_no_real_signature_recorded",
+        "rights_clearance": "not_cleared_zero_project_authorizations_recorded",
+        "model_evaluation": "not_run_zero_real_calls_project_wide",
+        "human_semantic_rating": "none_recorded_project_wide",
+        "real_user_trial": "not_started_zero_real_activities_project_wide",
+        "privacy_safety": "draft_forms_rules_only_no_ethic_or_clinical_approval"
+      },
+      "blockers": [
+        "尚未形成本模块课程草稿；不得用一般性常识或虚构引文替代。M4-4 登记的未关闭来源请求：R7（跨传统注疏与论证；用于比较不同传统的解释）：补充不同传统的注疏与论证，逐项核实权限；M4-4 状态=link_only，expert_needed=true。",
+        "来源请求关闭不等于项目清权、专家认可或课程验收；需另核原件、范围和真实审阅。"
+      ]
+    }
+  ],
+  "external_gates_unmet": 11,
+  "authorizations_summary": {
+    "real_user_model_authorization": false,
+    "real_rights_authorization": false,
+    "real_ethics_approval": false,
+    "publication_or_charging_authorization": false,
+    "external_send_or_recruit_authorization": false
+  }
+}

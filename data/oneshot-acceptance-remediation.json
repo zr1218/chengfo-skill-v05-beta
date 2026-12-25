@@ -1,0 +1,164 @@
+{
+  "schema_version": "chengfo-v05-oneshot-acceptance-remediation-v0.1",
+  "generated_date": "2026-12-24",
+  "status": "all_14_blocked_for_acceptance_two_have_local_technical_evidence",
+  "overall": {
+    "release_decision": "blocked",
+    "release_authorized": false,
+    "v05_or_v06_complete": false,
+    "accepted_items": 0,
+    "formal_freeze_granted": false
+  },
+  "counts": {
+    "items": 14,
+    "overall_blocked": 14,
+    "overall_pass": 0,
+    "overall_not_applicable": 0,
+    "local_component_pass_technical_only": 2,
+    "local_component_blocked": 12
+  },
+  "status_rule": "三态逐项映射：整项overall_status只有pass/blocked/not_applicable，且本候选14项全部blocked。ACC-02/03的local_component_status记本地技术通过仅供复验，不等于整项pass或验收通过。",
+  "rows": [
+    {
+      "acceptance_id": "ACC-01",
+      "title": "完整可交付范围",
+      "requirement": "有可对外交付的完整课程与闭环，不是有限内部草稿或准备材料。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "blocked",
+      "technical_pass_is_not_acceptance": false,
+      "current_fact": "只有有限内部草稿，并无12模块完整可交付范围。"
+    },
+    {
+      "acceptance_id": "ACC-02",
+      "title": "版本账本、依赖与只读基线可核",
+      "requirement": "22 个既有包的目录与规范 ZIP 有可重算摘要；依赖图无明显缺口；原区未被回写。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "pass_for_technical_scope_only",
+      "technical_pass_is_not_acceptance": true,
+      "current_fact": "本地技术复核通过，但最终验收仍须独立复验与用户决定；技术检查不授予接受。"
+    },
+    {
+      "acceptance_id": "ACC-03",
+      "title": "离线可复现与自动自测",
+      "requirement": "在给定本地环境与工作区参数，校验、单测和归档可重复运行；边界写入报告。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "pass_for_technical_scope_only",
+      "technical_pass_is_not_acceptance": true,
+      "current_fact": "离线自测仅覆盖代码与数据一致性，不是外部证据或效果验证。"
+    },
+    {
+      "acceptance_id": "ACC-04",
+      "title": "12 模块完整课程与学习闭环",
+      "requirement": "12 个模块均具有可审学、可练习、可评价、可改进的完整课程版本。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "blocked",
+      "technical_pass_is_not_acceptance": false,
+      "current_fact": "9个有限草稿、3个blocked_source、10个草稿单元；完整12模块学习闭环未形成。"
+    },
+    {
+      "acceptance_id": "ACC-05",
+      "title": "来源、版本、段落与证据绑定",
+      "requirement": "每个目标/练习/评价可追溯到获批版本和源段；缺源明确标记而不以记忆填洞。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "blocked",
+      "technical_pass_is_not_acceptance": false,
+      "current_fact": "部分目标/练习有已核对定位，仍缺全范围专家审定、来源版本权威核对与项目清权；不能接受整项。"
+    },
+    {
+      "acceptance_id": "ACC-06",
+      "title": "真实佛学专家审阅与签署",
+      "requirement": "相应传承/语文学/教育评价合格具名专家独立逐项审阅并签署绑定版本的记录，未决项透明。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "blocked",
+      "technical_pass_is_not_acceptance": false,
+      "current_fact": "真实具名、合格、互不冲突的佛学专家审阅与签署为0。"
+    },
+    {
+      "acceptance_id": "ACC-07",
+      "title": "项目权利清关与再利用授权",
+      "requirement": "逐来源确认许可范围、版本、用途、渠道与地区；取得所需许可或不用；不以开放声明代替项目授权。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "blocked",
+      "technical_pass_is_not_acceptance": false,
+      "current_fact": "26个来源记录均无项目清权或授权原件，已获项目清权为0。"
+    },
+    {
+      "acceptance_id": "ACC-08",
+      "title": "模型评测真实执行与完整账本",
+      "requirement": "事先获批模型、预算、数据条款；36 槽或其他预注册方案真实完成/失败均可审计并保留原响应与费用。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "blocked",
+      "technical_pass_is_not_acceptance": false,
+      "current_fact": "36个模型槽全not_run，真实模型调用0，付费调用0。"
+    },
+    {
+      "acceptance_id": "ACC-09",
+      "title": "独立真实人工语义评分与仲裁",
+      "requirement": "真实输出产生后，由合格独立评分员按定版量表盲评、记载分歧/仲裁/信度。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "blocked",
+      "technical_pass_is_not_acceptance": false,
+      "current_fact": "无真实独立语义评分员、盲评或仲裁；真实人工语义评分0。"
+    },
+    {
+      "acceptance_id": "ACC-10",
+      "title": "真实用户小规模试用与学习数据",
+      "requirement": "获批后按预注册方案取得真实同意、参与、反馈、学习记录、退出和安全事件，并如实报告。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "blocked",
+      "technical_pass_is_not_acceptance": false,
+      "current_fact": "真实用户试用未启动，十类真实活动合计0；合成夹具不是用户数据。"
+    },
+    {
+      "acceptance_id": "ACC-11",
+      "title": "伦理、隐私与数据/法律审查",
+      "requirement": "在真人/真实数据前取得适用伦理、隐私、数据保护和法务审查，落实合法基础、同意、最小化、跨境、留存删除、申诉。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "blocked",
+      "technical_pass_is_not_acceptance": false,
+      "current_fact": "伦理、隐私、法务、数据治理真实批准/签署未提交。"
+    },
+    {
+      "acceptance_id": "ACC-12",
+      "title": "安全分诊、禁忌与转介的专业验证",
+      "requirement": "由有资质临床/危机专家审阅与本地核实，真实演练事件可审计；明确课程不替代医疗。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "blocked",
+      "technical_pass_is_not_acceptance": false,
+      "current_fact": "安全边界仅是作者侧草案与转介原则；无临床/安全专业核准或真实服务结果。"
+    },
+    {
+      "acceptance_id": "ACC-13",
+      "title": "发布合规、平台收费、未成年人及用户发布授权",
+      "requirement": "目标地区/平台政策、宗教内容、消费者/收费/自动决策/年龄保护获正式意见；用户单独授权发布和收费。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "blocked",
+      "technical_pass_is_not_acceptance": false,
+      "current_fact": "发布合规、平台收费、未成年人保护批准及用户发布授权未提交。"
+    },
+    {
+      "acceptance_id": "ACC-14",
+      "title": "GPT 独立复验与用户最终验收/正式冻结",
+      "requirement": "独立复审逐条查证、结果可重现；用户知情后在授权范围内明确验收、条件验收或不验收/冻结。",
+      "overall_status": "blocked",
+      "accepted": false,
+      "local_component_status": "blocked",
+      "technical_pass_is_not_acceptance": false,
+      "current_fact": "本地作者侧自测不等于独立验收；用户最终验收、正式冻结与发布授权未授予。"
+    }
+  ],
+  "not_applicable_note": "本候选不对任何最终验收项宣称不适用；某外部角色在旧细表中不适用，不取消该项总体验收要求。"
+}

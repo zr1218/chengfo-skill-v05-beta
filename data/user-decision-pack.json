@@ -1,0 +1,149 @@
+{
+  "schema_version": "chengfo-v05-completion-candidate-v0.4-user-decision-pack",
+  "generated_date": "2026-12-25",
+  "status": "ready_for_user_decisions_not_authorized",
+  "counts": {
+    "decisions": 6,
+    "approved": 0,
+    "external_sends": 0,
+    "payments": 0,
+    "recruitments": 0
+  },
+  "default": {
+    "hold_external_actions": true,
+    "release_decision": "blocked"
+  },
+  "decisions": [
+    {
+      "decision_id": "DEC-01",
+      "title": "专家审阅范围、报酬与联系授权",
+      "external_gate_ids": [
+        "EXT-01",
+        "EXT-02",
+        "EXT-03",
+        "EXT-04"
+      ],
+      "status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "requested_decision": "用户指定或批准可信机构/具名专家、语言、题量、审阅深度、报酬与附带条件。",
+      "concrete_next_step_once_approved": "先做小范围付费可行性询价；发送前展示具体人/机构与预算。",
+      "budget": "未承诺；用户须给出币种、金额/单价上限与停止条件后再询价或执行。",
+      "key_risk_or_constraint": "不能由 DSH 猜收件人、承诺宗教权威或替专家签署。",
+      "ready_author_materials": [
+        "data/module-integration-matrix.json",
+        "data/expert-review-dossiers.json",
+        "data/evidence-index.json",
+        "data/rights-clearance-dockets.json",
+        "data/external-evidence-registry.json"
+      ],
+      "recipient_policy": "发件人、实际收件人与渠道须由用户确认或批准；当前无任何发送或委任。"
+    },
+    {
+      "decision_id": "DEC-02",
+      "title": "权利清权与法律顾问委托",
+      "external_gate_ids": [
+        "EXT-05"
+      ],
+      "status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "requested_decision": "确认优先清权来源顺序、目标用途（内部/公开/收费）与法务预算。",
+      "concrete_next_step_once_approved": "逐来源询价或按小时预算；网页许可观察不作为法律意见。",
+      "budget": "未承诺；用户须给出币种、金额/单价上限与停止条件后再询价或执行。",
+      "key_risk_or_constraint": "未清权来源不得进入公开/商业发行；不能先发布后补票。",
+      "ready_author_materials": [
+        "data/module-integration-matrix.json",
+        "data/expert-review-dossiers.json",
+        "data/evidence-index.json",
+        "data/rights-clearance-dockets.json",
+        "data/external-evidence-registry.json"
+      ],
+      "recipient_policy": "发件人、实际收件人与渠道须由用户确认或批准；当前无任何发送或委任。"
+    },
+    {
+      "decision_id": "DEC-03",
+      "title": "真实模型评测提供方、费用硬上限与数据处理",
+      "external_gate_ids": [
+        "EXT-06"
+      ],
+      "status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "requested_decision": "选择获批模型/版本、授权预算、日志留存边界和停止规则。",
+      "concrete_next_step_once_approved": "先给 36 槽批次硬上限及分批/止损方案；实际报价以平台账单为准，不编造。",
+      "budget": "未承诺；用户须给出币种、金额/单价上限与停止条件后再询价或执行。",
+      "key_risk_or_constraint": "不输入未清权全文到禁止使用的第三方服务；无授权保持 not_run。",
+      "ready_author_materials": [
+        "data/module-integration-matrix.json",
+        "data/expert-review-dossiers.json",
+        "data/evidence-index.json",
+        "data/rights-clearance-dockets.json",
+        "data/external-evidence-registry.json"
+      ],
+      "recipient_policy": "发件人、实际收件人与渠道须由用户确认或批准；当前无任何发送或委任。"
+    },
+    {
+      "decision_id": "DEC-04",
+      "title": "独立人工语义评分员与仲裁",
+      "external_gate_ids": [
+        "EXT-07"
+      ],
+      "status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "requested_decision": "批准评分员资质、人数、盲法、时薪/总量、分歧仲裁与记录保存。",
+      "concrete_next_step_once_approved": "用 M4-11 评分规范与问题集估算轮次；真实分数只来自获批真人。",
+      "budget": "未承诺；用户须给出币种、金额/单价上限与停止条件后再询价或执行。",
+      "key_risk_or_constraint": "作者、模型或合成样本不能充真人评分；注意利益冲突与隐私。",
+      "ready_author_materials": [
+        "data/module-integration-matrix.json",
+        "data/expert-review-dossiers.json",
+        "data/evidence-index.json",
+        "data/rights-clearance-dockets.json",
+        "data/external-evidence-registry.json"
+      ],
+      "recipient_policy": "发件人、实际收件人与渠道须由用户确认或批准；当前无任何发送或委任。"
+    },
+    {
+      "decision_id": "DEC-05",
+      "title": "伦理/隐私审查和真实用户研究",
+      "external_gate_ids": [
+        "EXT-08",
+        "EXT-09"
+      ],
+      "status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "requested_decision": "指定审查机构/责任人、目标人群、上限、补偿、危机转介与数据保留。",
+      "concrete_next_step_once_approved": "取得适用审查/法务意见后再准备招募；先小样本且不收集未批准个人信息。",
+      "budget": "未承诺；用户须给出币种、金额/单价上限与停止条件后再询价或执行。",
+      "key_risk_or_constraint": "未获批准不得招募或收集真实数据；危机场景不得只靠关键词或未经核实的热线。",
+      "ready_author_materials": [
+        "data/module-integration-matrix.json",
+        "data/expert-review-dossiers.json",
+        "data/evidence-index.json",
+        "data/rights-clearance-dockets.json",
+        "data/external-evidence-registry.json"
+      ],
+      "recipient_policy": "发件人、实际收件人与渠道须由用户确认或批准；当前无任何发送或委任。"
+    },
+    {
+      "decision_id": "DEC-06",
+      "title": "公开发布、平台收费与最终冻结/验收",
+      "external_gate_ids": [
+        "EXT-10",
+        "EXT-11"
+      ],
+      "status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "requested_decision": "用户决定是否公开发布、发布位置/平台、收费、免费范围及正式冻结。",
+      "concrete_next_step_once_approved": "先审合规与验收证据，再决定发布；可继续仅在内部保留 blocked 候选。",
+      "budget": "未承诺；用户须给出币种、金额/单价上限与停止条件后再询价或执行。",
+      "key_risk_or_constraint": "不自行发布、不宣称绝对权威/保证开悟/全藏覆盖；正式冻结和收费由用户作出。",
+      "ready_author_materials": [
+        "data/module-integration-matrix.json",
+        "data/expert-review-dossiers.json",
+        "data/evidence-index.json",
+        "data/rights-clearance-dockets.json",
+        "data/external-evidence-registry.json"
+      ],
+      "recipient_policy": "发件人、实际收件人与渠道须由用户确认或批准；当前无任何发送或委任。"
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "schema_version": "chengfo-v05-completion-candidate-v0.4-rights-clearance-dockets",
+  "generated_date": "2026-12-25",
+  "status": "dockets_only_no_verified_clearance",
+  "counts": {
+    "sources_observed": 20,
+    "cleared": 0
+  },
+  "notice": "公有领域/CC/CBETA 或网页可访问的观察均不等于本项目已取得适用范围的授权。",
+  "sources": [
+    {
+      "source_id": "AI-M1",
+      "origins": [
+        "M4-4"
+      ],
+      "observed_titles": [
+        "M1 原创教学摘要"
+      ],
+      "rights_status_observed": [
+        "project_generated"
+      ],
+      "rights_basis_observed": [
+        "AI 生成的教学说明，未经专家审校。"
+      ],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "C-FAJIE",
+      "origins": [
+        "M4-4"
+      ],
+      "observed_titles": [
+        "法界次第初门"
+      ],
+      "rights_status_observed": [
+        "unconfirmed"
+      ],
+      "rights_basis_observed": [
+        "CBETA 数据库使用条件需核实。仅登记链接。"
+      ],
+      "project_cleared": false,
+      "associated_modules": [
+        "T2-L2"
+      ],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "C-HEART-COM",
+      "origins": [
+        "M4-4"
+      ],
+      "observed_titles": [
+        "般若心经正眼"
+      ],
+      "rights_status_observed": [
+        "unconfirmed"
+      ],
+      "rights_basis_observed": [
+        "版本及权利状态待核实。仅登记链接。"
+      ],
+      "project_cleared": false,
+      "associated_modules": [
+        "T2-L3",
+        "T4-L3"
+      ],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "C-HR",
+      "origins": [
+        "M4-4"
+      ],
+      "observed_titles": [
+        "般若波罗蜜多心经"
+      ],
+      "rights_status_observed": [
+        "public_domain_original"
+      ],
+      "rights_basis_observed": [
+        "古代汉译原文独立转录。依据维基文库所示古代文本；CBETA 仅作对照链接，未导入其数据库。"
+      ],
+      "project_cleared": false,
+      "associated_modules": [
+        "T2-L1",
+        "T2-L2",
+        "T2-L3",
+        "T4-L1",
+        "T4-L2",
+        "T4-L3"
+      ],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "MOD-SHENGYEN-HEART",
+      "origins": [
+        "M4-8"
+      ],
+      "observed_titles": [
+        "法鼓全集：二〇二〇紀念版．第七輯．心的經典"
+      ],
+      "rights_status_observed": [
+        "all_rights_reserved_presumption_unconfirmed"
+      ],
+      "rights_basis_observed": [
+        "現代出版書目；未見開放授權或本項目許可。"
+      ],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "P-DHP",
+      "origins": [
+        "M4-4"
+      ],
+      "observed_titles": [
+        "法句"
+      ],
+      "rights_status_observed": [
+        "public_domain_original"
+      ],
+      "rights_basis_observed": [
+        "仅录古代巴利原文短句。来源页面标注巴利原文为公有领域。现代译文未收录。"
+      ],
+      "project_cleared": false,
+      "associated_modules": [
+        "T1-L1",
+        "T1-L2",
+        "T1-L3",
+        "T4-L1",
+        "T4-L3"
+      ],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "SC-MN141-MS",
+      "origins": [
+        "M4-5"
+      ],
+      "observed_titles": [
+        "MN 141 Saccavibhaṅgasutta（中部第 141 经）"
+      ],
+      "rights_status_observed": [
+        "original_pali_text_regarded_as_public_domain_by_official_statement"
+      ],
+      "rights_basis_observed": [
+        "保存官方权利声明依据与归属，不替权利人签发许可，也不把网页可访问/公有领域声明等同于本项目扩量或发布授权。"
+      ],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "SC-SN56.11-MS",
+      "origins": [
+        "M4-5"
+      ],
+      "observed_titles": [
+        "SN 56.11 Dhammacakkappavattanasutta（相应部第 56 相应第 11 经）"
+      ],
+      "rights_status_observed": [
+        "original_pali_text_regarded_as_public_domain_by_official_statement"
+      ],
+      "rights_basis_observed": [
+        "保存官方权利声明依据与归属，不替权利人签发许可，也不把网页可访问/公有领域声明等同于本项目扩量或发布授权。"
+      ],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "SRC-COMM-84000-TOH3821",
+      "origins": [
+        "M4-9"
+      ],
+      "observed_titles": [
+        "藏传古典注疏：84000 Tengyur 占位记录，Toh 3821, An Extensive Commentary on “The Essence of the Perfection of Wisdom”（作者元数据：Praśāstrasena）"
+      ],
+      "rights_status_observed": [
+        "pending_no_license_or_availability_in_placeholder"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "SRC-ENG-84000-TOH21",
+      "origins": [
+        "M4-10",
+        "M4-9"
+      ],
+      "observed_titles": [
+        "84000 Toh 21 The Perfection of Wisdom in a Few Syllables 元数据",
+        "现代英译：84000, The Heart of the Perfection of Wisdom, the Blessed Mother（Toh 21），v1.0.14 (2024)"
+      ],
+      "rights_status_observed": [
+        "licence_mismatch_pending_resolution",
+        "observed_cc_by_nc_nd_3_0_pending_project_decision"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "SRC-PALI-SN56.11",
+      "origins": [
+        "M4-10"
+      ],
+      "observed_titles": [
+        "Dhammacakkappavattanasutta（SN 56.11）"
+      ],
+      "rights_status_observed": [
+        "project_clearance_pending"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "SRC-T0251-CBETA",
+      "origins": [
+        "M4-8"
+      ],
+      "observed_titles": [
+        "般若波羅蜜多心經"
+      ],
+      "rights_status_observed": [
+        "cc_by_nc_sa_4_0_observed_project_clearance_pending"
+      ],
+      "rights_basis_observed": [
+        "CBETA 官網核心授權與類別 A 列名；TEI 標題保留。古代經文、CBETA 新式標點與 TEI 編排的權利層次分開注意。"
+      ],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "SRC-T1712-CBETA",
+      "origins": [
+        "M4-8"
+      ],
+      "observed_titles": [
+        "般若波羅蜜多心經略疏"
+      ],
+      "rights_status_observed": [
+        "cc_by_nc_sa_4_0_observed_project_clearance_pending"
+      ],
+      "rights_basis_observed": [
+        "CBETA 官網核心授權與類別 A 第 33 冊《大正新脩大藏經》；注疏屬現代可著作權意義下的古典注疏編排，仍按 CBETA 聲明記錄。"
+      ],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "SRC-TIB-DEGE-TH21",
+      "origins": [
+        "M4-9"
+      ],
+      "observed_titles": [
+        "藏文原典见证：德格《甘珠尔》中的《薄伽梵母般若波罗蜜多心经》（Toh 21 对齐记录）"
+      ],
+      "rights_status_observed": [
+        "pending_no_explicit_digital_license_observed"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "SRC-TIB-THDL-TOH21",
+      "origins": [
+        "M4-10"
+      ],
+      "observed_titles": [
+        "Toh 21／Kt.D.22 藏文《般若波罗蜜多心经》电子见证"
+      ],
+      "rights_status_observed": [
+        "project_clearance_pending"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "SRC-TIB-TOH3821",
+      "origins": [
+        "M4-10"
+      ],
+      "observed_titles": [
+        "84000 Toh 3821《Prajñāpāramitāhṛdayaṭīkā》占位记录"
+      ],
+      "rights_status_observed": [
+        "unknown_no_reuse_assumed"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "SRC-ZH-CBETA-T0251",
+      "origins": [
+        "M4-10",
+        "M4-9"
+      ],
+      "observed_titles": [
+        "《般若波羅蜜多心經》（T08n0251）",
+        "汉传短本对照：CBETA 2026.R3, T08n0251《般若波羅蜜多心經》，唐玄奘译题署"
+      ],
+      "rights_status_observed": [
+        "cbta_public_statement_observed_project_clearance_pending",
+        "project_clearance_pending"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "SRC-ZH-CBETA-T1712",
+      "origins": [
+        "M4-10"
+      ],
+      "observed_titles": [
+        "《般若波羅蜜多心經略疏》（T33n1712）"
+      ],
+      "rights_status_observed": [
+        "project_clearance_pending"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "associated_modules": [],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "T-HEART-EN",
+      "origins": [
+        "M4-4"
+      ],
+      "observed_titles": [
+        "The Heart of the Perfection of Wisdom, the Blessed Mother"
+      ],
+      "rights_status_observed": [
+        "restricted"
+      ],
+      "rights_basis_observed": [
+        "译文适用 84000 条款。仅登记链接，署名待核实。"
+      ],
+      "project_cleared": false,
+      "associated_modules": [
+        "T3-L2",
+        "T3-L3",
+        "T4-L3"
+      ],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    },
+    {
+      "source_id": "T-HR",
+      "origins": [
+        "M4-4"
+      ],
+      "observed_titles": [
+        "般若心经（藏文长本）"
+      ],
+      "rights_status_observed": [
+        "public_domain_original"
+      ],
+      "rights_basis_observed": [
+        "仅转录古代藏文短句。84000 声明甘珠尔藏文原文为公有领域。见证本具体底本待核，现代译文和编排未收录。"
+      ],
+      "project_cleared": false,
+      "associated_modules": [
+        "T3-L1",
+        "T3-L2",
+        "T3-L3",
+        "T4-L1",
+        "T4-L2",
+        "T4-L3"
+      ],
+      "required_confirmation": [
+        "权利人/合格法律审核确认具体文本、译本或注疏的权属与许可依据",
+        "明确内部草稿、公开教学、平台发布、商业收费/衍生等适用范围内哪些获批",
+        "确认署名、版本/定位、再分发条件、地域/期限/撤回方式并绑定文件哈希"
+      ],
+      "status": "pending_no_verified_project_clearance",
+      "recorded_authorization_received": false,
+      "may_use_template_as_clearance": false
+    }
+  ]
+}

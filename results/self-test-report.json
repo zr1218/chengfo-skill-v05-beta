@@ -1,0 +1,273 @@
+{
+  "schema_version": "chengfo-v05-closeout-self-test-report-v0.1",
+  "checked_date": "2026-12-25",
+  "ok": true,
+  "status": "passed",
+  "command": "python3 -m unittest discover -s tests -p test_*.py -v",
+  "tests_run": 53,
+  "cases": [
+    {
+      "test": "test_acceptance_has_seven_views_and_no_passes",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_archive_member_traversal_rejected",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_archive_roundtrip_deterministic_and_refuses_tamper",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_cli_shared_workspace_before_and_after_subcommand",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_coverage_is_five_drafts_seven_blocked_zero_accepted",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_dependency_graph_and_readonly_baseline",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_experts_rights_authorizations_zero",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_external_register_requires_original_evidence_and_roles",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_generated_data_matches_recomputation_when_built",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_handoffs_are_unexecuted_and_dossier_unsent",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_integrated_module_sheet_preserves_scope_and_mapping_limits",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_integrated_truth_table_is_unique_and_fail_closed",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_ledger_has_22_measured_archives",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_m4_13_is_preserved_not_formally_frozen",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_model_slots_all_not_run_no_real_ratings",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_real_trial_all_zero_and_synthetic_not_counted",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_release_decision_is_fail_closed_blocked",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_rights_dockets_offer_no_clearance_or_fake_authorization",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_static_manifest_and_tamper_detection",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_task_traceability_separates_local_delivery_from_real_gates",
+      "module": "test_closeout.CloseoutTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_all_recomputed_boundaries_hold_on_current_generated_data",
+      "module": "test_oneshot.OneShotConsolidationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_all_twelve_modules_keep_author_drafts_distinct_from_acceptable_course",
+      "module": "test_oneshot.OneShotConsolidationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_owner_pack_is_complete_editable_drafts_but_never_sent_or_approved",
+      "module": "test_oneshot.OneShotConsolidationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_predecessor_baseline_and_recheck_are_bound_to_the_same_bytes",
+      "module": "test_oneshot.OneShotConsolidationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_qa_trace_audit_is_mechanical_not_real_evaluation",
+      "module": "test_oneshot.OneShotConsolidationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_report_links_exist_and_newline_fix_holds_in_rendered_docs",
+      "module": "test_oneshot.OneShotConsolidationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_safety_contract_is_six_unapproved_author_drafts",
+      "module": "test_oneshot.OneShotConsolidationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_tampered_state_or_real_world_upgrade_is_rejected",
+      "module": "test_oneshot.OneShotConsolidationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_unified_rights_is_observation_only_and_does_not_merge_clearance",
+      "module": "test_oneshot.OneShotConsolidationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_author_layer_is_structurally_complete_without_formal_acceptance",
+      "module": "test_public_beta.PublicBetaTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_beta_readiness_authorizes_only_unreviewed_public_testing",
+      "module": "test_public_beta.PublicBetaTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_public_beta_cli_emits_readiness_without_overclaiming_and_writes_no_files",
+      "module": "test_public_beta.PublicBetaTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_public_beta_guide_and_release_notes_exist_and_state_unreviewed_status",
+      "module": "test_public_beta.PublicBetaTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_truth_tables_and_summary_separate_beta_readiness_from_blocked_release",
+      "module": "test_public_beta.PublicBetaTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_build_course_pack_contract",
+      "module": "test_v05_deepening.CoursePackBuilderTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_all_expected_generated_files_are_present_together",
+      "module": "test_v05_deepening.GeneratedArtifactTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_generated_source_discovery",
+      "module": "test_v05_deepening.GeneratedArtifactTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_generated_witness_verification",
+      "module": "test_v05_deepening.GeneratedArtifactTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_generated_course_pack_contract",
+      "module": "test_v05_deepening.GeneratedCoursePackTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_generated_truth_table_counts",
+      "module": "test_v05_deepening.GeneratedTruthTableTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_generated_truth_table_release_blocked_and_not_complete",
+      "module": "test_v05_deepening.GeneratedTruthTableTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_v05_course_is_importable",
+      "module": "test_v05_deepening.PlannedModuleImportTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_v05_is_importable",
+      "module": "test_v05_deepening.PlannedModuleImportTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_v05_sources_is_importable",
+      "module": "test_v05_deepening.PlannedModuleImportTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_build_v05_returns_valid_payloads",
+      "module": "test_v05_deepening.V05BuilderInMemoryTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_build_sources_returns_valid_documents_in_memory",
+      "module": "test_v05_deepening.WitnessVerificationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_commentary_evidence_stores_bounded_excerpt_not_whole_node",
+      "module": "test_v05_deepening.WitnessVerificationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_new_pali_rights_notes_do_not_invent_prior_clearance",
+      "module": "test_v05_deepening.WitnessVerificationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_verify_witnesses_counts_hashes_and_anchors",
+      "module": "test_v05_deepening.WitnessVerificationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_verify_witnesses_detects_changed_anchor_text",
+      "module": "test_v05_deepening.WitnessVerificationTests",
+      "result": "ok"
+    },
+    {
+      "test": "test_verify_witnesses_detects_changed_witness_bytes",
+      "module": "test_v05_deepening.WitnessVerificationTests",
+      "result": "ok"
+    }
+  ],
+  "failures": "",
+  "exit_code": 0,
+  "environment": {
+    "python": "3.10",
+    "workspace_env": "CHENGFO_WORKSPACE"
+  },
+  "scope": "Offline unit tests using supplied records and small synthetic temp fixtures. They do not execute real-world trials, calls, reviews or rights actions.",
+  "note": "Elapsed wall time is omitted so the archived report is deterministic; raw logs may differ in timing."
+}

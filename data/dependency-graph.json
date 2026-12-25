@@ -1,0 +1,573 @@
+{
+  "schema_version": "chengfo-v05-closeout-dependency-graph-v0.1",
+  "generated_date": "2026-12-25",
+  "status": "expanded_audit_view_not_upstream_rewrite",
+  "basis": "M1 through M4-12 direct edges are read from the supplied M4-13 version-ledger (legacy M2/M3 mapped to M2-1/M3-1); the candidate's own M4-13 direct input edge is added for this audit and not back-written. Upstream manifests are unchanged; these edges are not a new GPT certification of dependency completeness.",
+  "nodes": [
+    "M1",
+    "M2-1",
+    "M2-2",
+    "M2-3",
+    "M3-1",
+    "M3-2",
+    "M3-3",
+    "M3-4",
+    "M3-5",
+    "M4-1",
+    "M4-10",
+    "M4-11",
+    "M4-12",
+    "M4-13",
+    "M4-2",
+    "M4-3",
+    "M4-4",
+    "M4-5",
+    "M4-6",
+    "M4-7",
+    "M4-8",
+    "M4-9"
+  ],
+  "edges": [
+    {
+      "from": "M1",
+      "to": "M2-1",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M2-1",
+      "to": "M2-2",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M1",
+      "to": "M2-2",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M2-2",
+      "to": "M2-3",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M2-1",
+      "to": "M2-3",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M2-1",
+      "to": "M3-1",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M1",
+      "to": "M3-1",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M3-1",
+      "to": "M3-2",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M1",
+      "to": "M3-2",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M3-1",
+      "to": "M3-3",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M3-2",
+      "to": "M3-3",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M3-3",
+      "to": "M3-4",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M3-4",
+      "to": "M3-5",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M3-3",
+      "to": "M3-5",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M3-5",
+      "to": "M4-1",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M3-2",
+      "to": "M4-1",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M2-2",
+      "to": "M4-1",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-1",
+      "to": "M4-2",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M3-5",
+      "to": "M4-2",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-1",
+      "to": "M4-3",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-2",
+      "to": "M4-3",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M3-5",
+      "to": "M4-3",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-3",
+      "to": "M4-4",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M2-3",
+      "to": "M4-4",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-4",
+      "to": "M4-5",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M2-1",
+      "to": "M4-5",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-5",
+      "to": "M4-6",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-4",
+      "to": "M4-6",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-6",
+      "to": "M4-7",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-5",
+      "to": "M4-7",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-4",
+      "to": "M4-8",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-5",
+      "to": "M4-8",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-6",
+      "to": "M4-8",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-7",
+      "to": "M4-8",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-8",
+      "to": "M4-9",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-7",
+      "to": "M4-9",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-6",
+      "to": "M4-9",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-9",
+      "to": "M4-10",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-8",
+      "to": "M4-10",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-7",
+      "to": "M4-10",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-10",
+      "to": "M4-11",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-9",
+      "to": "M4-11",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-8",
+      "to": "M4-11",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-10",
+      "to": "M4-12",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-11",
+      "to": "M4-12",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-4",
+      "to": "M4-13",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-6",
+      "to": "M4-13",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-7",
+      "to": "M4-13",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-8",
+      "to": "M4-13",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-9",
+      "to": "M4-13",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-10",
+      "to": "M4-13",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-11",
+      "to": "M4-13",
+      "meaning": "predecessor precedes dependent"
+    },
+    {
+      "from": "M4-12",
+      "to": "M4-13",
+      "meaning": "predecessor precedes dependent"
+    }
+  ],
+  "missing_references": [],
+  "transitive_predecessors": {
+    "M1": [],
+    "M2-1": [
+      "M1"
+    ],
+    "M2-2": [
+      "M1",
+      "M2-1"
+    ],
+    "M2-3": [
+      "M1",
+      "M2-1",
+      "M2-2"
+    ],
+    "M3-1": [
+      "M1",
+      "M2-1"
+    ],
+    "M3-2": [
+      "M1",
+      "M2-1",
+      "M3-1"
+    ],
+    "M3-3": [
+      "M1",
+      "M2-1",
+      "M3-1",
+      "M3-2"
+    ],
+    "M3-4": [
+      "M1",
+      "M2-1",
+      "M3-1",
+      "M3-2",
+      "M3-3"
+    ],
+    "M3-5": [
+      "M1",
+      "M2-1",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4"
+    ],
+    "M4-1": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5"
+    ],
+    "M4-10": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M2-3",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5",
+      "M4-1",
+      "M4-2",
+      "M4-3",
+      "M4-4",
+      "M4-5",
+      "M4-6",
+      "M4-7",
+      "M4-8",
+      "M4-9"
+    ],
+    "M4-11": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M2-3",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5",
+      "M4-1",
+      "M4-10",
+      "M4-2",
+      "M4-3",
+      "M4-4",
+      "M4-5",
+      "M4-6",
+      "M4-7",
+      "M4-8",
+      "M4-9"
+    ],
+    "M4-12": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M2-3",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5",
+      "M4-1",
+      "M4-10",
+      "M4-11",
+      "M4-2",
+      "M4-3",
+      "M4-4",
+      "M4-5",
+      "M4-6",
+      "M4-7",
+      "M4-8",
+      "M4-9"
+    ],
+    "M4-13": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M2-3",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5",
+      "M4-1",
+      "M4-10",
+      "M4-11",
+      "M4-12",
+      "M4-2",
+      "M4-3",
+      "M4-4",
+      "M4-5",
+      "M4-6",
+      "M4-7",
+      "M4-8",
+      "M4-9"
+    ],
+    "M4-2": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5",
+      "M4-1"
+    ],
+    "M4-3": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5",
+      "M4-1",
+      "M4-2"
+    ],
+    "M4-4": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M2-3",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5",
+      "M4-1",
+      "M4-2",
+      "M4-3"
+    ],
+    "M4-5": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M2-3",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5",
+      "M4-1",
+      "M4-2",
+      "M4-3",
+      "M4-4"
+    ],
+    "M4-6": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M2-3",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5",
+      "M4-1",
+      "M4-2",
+      "M4-3",
+      "M4-4",
+      "M4-5"
+    ],
+    "M4-7": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M2-3",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5",
+      "M4-1",
+      "M4-2",
+      "M4-3",
+      "M4-4",
+      "M4-5",
+      "M4-6"
+    ],
+    "M4-8": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M2-3",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5",
+      "M4-1",
+      "M4-2",
+      "M4-3",
+      "M4-4",
+      "M4-5",
+      "M4-6",
+      "M4-7"
+    ],
+    "M4-9": [
+      "M1",
+      "M2-1",
+      "M2-2",
+      "M2-3",
+      "M3-1",
+      "M3-2",
+      "M3-3",
+      "M3-4",
+      "M3-5",
+      "M4-1",
+      "M4-2",
+      "M4-3",
+      "M4-4",
+      "M4-5",
+      "M4-6",
+      "M4-7",
+      "M4-8"
+    ]
+  },
+  "no_missing_reference": true,
+  "acyclic": true,
+  "m4_13_direct_inputs_in_candidate": [
+    "M4-4",
+    "M4-6",
+    "M4-7",
+    "M4-8",
+    "M4-9",
+    "M4-10",
+    "M4-11",
+    "M4-12"
+  ]
+}

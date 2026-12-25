@@ -1,0 +1,104 @@
+{
+  "schema_version": "chengfo-v05-oneshot-local-work-ledger-v0.1",
+  "generated_date": "2026-12-24",
+  "status": "author_side_consolidation_complete_limited_to_recorded_work_only",
+  "overall": {
+    "release_decision": "blocked",
+    "v05_or_v06_complete": false,
+    "modules_full_course_complete": 0,
+    "accepted_modules": 0,
+    "external_actions_taken": 0,
+    "real_world_evidence_changed": false
+  },
+  "counts_current": {
+    "modules": 12,
+    "limited_drafts": 9,
+    "blocked_source": 3,
+    "accepted": 0,
+    "draft_units": 10,
+    "author_objectives": 37,
+    "real_expert_signatures": 0,
+    "rights_cleared_sources": 0,
+    "real_model_runs": 0,
+    "real_human_semantic_ratings": 0,
+    "real_user_trials": 0
+  },
+  "local_streams": [
+    {
+      "stream": "A_facts_and_baseline",
+      "status": "local_deliverable_ready",
+      "produces": [
+        "oneshot-source-rights-unified.json",
+        "predecessor-baseline.json",
+        "module-closure-tracker.json"
+      ],
+      "limit": "只重算本地字节和记录，不认证外部事实。"
+    },
+    {
+      "stream": "B_expert_and_rights_materials",
+      "status": "local_handoff_ready_external_blocked",
+      "produces": [
+        "oneshot-owner-action-pack.json",
+        "OWNER-ACTION-PACK.md"
+      ],
+      "limit": "26来源无清权，真实专家/授权0；11请求未发送。"
+    },
+    {
+      "stream": "C_course_path",
+      "status": "limited_drafts_and_gap_brief_only",
+      "produces": [
+        "oneshot-course-path.json",
+        "module-closure-tracker.json"
+      ],
+      "limit": "9有限草稿/3blocked_source，12模块均未接受。"
+    },
+    {
+      "stream": "D_questions_and_safety",
+      "status": "local_audit_ready_external_blocked",
+      "produces": [
+        "oneshot-qa-trace-audit.json",
+        "oneshot-safety-contract.json"
+      ],
+      "limit": "52题作者侧+9机械合成探针+6安全草案不等于真实评测/临床安全。"
+    },
+    {
+      "stream": "E_deliverables_and_trial_pack",
+      "status": "internal_handoff_ready_real_trial_not_started",
+      "produces": [
+        "oneshot-owner-action-pack.json",
+        "REPORT-ONE-SHOT.md",
+        "TRUTH-TABLE-ONE-SHOT.md"
+      ],
+      "limit": "真实用户0/十类活动0；不发布、不收费、不采集个人数据。"
+    },
+    {
+      "stream": "F_reproducible_validation",
+      "status": "local_technical_checks_passed",
+      "produces": [
+        "tests/test_oneshot.py",
+        "validation-report.json",
+        "manifest.json",
+        "independent-extraction-verification.json"
+      ],
+      "limit": "同作者自动复跑不是独立验收。"
+    }
+  ],
+  "local_counts": {
+    "unified_rights_source_rows": 26,
+    "external_gate_requests": 11,
+    "user_decisions_listed": 6,
+    "acceptance_items_blocked": 14,
+    "acceptance_local_technical_pass_only": 2,
+    "tracked_modules": 12,
+    "qa_items_audited": 52,
+    "mechanical_synthetic_probes_rerun": 9,
+    "security_boundary_drafts": 6,
+    "safety_professional_approvals": 0
+  },
+  "what_this_does_not_do": [
+    "它不把工作底稿或自动检查转换成外部证据。",
+    "它不补造三个blocked_source模块，不以常识替代原典、传承注疏和专家审阅。",
+    "它不启动真实模型/人工/用户评测，不发送任何外联，不授予发布、收费或冻结。",
+    "即使本地整理到此结束，成佛V0.5/0.6也未被验收；后续实质闭环取决于外部原件和用户决定。"
+  ]
+}

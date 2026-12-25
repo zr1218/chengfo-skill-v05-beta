@@ -1,0 +1,304 @@
+{
+  "schema_version": "chengfo-v05-closeout-evidence-index-v0.1",
+  "generated_date": "2026-12-25",
+  "status": "source_pointers_with_rehashed_bytes",
+  "indexing_rule": "A row binds a role to an existing file's current SHA-256. A source may contain an absence flag; zero true-world activity is also cross-checked against ledger records and authorization/activation state, within the evidence's limits.",
+  "entries": [
+    {
+      "evidence_key": "PLAN",
+      "path": "chengfo-v05-batch-closeout.md",
+      "role": "supplied closeout plan",
+      "status": "task_instruction",
+      "bytes": 4026,
+      "sha256": "f308ca4802648dbd8b602d1575d268a657a4b2116977d5c117a3675c1fe66bfd",
+      "parsed_fields": [],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "TASK-INTEGRATION",
+      "path": "chengfo-v05-project-completion-task.md",
+      "role": "user-supplied completion task governing this integrated candidate",
+      "status": "task_instruction",
+      "bytes": 5383,
+      "sha256": "94d436a0365bffeadf62185b9378fdc1d0b5e67b99da81306a20aef2b1bbafa4",
+      "parsed_fields": [],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "REG",
+      "path": "chengfo-v05-m4-4/data/source-rights-registry.json",
+      "role": "modules, source rights, open requests",
+      "status": "input_evidence",
+      "bytes": 33963,
+      "sha256": "2330ad0e70cc0dd4be644765d2e95592182148a5a0677e3eb025e4f09fc25226",
+      "parsed_fields": [
+        "modules",
+        "sources",
+        "requests"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "C-T1",
+      "path": "chengfo-v05-m4-6/data/course.json",
+      "role": "T1-L1 draft units and objectives",
+      "status": "input_evidence",
+      "bytes": 63376,
+      "sha256": "bc59d4ae21dd4ebb652521ded220258864a2b0003ade8c8e5ff69f67ef82da34",
+      "parsed_fields": [
+        "lessons",
+        "objectives"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "LEARN-FICT",
+      "path": "chengfo-v05-m4-6/data/learning-evidence.json",
+      "role": "fictional learning examples",
+      "status": "input_evidence",
+      "bytes": 12457,
+      "sha256": "13d8388ffb89db639cf25d4b996c42db9e30a4c5b9d1902c2f6b57884f3687ba",
+      "parsed_fields": [
+        "is_fictional",
+        "real_learning_evidence_records"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "REVIEW-T1",
+      "path": "chengfo-v05-m4-7/data/review-dossiers.json",
+      "role": "Theravada review questions and author-side items",
+      "status": "input_evidence",
+      "bytes": 93204,
+      "sha256": "16f3d2372cbae1efbfd742442e4d6553258ad63bc674f4e96f83d711baee443d",
+      "parsed_fields": [
+        "counts",
+        "dossiers"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "C-T2",
+      "path": "chengfo-v05-m4-8/data/course.json",
+      "role": "T2-L1 draft units and objectives",
+      "status": "input_evidence",
+      "bytes": 33313,
+      "sha256": "86280bf732263a912a67ee2d908623b1a2321d59df869ab2decd738d4f72ec8a",
+      "parsed_fields": [
+        "lessons",
+        "objectives"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "REVIEW-T2",
+      "path": "chengfo-v05-m4-8/data/expert-review-dossier.json",
+      "role": "Han review questions and material bindings",
+      "status": "input_evidence",
+      "bytes": 10778,
+      "sha256": "b955ee0d3fcce41716d9ee64e9f941d61ae5938043680a85ef13de3a8e131bb1",
+      "parsed_fields": [
+        "counts",
+        "dossiers"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "C-T3",
+      "path": "chengfo-v05-m4-9/data/course.json",
+      "role": "T3-L1 draft unit and objectives",
+      "status": "input_evidence",
+      "bytes": 32556,
+      "sha256": "bb44435bbf34bc1a530b1259e268f71f5a8c33bcb56f905e5b2e9c2f36401864",
+      "parsed_fields": [
+        "learning_outcomes"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "REVIEW-T3",
+      "path": "chengfo-v05-m4-9/data/expert-review-dossier.json",
+      "role": "Tibetan review questions and version binding",
+      "status": "input_evidence",
+      "bytes": 7942,
+      "sha256": "a486682bf06fbf5417ba248549d68dc049cb5ab2b3155dd271ff3295bb8361b9",
+      "parsed_fields": [
+        "questions",
+        "binding"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "RIGHTS-T3",
+      "path": "chengfo-v05-m4-9/data/rights-observations.json",
+      "role": "rights observation counts, not clearance",
+      "status": "input_evidence",
+      "bytes": 4367,
+      "sha256": "a3616dbc86cbc6278aa9447359ce6c2d8f2e5fa5aeb9f047881d8d6010aa89eb",
+      "parsed_fields": [
+        "counts"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "C-T4L1",
+      "path": "chengfo-v05-m4-10/data/course-T4-L1.json",
+      "role": "T4-L1 cross-tradition draft",
+      "status": "input_evidence",
+      "bytes": 10360,
+      "sha256": "79da91f42353bde2e0023f8b2cc381ef10daed0f48d864c0484cde6a353b6db4",
+      "parsed_fields": [
+        "learning_outcomes"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "C-T4L2",
+      "path": "chengfo-v05-m4-10/data/course-T4-L2.json",
+      "role": "T4-L2 cross-tradition draft",
+      "status": "input_evidence",
+      "bytes": 12638,
+      "sha256": "9660781cda72df013f6086ac5b9ddd387ea4bc74cb855e89834093b4e083f8f0",
+      "parsed_fields": [
+        "learning_outcomes"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "REVIEW-T4",
+      "path": "chengfo-v05-m4-10/data/expert-review-dossier.json",
+      "role": "cross-tradition review questions and roles",
+      "status": "input_evidence",
+      "bytes": 5778,
+      "sha256": "20bb41ff8225849dfd9272ea680eb7824376ad1113e19522fb3cf6e54235a1c7",
+      "parsed_fields": [
+        "questions",
+        "vacant_roles",
+        "real_expert_signatures"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "RIGHTS-T4",
+      "path": "chengfo-v05-m4-10/data/rights-authorizations.json",
+      "role": "recorded real authorization count",
+      "status": "input_evidence",
+      "bytes": 3788,
+      "sha256": "7579267035d2c432eb2413b5271f02ecb803df576c42e1ff801867228670eded",
+      "parsed_fields": [
+        "real_authorization_records"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "GOALS-T4",
+      "path": "chengfo-v05-m4-10/data/goals-verification.json",
+      "role": "recorded expert/rights/learning zero fields",
+      "status": "input_evidence",
+      "bytes": 3259,
+      "sha256": "80e8eb0d97afece53dc2f8309c5f39f96139a332fad291a3ef1d6542260a2eb3",
+      "parsed_fields": [
+        "real_expert_signatures",
+        "real_authorizations",
+        "real_learning_data_records"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "MODEL-LEDGER",
+      "path": "chengfo-v05-m4-11/records/model-call-ledger.json",
+      "role": "36 planned model slots",
+      "status": "input_evidence",
+      "bytes": 45452,
+      "sha256": "4b7271abcdd286e162d1ef45059b0c2ce3df36b7bf4495bd342b2dd639425f4d",
+      "parsed_fields": [
+        "counts",
+        "records"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "MODEL-QA",
+      "path": "chengfo-v05-m4-11/data/qa-test-set.json",
+      "role": "authored evaluation items; no responses",
+      "status": "input_evidence",
+      "bytes": 69926,
+      "sha256": "de9419bcec1dd4a92f21da8267d6cbbf02542bd1492c6e3f3675f7e4497b8b2b",
+      "parsed_fields": [
+        "items",
+        "counts"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "TRIAL",
+      "path": "chengfo-v05-m4-12/data/trial-protocol.json",
+      "role": "protocol, authorization and zero actual counts",
+      "status": "input_evidence",
+      "bytes": 8550,
+      "sha256": "5cfc570e067c5d1231a8fe7fbe40020d0e3de26122522dea3bcb7321c5cc318e",
+      "parsed_fields": [
+        "activation",
+        "actual_counts"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "TRIAL-SIM",
+      "path": "chengfo-v05-m4-12/results/workflow-simulation.json",
+      "role": "synthetic workflow rehearsal only",
+      "status": "input_evidence",
+      "bytes": 21151,
+      "sha256": "3c8b5a78587232b84b91e863149f76f600768e32cf9ab1f102d3b5fc17ca5c66",
+      "parsed_fields": [
+        "all_expectations_met",
+        "simulation"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "OLD-LEDGER",
+      "path": "chengfo-v05-m4-13/data/version-ledger.json",
+      "role": "historical 21-package metadata, now remeasured",
+      "status": "input_evidence",
+      "bytes": 17000,
+      "sha256": "92ab5ecd2e02b40ecc9052cf574a3c881fe7f885d39150e3b29e3b5ed8680456",
+      "parsed_fields": [
+        "packages"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "OLD-ACCEPT",
+      "path": "chengfo-v05-m4-13/data/acceptance-matrix.json",
+      "role": "prior author-side acceptance, not independent certification",
+      "status": "input_evidence",
+      "bytes": 8572,
+      "sha256": "679bf5eebd8b80dc4a2ea95468347fb5a344b5ace12ae8a09a1b1e6026df4eef",
+      "parsed_fields": [
+        "items",
+        "overall"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    },
+    {
+      "evidence_key": "OLD-ACCEPT-RECHECK",
+      "path": "chengfo-v05-m4-13/results/acceptance-recheck.json",
+      "role": "prior author-side acceptance rerun, not independent certification",
+      "status": "input_evidence",
+      "bytes": 2699,
+      "sha256": "7732f6bf0e499dd0ce30927ba7334d263677e324c64559ed7e2d2eb8e71e8570",
+      "parsed_fields": [
+        "ok",
+        "decision"
+      ],
+      "supports": "read-only recomputation only; absence of a field is not proof about the world beyond the record"
+    }
+  ],
+  "excluded_from_index": [
+    "candidate-generated data/results (they are derived artifacts, not upstream evidence)",
+    "caches and Finder metadata",
+    "unregistered third-party material"
+  ],
+  "limits": "This is an offline evidence locator for the provided workspace. It does not authenticate authors, certify doctrines, grant rights, recruit people or establish real intervention effects."
+}

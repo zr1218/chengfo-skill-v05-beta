@@ -1,0 +1,897 @@
+{
+  "schema_version": "chengfo-v05-closeout-expert-review-dossiers-v0.1",
+  "generated_date": "2026-12-25",
+  "status": "four_author_side_review_handoffs_not_sent",
+  "counts": {
+    "dossiers": 4,
+    "questions": 43,
+    "assigned_real_experts": 0,
+    "recorded_real_signatures": 0,
+    "externally_sent": 0
+  },
+  "notice": "四份均为待外送副本/索引，零任命、零真实回应、零签署。题面和上游版本哈希来源已标明；不能把问题数或空白签名栏解释为实质审阅完成。",
+  "dossiers": [
+    {
+      "review_id": "EXP-THERAVADA-DRAFT-001",
+      "tradition": "南传",
+      "focus": "修学次第、巴利/汉译术语与经证",
+      "required_expertise": "南传佛教义理与巴利文献；能核对相应部/中部等源文、译本与注释边界。",
+      "status": "draft_for_external_review_not_sent",
+      "assigned_experts": 0,
+      "real_signatures": 0,
+      "existing_draft_modules": [
+        "T1-L1"
+      ],
+      "not_yet_written_modules": [
+        "T1-L2",
+        "T1-L3"
+      ],
+      "source_dossier": {
+        "path": "chengfo-v05-m4-7/data/review-dossiers.json",
+        "sha256": "16f3d2372cbae1efbfd742442e4d6553258ad63bc674f4e96f83d711baee443d"
+      },
+      "current_material_hashes": [
+        {
+          "path": "chengfo-v05-m4-6/data/course.json",
+          "sha256": "bc59d4ae21dd4ebb652521ded220258864a2b0003ade8c8e5ff69f67ef82da34"
+        },
+        {
+          "path": "chengfo-v05-m4-7/data/review-dossiers.json",
+          "sha256": "16f3d2372cbae1efbfd742442e4d6553258ad63bc674f4e96f83d711baee443d"
+        }
+      ],
+      "recorded_version_bindings": [
+        {
+          "dossier_id": "DOSSIER-T1-L1-L01-v0.1",
+          "lesson_id": "T1-L1-L01",
+          "course_version": "v0.1-author-draft-2026-12-22",
+          "recorded_lesson_draft_sha256": "90e8423348a69d119827bd4cbfff7257801d8549dc501c5e7c7d0ca0fb16f8a0",
+          "recorded_dossier_sha256": "96ad703d0aeda7d9fb6524f7f2af0bf87f7336852cf456fac8e5dbf6e6d98c5b"
+        },
+        {
+          "dossier_id": "DOSSIER-T1-L1-L02-v0.1",
+          "lesson_id": "T1-L1-L02",
+          "course_version": "v0.1-author-draft-2026-12-22",
+          "recorded_lesson_draft_sha256": "420ed7704797fa2b3e94250e788521cc89fa7718db1ebc4e490b5a20279d1607",
+          "recorded_dossier_sha256": "8b7516cb46ed18d43864c5dadd07eae778e4764199ad7c970c22c908cca2f8c0"
+        }
+      ],
+      "author_side_counts": {
+        "dossiers": 2,
+        "review_items": 82,
+        "dossier_questions": 10,
+        "item_question_links": 131,
+        "evidence_locator_entries": 23,
+        "distinct_evidence_items_referenced": 11,
+        "distinct_segments_referenced": 63,
+        "pending_verification_items": 18
+      },
+      "questions": [
+        {
+          "question_id": "REV-L01-Q1",
+          "topic_or_role": "四谛术语与初学者表述",
+          "question": "本课对苦、集、灭、道的初步指向与中文工作标签是否准确、适龄适学？哪些表述需要改写或补充限定？",
+          "audience_if_authored": "南传佛学/巴利语专家",
+          "linked_refs": [
+            "OBJ-L01-01"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "REV-L01-Q2",
+          "topic_or_role": "三转十二行相结构表",
+          "question": "四谛各三转的“如实知见／应作／已作”工作性概括，以及苦遍知、集应断、灭应证、道应修与已遍知、已断、已证、已修的表是否准确？请指出任何句式或译词风险。",
+          "audience_if_authored": "南传佛学/巴利语专家",
+          "linked_refs": [
+            "OBJ-L01-02"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "REV-L01-Q3",
+          "topic_or_role": "语境与选文范围",
+          "question": "先以 SN 56.11 为初学主经、把 MN 141 的分说留到第二课，是否合适？第一课对初转法轮语境、两种极端与八正道只作导览，是否足以支撑所列目标？",
+          "audience_if_authored": "南传佛学/教学设计专家",
+          "linked_refs": [
+            "OBJ-L01-01",
+            "OBJ-L01-02",
+            "OBJ-L01-03"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "REV-L01-Q4",
+          "topic_or_role": "误解答疑与证量边界",
+          "question": "“苦谛不等于心情不好”“灭谛不等于压抑感受”“文言中的证言不等于学习者证量”等表述是否有教义偏差或过度简化？",
+          "audience_if_authored": "南传佛学专家",
+          "linked_refs": [
+            "OBJ-L01-01",
+            "OBJ-L01-02"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "REV-L01-Q5",
+          "topic_or_role": "底本、译文与引文边界",
+          "question": "本稿没有任何经典原文或现代译文逐字引用，仅用作者改写与段落定位。若未来获授权，哪些短句或术语最值得原文呈现？在此之前还需哪些版本或译名审校？",
+          "audience_if_authored": "南传佛学/文献专家",
+          "linked_refs": [
+            "OBJ-L01-01",
+            "OBJ-L01-02"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "REV-L02-Q1",
+          "topic_or_role": "正思惟与意向层次",
+          "question": "将 sammāsaṅkappa 工作性译为“正思惟”、用“意向”作初学解释，并概括为出离、无瞋、无害，是否准确？与现代心理学“动机”的区分如何表述更妥当？",
+          "audience_if_authored": "南传佛学/巴利语专家",
+          "linked_refs": [
+            "OBJ-L02-01"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "REV-L02-Q2",
+          "topic_or_role": "正语、正业、正命的遮止与术语",
+          "question": "本课对正语（离妄语、离间语、粗恶语、杂秽语）、正业（离杀生、不与取、邪淫）、正命（舍邪命、以正命生活）的概括是否适合初学？哪些中文用词、范围或必要条件需要补充？",
+          "audience_if_authored": "南传佛学/戒学专家",
+          "linked_refs": [
+            "OBJ-L02-01"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "REV-L02-Q3",
+          "topic_or_role": "正命职业清单与初学限度",
+          "question": "本课证据未提供完整职业清单，故避免断言“合法即正命”或列出职业名单。这样的处理是否恰当？在初阶试点中应否加入任何不越出本经的说明？",
+          "audience_if_authored": "南传佛学/戒学专家",
+          "linked_refs": [
+            "OBJ-L02-01"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "REV-L02-Q4",
+          "topic_or_role": "三个作者编写的情境",
+          "question": "三个虚构情境及示例建议是否会过度道德诊断、把复杂职场伦理简化为个人动机，或把作者脚手架误认为经文？如何改写更符合初学与不伤害原则？",
+          "audience_if_authored": "南传佛学/教学伦理专家",
+          "linked_refs": [
+            "OBJ-L02-02"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "REV-L02-Q5",
+          "topic_or_role": "完整言行动机因果论证缺口",
+          "question": "M4-5 将“言行因果的完整经文论证”列为开放缺口。依据 MN 141 的这些段落和四谛语境，可支持到什么程度？要关闭缺口，建议补充哪些最小必要经文、注疏或论证步骤？",
+          "audience_if_authored": "南传佛学/注疏与戒学专家",
+          "linked_refs": [
+            "OBJ-L02-03"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        }
+      ],
+      "limits": [
+        "两卷共 10 问是作者待答问题，非专家回答；82 个审阅项、18 个待验证项也不等于外部结论。",
+        "T1-L1 草稿审阅不能替代 T1-L2/L3 的补源、成稿与单独审阅；不得以一传统名义覆盖全路径。"
+      ]
+    },
+    {
+      "review_id": "EXP-HAN-DRAFT-001",
+      "tradition": "汉传",
+      "focus": "汉传经论、注疏、CBETA/大正藏版本与教学表述",
+      "required_expertise": "汉传佛教经论与注疏义理，能核对 CBETA/大正藏版本与行号；若审法藏《略疏》层次，需能辨识华严教学与相关汉传宗派差异。; 初阶宗教/人文课程设计与评价素养，能审查误读辨析、任务与评分尺度的教学效度。; 至少一名真实具名专家；不得以 AI、作者本人无记名投票或虚构人物冒充。",
+      "status": "draft_for_external_review_not_sent",
+      "assigned_experts": 0,
+      "real_signatures": 0,
+      "existing_draft_modules": [
+        "T2-L1"
+      ],
+      "not_yet_written_modules": [
+        "T2-L2",
+        "T2-L3"
+      ],
+      "source_dossier": {
+        "path": "chengfo-v05-m4-8/data/expert-review-dossier.json",
+        "sha256": "b955ee0d3fcce41716d9ee64e9f941d61ae5938043680a85ef13de3a8e131bb1"
+      },
+      "recorded_dossier_id": "HR-EXP-T2-L1-01-DRAFT-R1",
+      "recorded_course_version": "0.1.0-draft.1",
+      "recorded_course_sha256": "86280bf732263a912a67ee2d908623b1a2321d59df869ab2decd738d4f72ec8a",
+      "recorded_binding_digest": "c3d53d6183da7d0e2f9528456ad372b71b3df5f55ff8093e9a8ea1ec05dad8c7",
+      "current_course_byte_sha256": "86280bf732263a912a67ee2d908623b1a2321d59df869ab2decd738d4f72ec8a",
+      "recorded_material_bindings": [
+        {
+          "recorded_path": "data/course.json",
+          "recorded_sha256": "86280bf732263a912a67ee2d908623b1a2321d59df869ab2decd738d4f72ec8a",
+          "recorded_size": 33313,
+          "exists_in_workspace": true,
+          "current_byte_sha256": "86280bf732263a912a67ee2d908623b1a2321d59df869ab2decd738d4f72ec8a"
+        },
+        {
+          "recorded_path": "data/evidence-catalog.json",
+          "recorded_sha256": "01df3d9b96d921f4995c012608cabec89fd9c504e97ed75dc5c689c58cc62f74",
+          "recorded_size": 6795,
+          "exists_in_workspace": true,
+          "current_byte_sha256": "01df3d9b96d921f4995c012608cabec89fd9c504e97ed75dc5c689c58cc62f74"
+        },
+        {
+          "recorded_path": "data/segment-index.json",
+          "recorded_sha256": "0b95e6df58c9a0038097ece0eb79e8cc6736e2f0732f94e5c8f5705bdc25aff1",
+          "recorded_size": 6643,
+          "exists_in_workspace": true,
+          "current_byte_sha256": "0b95e6df58c9a0038097ece0eb79e8cc6736e2f0732f94e5c8f5705bdc25aff1"
+        },
+        {
+          "recorded_path": "data/source-registry.json",
+          "recorded_sha256": "a38e9c689c7bb847c1a6c083c3561f8411a7900a27e8fd9d5f6c999e0afa5985",
+          "recorded_size": 4716,
+          "exists_in_workspace": true,
+          "current_byte_sha256": "a38e9c689c7bb847c1a6c083c3561f8411a7900a27e8fd9d5f6c999e0afa5985"
+        },
+        {
+          "recorded_path": "data/rights-observations.json",
+          "recorded_sha256": "1ece48f820bb8cc9ef2210c12c4518379c158253c54e818bfb7dfbe55d41575c",
+          "recorded_size": 3862,
+          "exists_in_workspace": true,
+          "current_byte_sha256": "1ece48f820bb8cc9ef2210c12c4518379c158253c54e818bfb7dfbe55d41575c"
+        },
+        {
+          "recorded_path": "data/authorization-register.json",
+          "recorded_sha256": "3ee1f1601fcb17e6ec81cd669142df9cb071a631410bda716ad37006cc6b2556",
+          "recorded_size": 3104,
+          "exists_in_workspace": true,
+          "current_byte_sha256": "3ee1f1601fcb17e6ec81cd669142df9cb071a631410bda716ad37006cc6b2556"
+        },
+        {
+          "recorded_path": "data/learning-evidence.json",
+          "recorded_sha256": "edcb0e1d3bdf044564b776a61128493fcb5fafaf51396325c1fa300d1f20e19d",
+          "recorded_size": 7984,
+          "exists_in_workspace": true,
+          "current_byte_sha256": "edcb0e1d3bdf044564b776a61128493fcb5fafaf51396325c1fa300d1f20e19d"
+        },
+        {
+          "recorded_path": "data/goals-verification.json",
+          "recorded_sha256": "6857231691f0859d76ced6824cf348b2b609079b95ff98be9b4834865120996f",
+          "recorded_size": 4471,
+          "exists_in_workspace": true,
+          "current_byte_sha256": "6857231691f0859d76ced6824cf348b2b609079b95ff98be9b4834865120996f"
+        },
+        {
+          "recorded_path": "evidence/source-observations/T08n0251.lines.json",
+          "recorded_sha256": "338fdf7635665ae49248693826c4090805649286e459f75473afd5dec0ab74bd",
+          "recorded_size": 2287,
+          "exists_in_workspace": true,
+          "current_byte_sha256": "338fdf7635665ae49248693826c4090805649286e459f75473afd5dec0ab74bd"
+        },
+        {
+          "recorded_path": "evidence/source-observations/T33n1712.lines.json",
+          "recorded_sha256": "6dd1edc70fc227de0dc2e8c3fc1e9024de833e5d5eb024407e6f51924670cd7b",
+          "recorded_size": 3636,
+          "exists_in_workspace": true,
+          "current_byte_sha256": "6dd1edc70fc227de0dc2e8c3fc1e9024de833e5d5eb024407e6f51924670cd7b"
+        },
+        {
+          "recorded_path": "evidence/source-observations/source-files.json",
+          "recorded_sha256": "dd42ef921c70873c7e818b2461e4c7ebd54fd53f42c274f844c7f01f5d942727",
+          "recorded_size": 5249,
+          "exists_in_workspace": true,
+          "current_byte_sha256": "dd42ef921c70873c7e818b2461e4c7ebd54fd53f42c274f844c7f01f5d942727"
+        }
+      ],
+      "author_side_counts": {
+        "dossiers": 1,
+        "questions": 12,
+        "answered_questions": 0,
+        "assigned_experts": 0,
+        "expert_reviews": 0,
+        "signatures": 0,
+        "approved_courses": 0
+      },
+      "questions": [
+        {
+          "question_id": "EXP-Q01",
+          "topic_or_role": "教学目标与文本范围",
+          "question": "T2-L1 的初阶目标“理解心经色空段的基本问题”是否被本课三项目标适切覆盖？是否越出初阶或遗漏必要基线？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "EV-T0251-01",
+            "EV-T0251-02",
+            "EV-T0251-03"
+          ],
+          "status_in_upstream": "open_pending_expert_review",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-Q02",
+          "topic_or_role": "宗派与注疏适切性",
+          "question": "以法藏《略疏》(T1712) 作为 T2-L1 辨误注疏是否恰当？其华严/汉传义学定位如何表述更准确？本课是否有将法藏现代化过头之处？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "EV-T1712-01",
+            "EV-T1712-02",
+            "EV-T1712-03"
+          ],
+          "status_in_upstream": "open_pending_expert_review",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-Q03",
+          "topic_or_role": "空与断灭的义理界定",
+          "question": "“非色灭空”“断空”“不相碍”“幻色/真空”等语的初阶转述是否准确？是否可能把空讲成实体、相对主义或纯粹的伦理消极？请给出更稳妥的表述或删除建议。",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "EV-T0251-02",
+            "EV-T1712-01",
+            "EV-T1712-02"
+          ],
+          "status_in_upstream": "open_pending_expert_review",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-Q04",
+          "topic_or_role": "五蕴与心识范围",
+          "question": "将“受想行识亦复如是”作范围扩展的初阶说明是否充分？是否需要对四蕴分别作最低限度界定？若需要，引哪部经论及哪个版本最恰当且可清权？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "EV-T0251-01",
+            "EV-T0251-03"
+          ],
+          "status_in_upstream": "open_pending_expert_review",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-Q05",
+          "topic_or_role": "空相与三对遮遣",
+          "question": "“诸法空相，不生不灭，不垢不净，不增不减”在本课中只作文本辨认是否足够？是否应对“空相”与三对遮遣提供更明确的教义说明？请指出现表述的潜在误读。",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "EV-T0251-04"
+          ],
+          "status_in_upstream": "open_pending_expert_review",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-Q06",
+          "topic_or_role": "色空相即与空中无色的张力",
+          "question": "本课将“色空相即”与下文“空中无色”的张力保留为待审，并提示法藏相违、不相碍、相作三义，处理是否恰当？是否须在初阶课中先给出一个专家认可的整合框架？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "EV-T0251-05",
+            "EV-T1712-03"
+          ],
+          "status_in_upstream": "open_pending_expert_review",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-Q07",
+          "topic_or_role": "版本、归属、校勘与引文",
+          "question": "T08n0251 唐玄奘译题署、T33n1712 唐法藏述题署、CBETA 2026.R3/commit 与行号定位是否可用？新式标点、异体字与 CBETA 编校是否影响课文断句或所引短语？如需换底本请指明。",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "EV-T0251-02",
+            "EV-T0251-04",
+            "EV-T1712-01"
+          ],
+          "status_in_upstream": "open_pending_expert_review",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-Q08",
+          "topic_or_role": "术语中文表述与现代化",
+          "question": "“色空”“空相”“断空”“不相碍”“幻色/真空”“五蕴”等术语的中文初阶释义与难易度是否恰当？是否需要中英对照、拼音或避免某个现代比喻？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "EV-T0251-02",
+            "EV-T1712-02",
+            "EV-T1712-03"
+          ],
+          "status_in_upstream": "open_pending_expert_review",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-Q09",
+          "topic_or_role": "误解清单与表述边界",
+          "question": "四条误读回应是否有倒果为因、稻草人、遗漏主要异解或把作者白话当经文原话的问题？请逐条指出应保留、改写或删除者。",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "EV-T0251-02",
+            "EV-T0251-03",
+            "EV-T1712-01",
+            "EV-T1712-02"
+          ],
+          "status_in_upstream": "open_pending_expert_review",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-Q10",
+          "topic_or_role": "任务与评分尺度的教学效度",
+          "question": "三项任务与两把评分尺是否测到目标、区分度是否合理、是否有暗示或歧义？EX-L01-02 的层次划分及 EX-L01-03 的 12 分尺度与“每项≥2且总分≥8”的虚构校准标准应如何调整？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "EV-T0251-02",
+            "EV-T1712-01",
+            "EV-T1712-02"
+          ],
+          "status_in_upstream": "open_pending_expert_review",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-Q11",
+          "topic_or_role": "虚构验收样例的准确性",
+          "question": "三份虚构提交与评分理由是否自洽、是否误示范甚至引入新的错误？它们是否清楚隔离为非真实学习数据且不可作为成效证据？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "EV-T0251-02",
+            "EV-T1712-01",
+            "EV-T1712-02"
+          ],
+          "status_in_upstream": "open_pending_expert_review",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-Q12",
+          "topic_or_role": "范围、权利与后续门槛",
+          "question": "仅一课、无现代译著正文、未做真实学习等限制是否已在课中明示？项目清权 pending 是否被误写成授权？在进入下一轮或 M4-9 前还需哪些专家/权利/学习证据？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "EV-T0251-02",
+            "EV-T1712-01",
+            "EV-T1712-02"
+          ],
+          "status_in_upstream": "open_pending_expert_review",
+          "real_response_recorded_here": false
+        }
+      ],
+      "limits": [
+        "卷宗与哈希绑定只能证明作者侧审阅材料指针一致，不能证明义理正确或专家身份。",
+        "待分配、待审、待签；不能把 JSON/Markdown 模板计为汉传专家审阅。",
+        "现有 T2-L1 单课审阅不覆盖未成稿的 T2-L2/L3。"
+      ]
+    },
+    {
+      "review_id": "EXP-TIBETAN-DRAFT-001",
+      "tradition": "藏传",
+      "focus": "藏文语文学、题名/版本/来源观察及藏传义理边界",
+      "required_expertise": "藏文阅读、藏传经论与注疏、德格/THDL/84000 题名和版本关系；对开放许可表述仅作文献观察核验，不代替法律意见。",
+      "status": "awaiting_tibetan_expert_review",
+      "assigned_experts": 0,
+      "real_signatures": 0,
+      "existing_draft_modules": [
+        "T3-L1"
+      ],
+      "not_yet_written_modules": [
+        "T3-L2",
+        "T3-L3"
+      ],
+      "source_dossier": {
+        "path": "chengfo-v05-m4-9/data/expert-review-dossier.json",
+        "sha256": "a486682bf06fbf5417ba248549d68dc049cb5ab2b3155dd271ff3295bb8361b9"
+      },
+      "recorded_binding_method": "按core_paths顺序取每个文件规范JSON SHA-256，换行连接后整体SHA-256",
+      "recorded_bundle_core_sha256": "6e9e396b62f8d3f2b8a770b8ae5506dda4f7b8f445036c3891198a548abfcd89",
+      "core_binding_checks": [
+        {
+          "path": "data/course.json",
+          "recorded_canonical_sha256": "f75d65c1b874b0f865ad62e6e8a4b3069fd6a88ba30f40e611211b5c377b3228",
+          "current_byte_sha256": "bb44435bbf34bc1a530b1259e268f71f5a8c33bcb56f905e5b2e9c2f36401864",
+          "current_canonical_sha256": "f75d65c1b874b0f865ad62e6e8a4b3069fd6a88ba30f40e611211b5c377b3228"
+        },
+        {
+          "path": "data/evidence-map.json",
+          "recorded_canonical_sha256": "998a19711d13ddb1f6ade8c78ca5cea92bf604461081f2f8f4819d1c0707f1cf",
+          "current_byte_sha256": "892dc314a576cc86357034a0bf176c8d15d5af84eae47a10ba6bc90c6ecf5fc4",
+          "current_canonical_sha256": "998a19711d13ddb1f6ade8c78ca5cea92bf604461081f2f8f4819d1c0707f1cf"
+        },
+        {
+          "path": "data/assessment.json",
+          "recorded_canonical_sha256": "3d4a4818b74ab7fdb10d437cc2b6ed632acac35b92a25b5aba8063538a26d31e",
+          "current_byte_sha256": "75dedb709815d57f95ce6c438a033d450205b34263447b89d32a83b046f85062",
+          "current_canonical_sha256": "3d4a4818b74ab7fdb10d437cc2b6ed632acac35b92a25b5aba8063538a26d31e"
+        },
+        {
+          "path": "data/source-registry.json",
+          "recorded_canonical_sha256": "26da60428c02220a7d78f1e7dab78e926b7dbe91896e7748b0a608f037b74416",
+          "current_byte_sha256": "88cc03ee54188e2cae78dc82411a4da36ccb4c226358e08d32d2651bdaba9b27",
+          "current_canonical_sha256": "26da60428c02220a7d78f1e7dab78e926b7dbe91896e7748b0a608f037b74416"
+        },
+        {
+          "path": "data/rights-observations.json",
+          "recorded_canonical_sha256": "817d9f95f5f958fd68adc98f6be5c1d83f0bd431bd63a1d663b5d5bd9be533f8",
+          "current_byte_sha256": "a3616dbc86cbc6278aa9447359ce6c2d8f2e5fa5aeb9f047881d8d6010aa89eb",
+          "current_canonical_sha256": "817d9f95f5f958fd68adc98f6be5c1d83f0bd431bd63a1d663b5d5bd9be533f8"
+        },
+        {
+          "path": "data/authorization-register.json",
+          "recorded_canonical_sha256": "4bfe44f40c34b6c8c5433da66f11676c45e6d884c421dbe50956d28a614d3232",
+          "current_byte_sha256": "214a798f4a9f881f97239099f81e3873a515a56cde4f7b46d43a8c9b8ebbaf40",
+          "current_canonical_sha256": "4bfe44f40c34b6c8c5433da66f11676c45e6d884c421dbe50956d28a614d3232"
+        },
+        {
+          "path": "data/version-relations.json",
+          "recorded_canonical_sha256": "65fdc72021569b2dba5feba357705e35a500317b757c208c008831a82f25da42",
+          "current_byte_sha256": "953b18073af751daa96cf9f4b298eaa12332a73718faff6d4d174fb76b6b11bf",
+          "current_canonical_sha256": "65fdc72021569b2dba5feba357705e35a500317b757c208c008831a82f25da42"
+        },
+        {
+          "path": "data/evidence-catalog.json",
+          "recorded_canonical_sha256": "a26bc7c972313c74752ed12c7965e895d092c33f776dba082d064c78fecb89e5",
+          "current_byte_sha256": "5f9d03ea9e1a962c3f4d86032899fc043edb438beef581f13c99c5ee2f5f18bb",
+          "current_canonical_sha256": "a26bc7c972313c74752ed12c7965e895d092c33f776dba082d064c78fecb89e5"
+        },
+        {
+          "path": "data/learning-evidence.json",
+          "recorded_canonical_sha256": "ff762da5c8c5f2d4cf29668dcf40e694c51168794bf462414f874672464bd252",
+          "current_byte_sha256": "a24b473ad85d12c9f18626ae29f549e7482cae579ca6270cd43dc4b66afd24b9",
+          "current_canonical_sha256": "ff762da5c8c5f2d4cf29668dcf40e694c51168794bf462414f874672464bd252"
+        }
+      ],
+      "binding_invalidation_rule": "若任一核心文件规范摘要改变，必须使专家意见失效并重新送审；签名页/评审记录新增不得覆盖原结论。",
+      "questions": [
+        {
+          "question_id": "E-01",
+          "topic_or_role": "题名与标识",
+          "question": "ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ 等题名与工作性词义是否可作初阶说明？Toh21/THDL D.22工作对应是否需要改口？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "SEC-1",
+            "READ-01",
+            "TERM-01",
+            "TERM-07"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "E-02",
+          "topic_or_role": "三处藏文短节与词义",
+          "question": "144b.7的开场、145a.2/145a.5的五蕴与色空回环句、146a.2译跋的节录、断句、辅助汉语词是否准确？是否有遗漏关键否定/限定？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "SEC-3",
+            "READ-01",
+            "READ-02",
+            "READ-03"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "E-03",
+          "topic_or_role": "古跋角色",
+          "question": "Vimalamitra、Rinchen Dé、Gelo、Namkha的转写与翻译/校订角色是否准确？如何表述THDL与84000 role metadata差异最稳妥？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "READ-03",
+            "TERM-12"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "E-04",
+          "topic_or_role": "藏文传本A/B、Toh531",
+          "question": "仅据84000导言的A/B、德格两见Toh21/Toh531表述是否越位？Toh21为A型特征的判断是否可接受？哪些应改“待核”？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "SEC-1",
+            "SEC-4",
+            "REL-02",
+            "REL-04"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "E-05",
+          "topic_or_role": "汉藏关系与学术归因",
+          "question": "我们只据形态与色空共有主题、将短本起源视为二手有争议假说，是否表述过头或不足？是否需要补主要异译/学术引用才可进入下一修订？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "SEC-2",
+            "SEC-4",
+            "REL-03"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "E-06",
+          "topic_or_role": "古疏元数据与教义层次",
+          "question": "Toh3821 placeholder属性与署名是否允许如此表述？是否应换更可靠目录来源？本课不涉及其它藏文注疏是否列为明确缺口？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "SEC-2",
+            "SEC-4",
+            "REL-05",
+            "GAP-TIB-05"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "E-07",
+          "topic_or_role": "84000现代英译定位",
+          "question": "本包只据元数据/导言描述现代英译，不评估准确性、不引导视其为古著，是否恰当？是否有教义简化会误导？",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "SEC-2",
+            "SEC-4",
+            "REL-01"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "E-08",
+          "topic_or_role": "教学法、评估与试点边界",
+          "question": "初阶目标/题项/量规是否适合作为内部草稿？工作性词义是否足够让非藏文学生区分“观察/解释”？请标出应避免的宗教体验/疗效或宗派裁判表述。",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "SEC-0",
+            "SEC-5",
+            "data/assessment.json"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "E-09",
+          "topic_or_role": "权利前提与未签声明",
+          "question": "本材料仅供审阅、未清权/未开课，是否还有未经许可的正文摘录或源文件需要先删？请确认未授权状态不妨碍你只作审阅——如所在合作方要求先签保密/授权，请先告知项目方。",
+          "audience_if_authored": null,
+          "linked_refs": [
+            "data/rights-observations.json",
+            "docs/review-handoff-m4-9.md"
+          ],
+          "status_in_upstream": null,
+          "real_response_recorded_here": false
+        }
+      ],
+      "limits": [
+        "not_a_signature=true，真实专家签名、任命为 0；专家审阅与 GPT/DSH 技术复验是不同流程。",
+        "版本/开放声明的作者观察不是清权，且任何核心文件改动可能使既有意见失效。",
+        "T3-L1 单课待审不能覆盖 T3-L2/L3 或整个藏传路径。"
+      ]
+    },
+    {
+      "review_id": "EXP-CROSS-TRADITION-DRAFT-001",
+      "tradition": "跨传统",
+      "focus": "比较方法、过度概括、术语不可通约性与佛教教育评价效度",
+      "required_expertise": [
+        [
+          "ROLE-PALI",
+          "巴利语、相应部语境与佛教术语学"
+        ],
+        [
+          "ROLE-TIB",
+          "藏文语文学、藏传经疏与德格/THDL见证"
+        ],
+        [
+          "ROLE-HAN",
+          "汉译佛典、汉传注疏与T1712文献归属"
+        ],
+        [
+          "ROLE-COMP",
+          "跨传统比较方法、哲学诠释与反过度概括审阅"
+        ],
+        [
+          "ROLE-PED",
+          "佛教教育、形成性评价与量表内容效度"
+        ],
+        [
+          "ROLE-RIGHTS",
+          "开放许可、CBETA/THDL/84000再利用与项目清权"
+        ]
+      ],
+      "status": "draft_for_external_review_not_sent",
+      "assigned_experts": 0,
+      "real_signatures": 0,
+      "existing_draft_modules": [
+        "T4-L1",
+        "T4-L2"
+      ],
+      "not_yet_written_modules": [
+        "T4-L3"
+      ],
+      "source_dossier": {
+        "path": "chengfo-v05-m4-10/data/expert-review-dossier.json",
+        "sha256": "20bb41ff8225849dfd9272ea680eb7824376ad1113e19522fb3cf6e54235a1c7"
+      },
+      "recorded_core_binding_sha256": "1fa9ade98051c9b7d87d6c1ff4e7493c6ced8c2e02c412364f4cd1df921c84d8",
+      "recorded_version_bindings_digest": null,
+      "current_material_hashes": [
+        {
+          "path": "data/expert-review-dossier.json",
+          "current_byte_sha256": "20bb41ff8225849dfd9272ea680eb7824376ad1113e19522fb3cf6e54235a1c7",
+          "bytes": 5778
+        },
+        {
+          "path": "data/course-T4-L1.json",
+          "current_byte_sha256": "79da91f42353bde2e0023f8b2cc381ef10daed0f48d864c0484cde6a353b6db4",
+          "bytes": 10360
+        },
+        {
+          "path": "data/course-T4-L2.json",
+          "current_byte_sha256": "9660781cda72df013f6086ac5b9ddd387ea4bc74cb855e89834093b4e083f8f0",
+          "bytes": 12638
+        },
+        {
+          "path": "data/comparison-matrix.json",
+          "current_byte_sha256": "11cc304bcf5df1de0c323a0e7bcd164bd143636bdd102b4fd99cb016d75718c2",
+          "bytes": 4920
+        }
+      ],
+      "review_roles": [
+        {
+          "role_id": "ROLE-PALI",
+          "required_expertise": "巴利语、相应部语境与佛教术语学",
+          "signatory": null,
+          "signed": false,
+          "appointment_record": null
+        },
+        {
+          "role_id": "ROLE-TIB",
+          "required_expertise": "藏文语文学、藏传经疏与德格/THDL见证",
+          "signatory": null,
+          "signed": false,
+          "appointment_record": null
+        },
+        {
+          "role_id": "ROLE-HAN",
+          "required_expertise": "汉译佛典、汉传注疏与T1712文献归属",
+          "signatory": null,
+          "signed": false,
+          "appointment_record": null
+        },
+        {
+          "role_id": "ROLE-COMP",
+          "required_expertise": "跨传统比较方法、哲学诠释与反过度概括审阅",
+          "signatory": null,
+          "signed": false,
+          "appointment_record": null
+        },
+        {
+          "role_id": "ROLE-PED",
+          "required_expertise": "佛教教育、形成性评价与量表内容效度",
+          "signatory": null,
+          "signed": false,
+          "appointment_record": null
+        },
+        {
+          "role_id": "ROLE-RIGHTS",
+          "required_expertise": "开放许可、CBETA/THDL/84000再利用与项目清权",
+          "signatory": null,
+          "signed": false,
+          "appointment_record": null
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "EXP-01",
+          "topic_or_role": "ROLE-PALI",
+          "question": "EV-PALI-01 的逐词/构词分析？pañcupādānakkhandhā 是否适合教学试译“五取蕴”，限度为何？",
+          "audience_if_authored": null,
+          "linked_refs": [],
+          "status_in_upstream": "unanswered_fictional_process_only",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-02",
+          "topic_or_role": "ROLE-PALI",
+          "question": "在完整 SN56.11 语境中，此短句主要论什么？可否由本摘录判断对“空”的态度？",
+          "audience_if_authored": null,
+          "linked_refs": [],
+          "status_in_upstream": "unanswered_fictional_process_only",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-03",
+          "topic_or_role": "ROLE-TIB",
+          "question": "EV-TIB-01 的语法、术语（尤其 རང་བཞིན/སྟོང་པ）与忠实现代译语为何？",
+          "audience_if_authored": null,
+          "linked_refs": [],
+          "status_in_upstream": "unanswered_fictional_process_only",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-04",
+          "topic_or_role": "ROLE-TIB",
+          "question": "Toh 3821 占位当前确无可读正文？若要做藏传注疏比较，下一切实可得的固定来源是什么？",
+          "audience_if_authored": null,
+          "linked_refs": [],
+          "status_in_upstream": "unanswered_fictional_process_only",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-05",
+          "topic_or_role": "ROLE-HAN",
+          "question": "T0251 的题署、EV-CN-02/03 短句字词与跨行还原是否正确？",
+          "audience_if_authored": null,
+          "linked_refs": [],
+          "status_in_upstream": "unanswered_fictional_process_only",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-06",
+          "topic_or_role": "ROLE-HAN",
+          "question": "T1712 古疏归属、EV-CN-04 上下文及其作为“经—疏分层”教学样本是否适当？",
+          "audience_if_authored": null,
+          "linked_refs": [],
+          "status_in_upstream": "unanswered_fictional_process_only",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-07",
+          "topic_or_role": "ROLE-COMP",
+          "question": "本包从有界词面观察到 blocked_source 的推理是否过度或过度保守？有没有未列出的替代解释？",
+          "audience_if_authored": null,
+          "linked_refs": [],
+          "status_in_upstream": "unanswered_fictional_process_only",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-08",
+          "topic_or_role": "ROLE-COMP",
+          "question": "如何界定“不直接等同术语、目标、阶位”的最低方法要求？哪些课内示例应删改？",
+          "audience_if_authored": null,
+          "linked_refs": [],
+          "status_in_upstream": "unanswered_fictional_process_only",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-09",
+          "topic_or_role": "ROLE-PED",
+          "question": "LOs、练习、MCQ与短答量表是否对齐？评分描述与区分度、认知负荷是否合适？",
+          "audience_if_authored": null,
+          "linked_refs": [],
+          "status_in_upstream": "unanswered_fictional_process_only",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-10",
+          "topic_or_role": "ROLE-PED",
+          "question": "T4-L1/T4-L2 顺序、先备知识及文本难度是否适合无古典语言背景的成人初学试点？",
+          "audience_if_authored": null,
+          "linked_refs": [],
+          "status_in_upstream": "unanswered_fictional_process_only",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-11",
+          "topic_or_role": "ROLE-RIGHTS",
+          "question": "逐字短引能否用于内部审阅与未来公开试点？需补哪些署名、许可/授权文本？",
+          "audience_if_authored": null,
+          "linked_refs": [],
+          "status_in_upstream": "unanswered_fictional_process_only",
+          "real_response_recorded_here": false
+        },
+        {
+          "question_id": "EXP-12",
+          "topic_or_role": "ROLE-RIGHTS",
+          "question": "84000 CC BY-NC-ND 3.0 与官网4.0/v1.0.16观察如何适用？Toh3821占位元数据能否保留？",
+          "audience_if_authored": null,
+          "linked_refs": [],
+          "status_in_upstream": "unanswered_fictional_process_only",
+          "real_response_recorded_here": false
+        }
+      ],
+      "limits": [
+        "以下仅为角色、问题与空白回执模板；没有任何真实人员、机构、签署、预约或背书。以 first_name 等字段留空/填充占位不是真实专家记录。",
+        "六类角色均不得由作者或通用模型自动签署；同一专家可同时具备多项资格，但不得虚增为真实任命。",
+        "T4-L3 尚无草稿，跨传统 L1/L2 的准备不认证全路径；缺失的原典/注疏不能以泛化比较替代。"
+      ]
+    }
+  ]
+}

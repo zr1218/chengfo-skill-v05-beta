@@ -1,0 +1,61 @@
+{
+  "schema_version": "chengfo-v05-closeout-validation-report-v0.1",
+  "checked_date": "2026-12-25",
+  "status": "valid",
+  "ok": true,
+  "workspace": "/Users/ray/Documents",
+  "candidate_root": ".",
+  "checks": [
+    "source evidence recomputation",
+    "stored generated data equality",
+    "original read-only baseline",
+    "fail-closed acceptance/release invariants",
+    "static manifest bytes and membership"
+  ],
+  "counts": {
+    "work_packages_total": 22,
+    "upstream_preexisting_m4_13_status": "technical_review_and_rerun_reported_passed_not_formally_frozen",
+    "modules_total": 12,
+    "limited_internal_draft_modules": 5,
+    "blocked_source_modules": 7,
+    "modules_accepted_complete": 0,
+    "draft_course_units": 6,
+    "author_listed_objectives_not_normalized": 25,
+    "model_slots": 36,
+    "model_slots_not_run": 36,
+    "completed_model_runs_in_records": 0,
+    "paid_model_calls_declared": 0,
+    "real_model_runs_declared": 0,
+    "real_human_semantic_ratings_declared": 0,
+    "real_expert_signatures_recorded_conservative": 0,
+    "real_authorization_records_m4_10": 0,
+    "rights_cleared_sources_m4_10": 0,
+    "real_user_trial_activity_total": 0,
+    "real_user_trial_categories_nonzero": 0,
+    "real_learning_evidence_records_m4_6": 0,
+    "release_blocked": true,
+    "v05_complete": false
+  },
+  "baseline": {
+    "schema_version": "chengfo-v05-closeout-baseline-recheck-v0.1",
+    "checked_date": "2026-12-25",
+    "status": "unchanged",
+    "ok": true,
+    "row_count": 77,
+    "expected_baseline_sha256": "bf4708b94dba11dbdeb79a650b4722e0f586b01372b2817cfac6b2f0f1278476",
+    "changes": [],
+    "scope_limit": "Compares only the files enumerated in the candidate baseline; original ZIPs are hashed in place and were never extracted over."
+  },
+  "manifest": {
+    "ok": true,
+    "issues": [],
+    "checked_files": 130,
+    "entries_sha256": "9cc37ca8ef260a83db3c074bacbff97533323da097d2adafb7f86c3ca732989a",
+    "manifest_sha256": "1516c82bcb6f4f0beb644e1609db9b5dcb552982bfd92149e62cb56558a3e3fc"
+  },
+  "public_beta_ready": true,
+  "public_beta_decision": "ready_for_owner_github_upload",
+  "formal_release_decision": "blocked",
+  "issues": [],
+  "limits": "Technical self-check by author-side code, not independent acceptance or real-world evaluation. The project owner authorizes a free public experimental beta for community testing; formal V0.5 curriculum certification remains blocked, and expert signatures, rights clearance, real model/human evaluations and learner outcomes are not claimed."
+}

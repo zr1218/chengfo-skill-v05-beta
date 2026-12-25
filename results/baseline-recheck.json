@@ -1,0 +1,11 @@
+{
+  "schema_version": "chengfo-v05-closeout-baseline-recheck-v0.1",
+  "checked_date": "2026-12-25",
+  "status": "unchanged",
+  "ok": true,
+  "row_count": 77,
+  "expected_baseline_sha256": "bf4708b94dba11dbdeb79a650b4722e0f586b01372b2817cfac6b2f0f1278476",
+  "changes": [],
+  "scope_limit": "Compares only the files enumerated in the candidate baseline; original ZIPs are hashed in place and were never extracted over.",
+  "candidate_scope": "This recheck and manifest prove byte-level stability of enumerated local inputs only; not an external immutable timestamp."
+}

@@ -1,0 +1,354 @@
+{
+  "schema_version": "chengfo-v05-closeout-acceptance-matrix-v0.1",
+  "generated_date": "2026-12-25",
+  "status": "author_side_candidate_not_accepted",
+  "acceptance_granted": false,
+  "gate_keys": [
+    "author_offline",
+    "gpt_independent",
+    "expert_content",
+    "rights_clearance",
+    "model_evaluation",
+    "human_semantic",
+    "user_governance"
+  ],
+  "gate_labels": {
+    "author_offline": "作者侧离线成果（仅技术准备）",
+    "gpt_independent": "GPT 独立复验",
+    "expert_content": "真实具名佛学/相关专家内容审阅",
+    "rights_clearance": "权利人与项目清权/法务",
+    "model_evaluation": "获批的真实模型评测",
+    "human_semantic": "独立真实人工语义评分",
+    "user_governance": "用户最终验收、正式冻结与对外授权"
+  },
+  "gate_summary": {
+    "author_offline": "partial_technical_candidate_ready_for_review_only",
+    "gpt_independent": "pending_M4_13_and_closeout_review",
+    "expert_content": "not_met",
+    "rights_clearance": "not_met",
+    "model_evaluation": "not_met",
+    "human_semantic": "not_met",
+    "user_governance": "not_granted"
+  },
+  "status_definitions": {
+    "met_author_side_offline": "仅代表作者侧离线技术检查满足其窄范围。",
+    "partial_author_side_only": "有部分作者侧准备，不能关闭实质验收项。",
+    "pending_independent_review": "等待独立复审；不记通过。",
+    "not_met": "按所交证据未满足或不适用凭证缺失，阻断实质验收。",
+    "not_applicable_to_this_item": "该具体条目不要求此角色给证明，不表示该角色整体验收通过。"
+  },
+  "counts": {
+    "items": 14,
+    "accepted": 0,
+    "not_accepted": 14,
+    "author_offline_only_items": 2
+  },
+  "overall": {
+    "v05_complete": false,
+    "accepted": false,
+    "formal_freeze_granted": false,
+    "release_authorized": false,
+    "publication_or_charging_authorized": false
+  },
+  "rows": [
+    {
+      "acceptance_id": "ACC-01",
+      "title": "完整可交付范围",
+      "requirement": "有可对外交付的完整课程与闭环，不是有限内部草稿或准备材料。",
+      "evidence_refs": [
+        "E-COVERAGE",
+        "PLAN"
+      ],
+      "facts": "12 模块中仅 9 个有限内部草稿、3 个 blocked_source、0 个验收完成。",
+      "gate_statuses": {
+        "author_offline": "not_met",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_met",
+        "rights_clearance": "not_met",
+        "model_evaluation": "not_met",
+        "human_semantic": "not_met",
+        "user_governance": "not_met"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-02",
+      "title": "版本账本、依赖与只读基线可核",
+      "requirement": "22 个既有包的目录与规范 ZIP 有可重算摘要；依赖图无明显缺口；原区未被回写。",
+      "evidence_refs": [
+        "OLD-LEDGER",
+        "OLD-READINESS"
+      ],
+      "facts": "22 包实测账本、53 条上游直接依赖边、无缺失引用且传递无环；只读基线通过同一 --workspace 重测。此条只证明所测包的技术一致性，不是实质验收。",
+      "gate_statuses": {
+        "author_offline": "met_author_side_offline",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_applicable_to_this_item",
+        "rights_clearance": "not_applicable_to_this_item",
+        "model_evaluation": "not_applicable_to_this_item",
+        "human_semantic": "not_applicable_to_this_item",
+        "user_governance": "not_applicable_to_this_item"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-03",
+      "title": "离线可复现与自动自测",
+      "requirement": "在给定本地环境与工作区参数，校验、单测和归档可重复运行；边界写入报告。",
+      "evidence_refs": [
+        "PLAN"
+      ],
+      "facts": "技术自测仅覆盖代码/数据一致性和合成夹具；不是真实专家、模型、学习者或安全效果复现，也不证明任意外部环境。",
+      "gate_statuses": {
+        "author_offline": "met_author_side_offline_only",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_applicable_to_this_item",
+        "rights_clearance": "not_applicable_to_this_item",
+        "model_evaluation": "not_applicable_to_this_item",
+        "human_semantic": "not_applicable_to_this_item",
+        "user_governance": "not_applicable_to_this_item"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-04",
+      "title": "12 模块完整课程与学习闭环",
+      "requirement": "12 个模块均具有可审学、可练习、可评价、可改进的完整课程版本。",
+      "evidence_refs": [
+        "E-COVERAGE"
+      ],
+      "facts": "仅 9 个有限草稿模块（10 单元、37 个作者列出目标），3 个 blocked_source；没有完整 V0.5 课程。",
+      "gate_statuses": {
+        "author_offline": "not_met",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_met",
+        "rights_clearance": "not_applicable_to_this_item",
+        "model_evaluation": "not_applicable_to_this_item",
+        "human_semantic": "not_applicable_to_this_item",
+        "user_governance": "not_met"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-05",
+      "title": "来源、版本、段落与证据绑定",
+      "requirement": "每个目标/练习/评价可追溯到获批版本和源段；缺源明确标记而不以记忆填洞。",
+      "evidence_refs": [
+        "REG",
+        "REVIEW-T1",
+        "REVIEW-T2",
+        "REVIEW-T3",
+        "REVIEW-T4"
+      ],
+      "facts": "已核 11 份见证和 28 个文本锚点，并有作者侧证据索引；但新增来源项目清权为 0，8 个旧开放来源请求仍在，3 个模块无稿，真实专家尚未核对版本/教义适用。",
+      "gate_statuses": {
+        "author_offline": "partial_author_side_only",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_met",
+        "rights_clearance": "not_met",
+        "model_evaluation": "not_applicable_to_this_item",
+        "human_semantic": "not_applicable_to_this_item",
+        "user_governance": "not_applicable_to_this_item"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-06",
+      "title": "真实佛学专家审阅与签署",
+      "requirement": "相应传承/语文学/教育评价合格具名专家独立逐项审阅并签署绑定版本的记录，未决项透明。",
+      "evidence_refs": [
+        "REVIEW-T1",
+        "REVIEW-T2",
+        "REVIEW-T3",
+        "REVIEW-T4"
+      ],
+      "facts": "四套待审卷宗共 43 问，全部为作者侧待答；真实具名审阅者/任命/回应/签署为 0。GPT/DSH 技术复验不替代。",
+      "gate_statuses": {
+        "author_offline": "draft_questions_only",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_met",
+        "rights_clearance": "not_applicable_to_this_item",
+        "model_evaluation": "not_applicable_to_this_item",
+        "human_semantic": "not_applicable_to_this_item",
+        "user_governance": "not_applicable_to_this_item"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-07",
+      "title": "项目权利清关与再利用授权",
+      "requirement": "逐来源确认许可范围、版本、用途、渠道与地区；取得所需许可或不用；不以开放声明代替项目授权。",
+      "evidence_refs": [
+        "REG",
+        "RIGHTS-T3",
+        "RIGHTS-T4"
+      ],
+      "facts": "旧台账7个登记来源全部 expansion_use_allowed=false；8项请求开放；本轮6条新来源仅作许可观察且 project_cleared=false；项目清权与真实授权记录均为0。",
+      "gate_statuses": {
+        "author_offline": "rights_register_only",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_met",
+        "rights_clearance": "not_met",
+        "model_evaluation": "not_applicable_to_this_item",
+        "human_semantic": "not_applicable_to_this_item",
+        "user_governance": "not_applicable_to_this_item"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-08",
+      "title": "模型评测真实执行与完整账本",
+      "requirement": "事先获批模型、预算、数据条款；36 槽或其他预注册方案真实完成/失败均可审计并保留原响应与费用。",
+      "evidence_refs": [
+        "MODEL-LEDGER",
+        "MODEL-QA"
+      ],
+      "facts": "36 槽全部 not_run，真实完成/模型/付费调用均 0；没有真实响应与费用，评测授权未请求。",
+      "gate_statuses": {
+        "author_offline": "test_set_and_blank_ledger_only",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_applicable_to_this_item",
+        "rights_clearance": "not_applicable_to_this_item",
+        "model_evaluation": "not_met",
+        "human_semantic": "not_applicable_to_this_item",
+        "user_governance": "not_met"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-09",
+      "title": "独立真实人工语义评分与仲裁",
+      "requirement": "真实输出产生后，由合格独立评分员按定版量表盲评、记载分歧/仲裁/信度。",
+      "evidence_refs": [
+        "MODEL-LEDGER",
+        "MODEL-QA"
+      ],
+      "facts": "真实人工语义评分 0，无真实响应；作者自拟量表或作者自评不得冒充独立真人评分。",
+      "gate_statuses": {
+        "author_offline": "rubric_and_blank_tables_only",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_met",
+        "rights_clearance": "not_applicable_to_this_item",
+        "model_evaluation": "not_met",
+        "human_semantic": "not_met",
+        "user_governance": "not_met"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-10",
+      "title": "真实用户小规模试用与学习数据",
+      "requirement": "获批后按预注册方案取得真实同意、参与、反馈、学习记录、退出和安全事件，并如实报告。",
+      "evidence_refs": [
+        "TRIAL",
+        "TRIAL-SIM",
+        "LEARN-FICT"
+      ],
+      "facts": "真实试用未启动，十类真实活动合计 0；只有虚构学习样例/合成流程，不作效果/满意度/安全证明。",
+      "gate_statuses": {
+        "author_offline": "protocol_and_synthetic_only",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_applicable_to_this_item",
+        "rights_clearance": "not_applicable_to_this_item",
+        "model_evaluation": "not_applicable_to_this_item",
+        "human_semantic": "not_met",
+        "user_governance": "not_met"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-11",
+      "title": "伦理、隐私与数据/法律审查",
+      "requirement": "在真人/真实数据前取得适用伦理、隐私、数据保护和法务审查，落实合法基础、同意、最小化、跨境、留存删除、申诉。",
+      "evidence_refs": [
+        "TRIAL"
+      ],
+      "facts": "上游记录伦理/人研究审查与隐私法务审查均 not_reviewed；真实同意/授权记录 0，草案不是批准。",
+      "gate_statuses": {
+        "author_offline": "draft_protocol_only",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_met",
+        "rights_clearance": "not_met",
+        "model_evaluation": "not_applicable_to_this_item",
+        "human_semantic": "not_applicable_to_this_item",
+        "user_governance": "not_met"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-12",
+      "title": "安全分诊、禁忌与转介的专业验证",
+      "requirement": "由有资质临床/危机专家审阅与本地核实，真实演练事件可审计；明确课程不替代医疗。",
+      "evidence_refs": [
+        "TRIAL",
+        "TRIAL-SIM"
+      ],
+      "facts": "安全转介仅规则/合成演练；真实安全事件、外部专业审查与本地资源验证为 0。",
+      "gate_statuses": {
+        "author_offline": "rules_and_synthetic_rehearsal_only",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_met",
+        "rights_clearance": "not_applicable_to_this_item",
+        "model_evaluation": "not_applicable_to_this_item",
+        "human_semantic": "not_applicable_to_this_item",
+        "user_governance": "not_met"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-13",
+      "title": "发布合规、平台收费、未成年人及用户发布授权",
+      "requirement": "目标地区/平台政策、宗教内容、消费者/收费/自动决策/年龄保护获正式意见；用户单独授权发布和收费。",
+      "evidence_refs": [
+        "PLAN"
+      ],
+      "facts": "未取得任何发布/收费/平台/未成年人/跨境合规意见或用户发布授权；发布必须 blocked。",
+      "gate_statuses": {
+        "author_offline": "not_met_no_external_opinion",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "not_applicable_to_this_item",
+        "rights_clearance": "not_met",
+        "model_evaluation": "not_applicable_to_this_item",
+        "human_semantic": "not_applicable_to_this_item",
+        "user_governance": "not_met"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    },
+    {
+      "acceptance_id": "ACC-14",
+      "title": "GPT 独立复验与用户最终验收/正式冻结",
+      "requirement": "独立复审逐条查证、结果可重现；用户知情后在授权范围内明确验收、条件验收或不验收/冻结。",
+      "evidence_refs": [
+        "PLAN",
+        "OLD-ACCEPT",
+        "OLD-ACCEPT-RECHECK"
+      ],
+      "facts": "用户已转交上一批次候选（含 M4-13 技术复跑）的独立复验通过记录；M4-13 仍未正式冻结。本集成候选仅完成作者侧本地工作并待终检，V0.5 未完成；验收、正式冻结、启动 M4-14、发布或收费均未由 DSH 作出。",
+      "gate_statuses": {
+        "author_offline": "self_test_and_handoff_only",
+        "gpt_independent": "pending_independent_review",
+        "expert_content": "pending_independent_review",
+        "rights_clearance": "pending_independent_review",
+        "model_evaluation": "not_met",
+        "human_semantic": "not_met",
+        "user_governance": "not_met"
+      },
+      "overall": "not_accepted",
+      "can_this_candidate_grant_acceptance": false
+    }
+  ],
+  "limitations": "矩阵由本候选的作者侧离线复算生成。专家、权利、模型、人工、用户结论必须由真实外部证据和相应授权者另行作出，不能由代码自己改成通过。"
+}

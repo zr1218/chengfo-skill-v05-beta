@@ -1,0 +1,467 @@
+{
+  "schema_version": "chengfo-v05-completion-candidate-v0.4-task-traceability",
+  "generated_date": "2026-12-25",
+  "status": "author_side_requirement_trace_not_acceptance",
+  "notice": "local_artifact_complete 仅指该行本地文档/数据已生成并自检，不代表外部门槛或课程验收通过；所有对外动作在授权前保持未执行。",
+  "counts": {
+    "requirements_traced": 22,
+    "by_status": {
+      "external_input_not_received": 4,
+      "local_artifact_complete": 7,
+      "not_authorized_not_started": 3,
+      "partially_prepared_external_pending": 8
+    },
+    "real_external_gates_satisfied": 0,
+    "release_decision": "blocked",
+    "v05_complete": false
+  },
+  "rows": [
+    {
+      "id": "T1-01",
+      "task_phase": "1",
+      "requirement": "复核 M1–M4-13 目录、归档、SHA-256、实测状态与依赖",
+      "status": "local_artifact_complete",
+      "evidence": "版本账本实测 22 个既有工作包；依赖图、源树/ZIP 身份、77 行只读重核见生成数据。M4-13 原状态保留为技术复验已报告通过但未正式冻结。",
+      "candidate_artifacts": [
+        "data/version-ledger.json",
+        "data/dependency-graph.json",
+        "data/readonly-baseline.json"
+      ],
+      "source_inputs": [],
+      "external_gates": [
+        "EXT-11"
+      ],
+      "remaining": "本候选自身仍需独立终检；不重写旧包身份。"
+    },
+    {
+      "id": "T1-02",
+      "task_phase": "1",
+      "requirement": "汇总 12 模块的来源、课程、专家、权利、模型、人工评分、真实试用与治理状态",
+      "status": "local_artifact_complete",
+      "evidence": "12 模块×8 类维度；5 个有限内部草稿、7 个 blocked_source、0 个验收完成；36 模型槽继承记录全 not_run，真实活动/审批为 0。",
+      "candidate_artifacts": [
+        "data/project-truth-table.json",
+        "data/module-integration-matrix.json",
+        "data/observation-metrics.json"
+      ],
+      "source_inputs": [
+        "chengfo-v05-m4-4/data/source-rights-registry.json"
+      ],
+      "external_gates": [
+        "EXT-01",
+        "EXT-02",
+        "EXT-03",
+        "EXT-04",
+        "EXT-05",
+        "EXT-06",
+        "EXT-07",
+        "EXT-08",
+        "EXT-09"
+      ],
+      "remaining": "状态已登记不等于维度通过；真实外部证据仍缺。"
+    },
+    {
+      "id": "T1-03",
+      "task_phase": "1",
+      "requirement": "逐条对应 M4-13 的 14 项验收矩阵与 11 项缺口；不一致另记更正、不覆盖原证据",
+      "status": "local_artifact_complete",
+      "evidence": "14 验收项、11 高优先级缺口均保留；3 条更正记录区分 25 目标/达标率、T4 目标层映射及上一批次复验状态。",
+      "candidate_artifacts": [
+        "data/acceptance-matrix.json",
+        "data/gap-register.json",
+        "data/project-truth-table.json"
+      ],
+      "source_inputs": [],
+      "external_gates": [
+        "EXT-11"
+      ],
+      "remaining": "映射是待核材料；无验收项因此被判定通过。"
+    },
+    {
+      "id": "T1-04",
+      "task_phase": "1",
+      "requirement": "每项外部门槛列责任角色、所需原件、接收日期、复核方法、完成条件",
+      "status": "local_artifact_complete",
+      "evidence": "11 项门槛均未满足；角色、原件、方法、完成条件与未收到状态已登记；不虚构具名被联系人或收件日。",
+      "candidate_artifacts": [
+        "data/external-evidence-registry.json",
+        "data/user-decision-pack.json",
+        "docs/EXTERNAL-EVIDENCE.md"
+      ],
+      "source_inputs": [],
+      "external_gates": [
+        "EXT-01",
+        "EXT-02",
+        "EXT-03",
+        "EXT-04",
+        "EXT-05",
+        "EXT-06",
+        "EXT-07",
+        "EXT-08",
+        "EXT-09",
+        "EXT-10",
+        "EXT-11"
+      ],
+      "remaining": "所有外部原件待提交；具体真人需用户知情批准后联系。"
+    },
+    {
+      "id": "T2-01",
+      "task_phase": "2",
+      "requirement": "逐模块调查来源候选、版次与定位，并区分现场核验和目录/二手线索",
+      "status": "partially_prepared_external_pending",
+      "evidence": "保留 M4-4 的 8 项 open 请求、候选 ID、所需版次/段落/权限与 link_only/unverified 状态；候选未被写成现场核验或已获权来源。",
+      "candidate_artifacts": [
+        "data/project-truth-table.json",
+        "data/rights-clearance-dockets.json"
+      ],
+      "source_inputs": [
+        "chengfo-v05-m4-4/data/source-rights-registry.json"
+      ],
+      "external_gates": [
+        "EXT-01",
+        "EXT-02",
+        "EXT-03",
+        "EXT-04",
+        "EXT-05"
+      ],
+      "remaining": "新增原件需有权限者/具格专家提交版次页、段落和核对意见；本轮未伪造或新增一手核验声明。"
+    },
+    {
+      "id": "T2-02",
+      "task_phase": "2",
+      "requirement": "逐模块完成课程内容、目标、前置、引用、练习和评分草案并逐条映射证据",
+      "status": "partially_prepared_external_pending",
+      "evidence": "保留 5 个有限内部草稿：6 单元、25 个作者列出目标及作者映射；T4 逐 outcome 证据缺字段，保留空映射；7 个模块无草稿。",
+      "candidate_artifacts": [
+        "data/module-integration-matrix.json",
+        "docs/TRUTH-TABLE.md"
+      ],
+      "source_inputs": [
+        "chengfo-v05-m4-6/data/course.json",
+        "chengfo-v05-m4-8/data/course.json",
+        "chengfo-v05-m4-9/data/course.json",
+        "chengfo-v05-m4-10/data/course-T4-L1.json",
+        "chengfo-v05-m4-10/data/course-T4-L2.json"
+      ],
+      "external_gates": [
+        "EXT-01",
+        "EXT-02",
+        "EXT-03",
+        "EXT-04",
+        "EXT-07"
+      ],
+      "remaining": "5 草稿仅内部材料；7 模块 blocked_source，缺专家审定、前提/练习评分效度与授权，不能冒充完整课程。"
+    },
+    {
+      "id": "T2-03",
+      "task_phase": "2",
+      "requirement": "资料缺失处明确 blocked_source，不编造经论、译者、版本、段落或教义",
+      "status": "local_artifact_complete",
+      "evidence": "7 模块逐项绑定 R4/R5/R1/R2/R3+R6/R6/R7 等未关闭请求；T4 草稿的 R8/R3 也保留。25 目标未计达标率；没有新增经论或段落。",
+      "candidate_artifacts": [
+        "data/project-truth-table.json",
+        "docs/TRUTH-TABLE.md"
+      ],
+      "source_inputs": [
+        "chengfo-v05-m4-4/data/source-rights-registry.json"
+      ],
+      "external_gates": [
+        "EXT-01",
+        "EXT-02",
+        "EXT-03",
+        "EXT-04"
+      ],
+      "remaining": "防止无依据写作的本地边界已完成；解除 blocked_source 仍要真实来源。"
+    },
+    {
+      "id": "T2-04",
+      "task_phase": "2",
+      "requirement": "更新问答评测集、机械验证与失败案例",
+      "status": "partially_prepared_external_pending",
+      "evidence": "继承 M4-11：36 题、六类各 6；9 个合成机械探针期望全满足，其中 5 个含错误举报的负向探针；语义评分/真实模型运行均 0。新增的是本候选的追踪登记，不是新评测题或新模型失败数据。",
+      "candidate_artifacts": [
+        "data/task-traceability.json",
+        "data/external-evidence-registry.json"
+      ],
+      "source_inputs": [
+        "chengfo-v05-m4-11/data/qa-test-set.json",
+        "chengfo-v05-m4-11/results/mechanical-selftest.json"
+      ],
+      "external_gates": [
+        "EXT-04",
+        "EXT-06",
+        "EXT-07"
+      ],
+      "remaining": "题目/探针仍为作者侧草稿；缺专家效度审阅、真实模型原始响应与失败案例、人工盲评/裁决。合成探针不是真实模型失败。"
+    },
+    {
+      "id": "T2-05",
+      "task_phase": "2",
+      "requirement": "统一命令入口、依赖路径、干净目录复测说明与测试日志",
+      "status": "local_artifact_complete",
+      "evidence": "chengfo.py 子命令共享 --workspace；README/REPORT 给出运行方式；包外保留完整入口日志、构建/解压验证与 19 项测试日志，ZIP 可全新解压复测。",
+      "candidate_artifacts": [
+        "chengfo.py",
+        "README.md",
+        "docs/REPORT.md",
+        "docs/INDEPENDENT-REVIEW.md"
+      ],
+      "source_inputs": [],
+      "external_gates": [
+        "EXT-11"
+      ],
+      "remaining": "本地复测可核；独立复验/最终冻结仍待 EXT-11。"
+    },
+    {
+      "id": "T2-06",
+      "task_phase": "2",
+      "requirement": "隐私数据治理与安全升级流程本地包",
+      "status": "partially_prepared_external_pending",
+      "evidence": "表单、同意/撤回/删除、危机转介及事件处理材料仅本地准备；真实试用 0、十类活动全 0，无真实个人信息被收集。",
+      "candidate_artifacts": [
+        "docs/SCOPE.md",
+        "data/form-checklist.json"
+      ],
+      "source_inputs": [
+        "chengfo-v05-m4-12/data/trial-protocol.json",
+        "chengfo-v05-m4-12/results/workflow-simulation.json"
+      ],
+      "external_gates": [
+        "EXT-08",
+        "EXT-09",
+        "EXT-10"
+      ],
+      "remaining": "伦理/隐私/法务、临床安全与平台合规均未批准；本地模板不等于审批或专业验证。"
+    },
+    {
+      "id": "T2-07",
+      "task_phase": "2",
+      "requirement": "各传统专家审阅包绑定课程/来源版本哈希并说明待答问题与可接受证据",
+      "status": "partially_prepared_external_pending",
+      "evidence": "已有南传、汉传、藏传与跨传统审阅问题/角色/版本绑定，集成候选纳入并登记真实签署为 0；没有发送。",
+      "candidate_artifacts": [
+        "data/expert-review-dossiers.json",
+        "data/external-evidence-registry.json"
+      ],
+      "source_inputs": [
+        "chengfo-v05-m4-7/data/review-dossiers.json",
+        "chengfo-v05-m4-8/data/expert-review-dossier.json",
+        "chengfo-v05-m4-9/data/expert-review-dossier.json",
+        "chengfo-v05-m4-10/data/expert-review-dossier.json"
+      ],
+      "external_gates": [
+        "EXT-01",
+        "EXT-02",
+        "EXT-03",
+        "EXT-04"
+      ],
+      "remaining": "须由真实具格专家针对绑定版本作答并签署；作者侧问题卡不充作意见。"
+    },
+    {
+      "id": "T2-08",
+      "task_phase": "2",
+      "requirement": "按来源与实际拟用方式整理权利清权包",
+      "status": "partially_prepared_external_pending",
+      "evidence": "20 个规范化来源观察 ID 的 dockets、原包出处、观察权利状态与所需确认；项目已清权 0，授权记录 0。",
+      "candidate_artifacts": [
+        "data/rights-clearance-dockets.json",
+        "docs/RIGHTS-CLEARANCE-DOCKETS.md"
+      ],
+      "source_inputs": [
+        "chengfo-v05-m4-4/data/source-rights-registry.json"
+      ],
+      "external_gates": [
+        "EXT-05"
+      ],
+      "remaining": "需各权利人或合格法务对实际文本、译本/注疏、内部/公开/商业等范围逐项书面确认；公开可读不等于授权。"
+    },
+    {
+      "id": "T2-09",
+      "task_phase": "2",
+      "requirement": "整理模型评测与人工标注包，记录模型、版本、提示词、原始响应、评分/裁决与凭证字段",
+      "status": "partially_prepared_external_pending",
+      "evidence": "M4-11 的 36 槽账本全 not_run；schema/模板、题目、评分和裁决字段来自原包；真实调用、原始响应、付费凭证、真实人工语义评分均 0。",
+      "candidate_artifacts": [
+        "data/observation-metrics.json",
+        "data/external-evidence-registry.json"
+      ],
+      "source_inputs": [
+        "chengfo-v05-m4-11/records/model-call-ledger.json",
+        "chengfo-v05-m4-11/data/qa-test-set.json"
+      ],
+      "external_gates": [
+        "EXT-06",
+        "EXT-07"
+      ],
+      "remaining": "用户须明确模型/提供方/费用硬上限/数据与执行授权；评分须独立具名无冲突真人和分歧裁决，不能代填。"
+    },
+    {
+      "id": "T2-10",
+      "task_phase": "2",
+      "requirement": "整理用户试用伦理隐私包：同意、撤回、删除、危机转介与事件处理",
+      "status": "partially_prepared_external_pending",
+      "evidence": "本地协议/表单/合成流程演练材料保留；真实试用未启动、真实十类活动计数全 0；合成演练不记真实用户数据。",
+      "candidate_artifacts": [
+        "data/observation-metrics.json",
+        "data/form-checklist.json"
+      ],
+      "source_inputs": [
+        "chengfo-v05-m4-12/data/trial-protocol.json",
+        "chengfo-v05-m4-12/results/workflow-simulation.json"
+      ],
+      "external_gates": [
+        "EXT-08",
+        "EXT-09"
+      ],
+      "remaining": "需伦理/隐私/法务批准、临床危机资源专业核验及用户明确批准，之后才能招募；不得先收集再补同意。"
+    },
+    {
+      "id": "T3-01",
+      "task_phase": "3",
+      "requirement": "外部原件到达后核身份/权限、范围、版本、时间并正式登记",
+      "status": "external_input_not_received",
+      "evidence": "external-evidence-registry 的 11 门槛均未收到；verified_evidence_records=0；登记模板不充作已收到。",
+      "candidate_artifacts": [
+        "data/external-evidence-registry.json"
+      ],
+      "source_inputs": [],
+      "external_gates": [
+        "EXT-01",
+        "EXT-02",
+        "EXT-03",
+        "EXT-04",
+        "EXT-05",
+        "EXT-06",
+        "EXT-07",
+        "EXT-08",
+        "EXT-09",
+        "EXT-10",
+        "EXT-11"
+      ],
+      "remaining": "真实责任方提交原件/签署/授权/调用/试用记录；当前无可核原件，不能进入正式登记。"
+    },
+    {
+      "id": "T3-02",
+      "task_phase": "3",
+      "requirement": "真实传统专家审阅并签署具体意见、资质范围与版本哈希",
+      "status": "external_input_not_received",
+      "evidence": "作者侧审阅准备存在；真实南传/汉传/藏传/跨传统签署记录为 0。",
+      "candidate_artifacts": [
+        "data/expert-review-dossiers.json",
+        "data/external-evidence-registry.json"
+      ],
+      "source_inputs": [],
+      "external_gates": [
+        "EXT-01",
+        "EXT-02",
+        "EXT-03",
+        "EXT-04"
+      ],
+      "remaining": "用户批准审阅范围/报酬/联系后，由真实具格专家提交并签署；本轮未联系任何真人。"
+    },
+    {
+      "id": "T3-03",
+      "task_phase": "3",
+      "requirement": "权利人/合格法务逐来源、逐范围确认内部/公开/商业使用",
+      "status": "external_input_not_received",
+      "evidence": "公有领域/CC/网页可读仅为观察；项目清权来源 0、真实授权记录 0。",
+      "candidate_artifacts": [
+        "data/rights-clearance-dockets.json",
+        "data/external-evidence-registry.json"
+      ],
+      "source_inputs": [],
+      "external_gates": [
+        "EXT-05"
+      ],
+      "remaining": "需逐项真实授权书/法律意见并核权利链、范围、版本；未发送申请或委托。"
+    },
+    {
+      "id": "T3-04",
+      "task_phase": "3",
+      "requirement": "用户明确授权模型/费用上限/执行后真实评测并保留可归因记录",
+      "status": "not_authorized_not_started",
+      "evidence": "36 槽全 not_run；真实模型、付费调用、真实人工语义评分均 0；无原始模型输出可分析。",
+      "candidate_artifacts": [
+        "data/observation-metrics.json",
+        "data/external-evidence-registry.json"
+      ],
+      "source_inputs": [
+        "chengfo-v05-m4-11/records/model-call-ledger.json"
+      ],
+      "external_gates": [
+        "EXT-06",
+        "EXT-07"
+      ],
+      "remaining": "待用户具体授权模型/提供方/费用硬上限/数据；待具名独立评分员与预算，随后才可真实运行和评分。"
+    },
+    {
+      "id": "T3-05",
+      "task_phase": "3",
+      "requirement": "伦理/隐私批准及用户明确批准后真实试用，保存同意、撤回、删除证据",
+      "status": "not_authorized_not_started",
+      "evidence": "真实试用未启动；十类真实活动 0，真实学习证据记录 0；合成样例不计。",
+      "candidate_artifacts": [
+        "data/observation-metrics.json",
+        "data/form-checklist.json"
+      ],
+      "source_inputs": [],
+      "external_gates": [
+        "EXT-08",
+        "EXT-09"
+      ],
+      "remaining": "待批准研究方案与真实知情同意；不得招募、收集个人信息或编造参与记录。"
+    },
+    {
+      "id": "T4-01",
+      "task_phase": "4",
+      "requirement": "仅当全部适用验收有证据、重大缺口关闭、模块无 blocked 且人工最终判断后提交可验收候选",
+      "status": "external_input_not_received",
+      "evidence": "14 验收项通过 0、11 缺口关闭 0、外部满足 0、7 blocked_source、验收完成 0；release_decision=blocked、v05_complete=false。",
+      "candidate_artifacts": [
+        "data/acceptance-matrix.json",
+        "data/release-decision.json",
+        "data/author-side-readiness.json"
+      ],
+      "source_inputs": [],
+      "external_gates": [
+        "EXT-11"
+      ],
+      "remaining": "条件未满足，不能提交“可验收”结论；当前是本地集成候选，待外部原件与人工最终判断。"
+    },
+    {
+      "id": "T4-02",
+      "task_phase": "4",
+      "requirement": "报告准确阶段/阻塞证据，不把技术复验、合成样例或模板冒充最终完成",
+      "status": "local_artifact_complete",
+      "evidence": "报告、真相表、失败关闭判定与外部台账一致；真实专家/权利/模型/人工/试用为 0；未声称 V0.5 完成或正式冻结。",
+      "candidate_artifacts": [
+        "docs/REPORT.md",
+        "data/project-truth-table.json",
+        "data/task-traceability.json"
+      ],
+      "source_inputs": [],
+      "external_gates": [
+        "EXT-11"
+      ],
+      "remaining": "诚实报告不等于验收通过；未来收到真实证据仍需独立核验。"
+    },
+    {
+      "id": "T4-03",
+      "task_phase": "4",
+      "requirement": "正式冻结、公开发布与收费决定保留给用户；未经授权不发送、不付费、不招募、不发布",
+      "status": "not_authorized_not_started",
+      "evidence": "授权标志全部 false；external-actions 全未执行/未发送；无发布、收费、招募、联系专家或付费调用记录；不启动 M4-14。",
+      "candidate_artifacts": [
+        "data/external-actions.json",
+        "data/release-decision.json",
+        "data/user-decision-pack.json"
+      ],
+      "source_inputs": [],
+      "external_gates": [
+        "EXT-10",
+        "EXT-11"
+      ],
+      "remaining": "待用户明确决定是否授权相应具体动作；即使技术复验通过也不自动获得发布或冻结决定。"
+    }
+  ]
+}

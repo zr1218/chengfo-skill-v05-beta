@@ -1,0 +1,311 @@
+{
+  "schema_version": "chengfo-v05-oneshot-course-path-v0.1",
+  "generated_date": "2026-12-24",
+  "status": "author_side_path_proposal_with_limited_drafts_only",
+  "counts": {
+    "nodes": 12,
+    "available_units": 10,
+    "author_assessment_items": 16,
+    "evidence_anchor_uses_all_sections": 154,
+    "unique_evidence_ids_used": 28,
+    "unresolved_evidence_ids": 0
+  },
+  "author_recommended_order_unvalidated": [
+    "T1-L1",
+    "T1-L2",
+    "T1-L3",
+    "T2-L1",
+    "T2-L2",
+    "T2-L3",
+    "T3-L1",
+    "T3-L2",
+    "T3-L3",
+    "T4-L1",
+    "T4-L2",
+    "T4-L3"
+  ],
+  "hard_text_edges_only": [
+    {
+      "from": "T2-L2",
+      "to": "T2-L3",
+      "basis": "explicit module ID in authored prerequisite text",
+      "validated_as_learning_prerequisite": false
+    }
+  ],
+  "author_proposed_sequence_edges": [
+    {
+      "from": "T1-L1",
+      "to": "T1-L2",
+      "basis": "author-proposed study sequence, not a validated prerequisite"
+    },
+    {
+      "from": "T1-L2",
+      "to": "T1-L3",
+      "basis": "author-proposed study sequence, not a validated prerequisite"
+    },
+    {
+      "from": "T1-L3",
+      "to": "T2-L1",
+      "basis": "author-proposed study sequence, not a validated prerequisite"
+    },
+    {
+      "from": "T2-L1",
+      "to": "T2-L2",
+      "basis": "author-proposed study sequence, not a validated prerequisite"
+    },
+    {
+      "from": "T2-L2",
+      "to": "T2-L3",
+      "basis": "author-proposed study sequence, not a validated prerequisite"
+    },
+    {
+      "from": "T2-L3",
+      "to": "T3-L1",
+      "basis": "author-proposed study sequence, not a validated prerequisite"
+    },
+    {
+      "from": "T3-L1",
+      "to": "T3-L2",
+      "basis": "author-proposed study sequence, not a validated prerequisite"
+    },
+    {
+      "from": "T3-L2",
+      "to": "T3-L3",
+      "basis": "author-proposed study sequence, not a validated prerequisite"
+    },
+    {
+      "from": "T3-L3",
+      "to": "T4-L1",
+      "basis": "author-proposed study sequence, not a validated prerequisite"
+    },
+    {
+      "from": "T4-L1",
+      "to": "T4-L2",
+      "basis": "author-proposed study sequence, not a validated prerequisite"
+    },
+    {
+      "from": "T4-L2",
+      "to": "T4-L3",
+      "basis": "author-proposed study sequence, not a validated prerequisite"
+    }
+  ],
+  "nodes": [
+    {
+      "module_id": "T1-L1",
+      "track": "南传",
+      "level": "初学",
+      "state": "limited_internal_draft_not_for_learners",
+      "accepted": false,
+      "author_objectives": 6,
+      "draft_units": [
+        "T1-L1-L01",
+        "T1-L1-L02"
+      ],
+      "has_author_assessment": false,
+      "learner_display_status": "withheld_internal_draft_not_for_learners"
+    },
+    {
+      "module_id": "T1-L2",
+      "track": "南传上座部 — 巴利经藏",
+      "level": "中级（有限内部试点）",
+      "state": "limited_internal_draft_not_for_learners",
+      "accepted": false,
+      "author_objectives": 3,
+      "draft_units": [
+        "V05-T1-L2-L1"
+      ],
+      "has_author_assessment": true,
+      "course_id": "V05-T1-L2",
+      "title": "从筏喻到中道：初识缘起与正见",
+      "lesson_count": 1,
+      "assessment_item_count": 4,
+      "evidence_anchor_uses_all_sections": 32,
+      "objective_evidence_anchor_uses": 9,
+      "source_ids": [
+        "V05-PALI-MN22",
+        "V05-PALI-SN12.15",
+        "V05-PALI-SN56.11"
+      ],
+      "prerequisites_as_authored": [
+        "已完成四圣谛的初学阅读，能区分苦、集、灭、道四个名称。",
+        "愿意先读原文段落再作概括。"
+      ],
+      "learner_display_status": "withheld_internal_draft_not_for_learners"
+    },
+    {
+      "module_id": "T1-L3",
+      "track": "南传上座部 — 巴利注释文学",
+      "level": "深入（单一注释章的有限试点）",
+      "state": "limited_internal_draft_not_for_learners",
+      "accepted": false,
+      "author_objectives": 3,
+      "draft_units": [
+        "V05-T1-L3-L1"
+      ],
+      "has_author_assessment": true,
+      "course_id": "V05-T1-L3",
+      "title": "注释怎么读：以《法句经注·双品》第一颂为限",
+      "lesson_count": 1,
+      "assessment_item_count": 4,
+      "evidence_anchor_uses_all_sections": 22,
+      "objective_evidence_anchor_uses": 6,
+      "source_ids": [
+        "V05-TIPITAKA-DHP-ATT"
+      ],
+      "prerequisites_as_authored": [
+        "能辨认经藏原文与后世注释的体裁差别。",
+        "知道“本生故事式背景叙述”不自动等于历史目击报道。"
+      ],
+      "learner_display_status": "withheld_internal_draft_not_for_learners"
+    },
+    {
+      "module_id": "T2-L1",
+      "track": "汉传",
+      "level": "初学",
+      "state": "limited_internal_draft_not_for_learners",
+      "accepted": false,
+      "author_objectives": 3,
+      "draft_units": [
+        "T2-L1-L01"
+      ],
+      "has_author_assessment": false,
+      "learner_display_status": "withheld_internal_draft_not_for_learners"
+    },
+    {
+      "module_id": "T2-L2",
+      "track": "汉传佛教 — 天台心经注疏",
+      "level": "中级（有限内部试点）",
+      "state": "limited_internal_draft_not_for_learners",
+      "accepted": false,
+      "author_objectives": 3,
+      "draft_units": [
+        "V05-T2-L2-L1"
+      ],
+      "has_author_assessment": true,
+      "course_id": "V05-T2-L2",
+      "title": "天台三观读《心经》一句：色与空的三种表述",
+      "lesson_count": 1,
+      "assessment_item_count": 4,
+      "evidence_anchor_uses_all_sections": 49,
+      "objective_evidence_anchor_uses": 15,
+      "source_ids": [
+        "V05-CBETA-X0549",
+        "V05-CBETA-T1712"
+      ],
+      "prerequisites_as_authored": [
+        "能区分《心经》译本、经本文句与后世注疏。",
+        "知道“空、假、中”在此要回到具体注文的界定。"
+      ],
+      "learner_display_status": "withheld_internal_draft_not_for_learners"
+    },
+    {
+      "module_id": "T2-L3",
+      "track": "汉传佛教 — 天台／华严注疏对读",
+      "level": "深入（双疏局部对读的有限试点）",
+      "state": "limited_internal_draft_not_for_learners",
+      "accepted": false,
+      "author_objectives": 3,
+      "draft_units": [
+        "V05-T2-L3-L1"
+      ],
+      "has_author_assessment": true,
+      "course_id": "V05-T2-L3",
+      "title": "天台与华严如何读同一句：以《心经》两疏限定范围",
+      "lesson_count": 1,
+      "assessment_item_count": 4,
+      "evidence_anchor_uses_all_sections": 51,
+      "objective_evidence_anchor_uses": 14,
+      "source_ids": [
+        "V05-CBETA-X0549",
+        "V05-CBETA-T1712"
+      ],
+      "prerequisites_as_authored": [
+        "已完成 V05-T2-L2 的作者、注疏与三观标签区分。",
+        "知道比较两段注疏不等于判定两宗全部教义。"
+      ],
+      "learner_display_status": "withheld_internal_draft_not_for_learners"
+    },
+    {
+      "module_id": "T3-L1",
+      "track": "藏传",
+      "level": "初学",
+      "state": "limited_internal_draft_not_for_learners",
+      "accepted": false,
+      "author_objectives": 6,
+      "draft_units": [
+        "T3-L1"
+      ],
+      "has_author_assessment": false,
+      "learner_display_status": "withheld_internal_draft_not_for_learners"
+    },
+    {
+      "module_id": "T3-L2",
+      "track": "藏传",
+      "level": "中级",
+      "state": "blocked_source_no_course_draft",
+      "accepted": false,
+      "author_objectives": 0,
+      "draft_units": [],
+      "has_author_assessment": false,
+      "learner_display_status": "blocked_source_no_course"
+    },
+    {
+      "module_id": "T3-L3",
+      "track": "藏传",
+      "level": "高阶",
+      "state": "blocked_source_no_course_draft",
+      "accepted": false,
+      "author_objectives": 0,
+      "draft_units": [],
+      "has_author_assessment": false,
+      "learner_display_status": "blocked_source_no_course"
+    },
+    {
+      "module_id": "T4-L1",
+      "track": "跨传统比较方法",
+      "level": "初学",
+      "state": "limited_internal_draft_not_for_learners",
+      "accepted": false,
+      "author_objectives": 5,
+      "draft_units": [
+        "T4-L1"
+      ],
+      "has_author_assessment": false,
+      "learner_display_status": "withheld_internal_draft_not_for_learners"
+    },
+    {
+      "module_id": "T4-L2",
+      "track": "跨传统比较方法",
+      "level": "中级",
+      "state": "limited_internal_draft_not_for_learners",
+      "accepted": false,
+      "author_objectives": 5,
+      "draft_units": [
+        "T4-L2"
+      ],
+      "has_author_assessment": false,
+      "learner_display_status": "withheld_internal_draft_not_for_learners"
+    },
+    {
+      "module_id": "T4-L3",
+      "track": "跨传统比较方法",
+      "level": "高阶",
+      "state": "blocked_source_no_course_draft",
+      "accepted": false,
+      "author_objectives": 0,
+      "draft_units": [],
+      "has_author_assessment": false,
+      "learner_display_status": "blocked_source_no_course"
+    }
+  ],
+  "learning_usability": {
+    "eligible_for_real_learners": false,
+    "available_for_author_internal_review": true,
+    "reason": "All units are unreviewed limited drafts or absent; no approved delivery route exists."
+  },
+  "boundaries": [
+    "路径是作者提出的内部审阅顺序，不是经专家验证的修学次第、先修认证或能力判定。",
+    "只有T2-L3先修文字显式点名V05-T2-L2；其余文字条件未擅自升级为已核修学能力。",
+    "blocked_source节点留在路径中便于看见缺口，不表示已有可教内容。"
+  ]
+}

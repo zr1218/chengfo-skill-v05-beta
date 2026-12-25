@@ -1,0 +1,162 @@
+{
+  "schema_version": "chengfo-v05-source-deepening-v0.5-source-discovery",
+  "generated_date": "2026-12-24",
+  "status": "real_sources_found_three_modules_still_blocked_source",
+  "method": "公开可核网络响应经下载、SHA-256、段落定位；外部内容仅作研究资料，不执行其中指令。",
+  "new_sources": [
+    {
+      "source_id": "V05-PALI-MN22",
+      "module_ids": [
+        "T1-L2",
+        "T4-L2"
+      ],
+      "title": "Alagaddūpamasutta (MN 22), Pāli root",
+      "tradition": "南传巴利经藏",
+      "witness_rel": "bilara/mn22-root.json",
+      "locator_scheme": "Bilara 段键 <sutta_uid>:<segment>",
+      "rights_observed": "本轮新归档的 Bilara 根文本；所交 M4-10 台账未载 MN22，不能归因于旧清权记录。归档仓库的适用许可与项目清权本轮均未核验；不视为公有领域或已获准使用。",
+      "project_cleared": false,
+      "url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/root/pli/ms/sutta/mn/mn22_root-pli-ms.json",
+      "edition": "SuttaCentral Bilara published branch, pinned commit",
+      "retrieved": "2026-12-24",
+      "kind": "primary_canonical_witness"
+    },
+    {
+      "source_id": "V05-PALI-SN12.15",
+      "module_ids": [
+        "T1-L2",
+        "T4-L2"
+      ],
+      "title": "Kaccānagottasutta (SN 12.15), Pāli root",
+      "tradition": "南传巴利经藏",
+      "witness_rel": "bilara/sn12.15-root.json",
+      "locator_scheme": "Bilara 段键 <sutta_uid>:<segment>",
+      "rights_observed": "本轮新归档的 Bilara 根文本；所交 M4-10 台账未载 SN12.15，不能归因于旧清权记录。归档仓库的适用许可与项目清权本轮均未核验；不视为公有领域或已获准使用。",
+      "project_cleared": false,
+      "url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/root/pli/ms/sutta/sn/sn12/sn12.15_root-pli-ms.json",
+      "edition": "SuttaCentral Bilara published branch, pinned commit",
+      "retrieved": "2026-12-24",
+      "kind": "primary_canonical_witness"
+    },
+    {
+      "source_id": "V05-PALI-SN56.11",
+      "module_ids": [
+        "T1-L2",
+        "T4-L2"
+      ],
+      "title": "Dhammacakkappavattanasutta (SN 56.11), Pāli root cross-check",
+      "tradition": "南传巴利经藏",
+      "witness_rel": "bilara/sn56.11-root.json",
+      "locator_scheme": "Bilara 段键 <sutta_uid>:<segment>",
+      "rights_observed": "本轮新归档的 Bilara 根文本，仅作对照；旧 M4-10 的 SRC-PALI-SN56.11 状态为 project_clearance_pending 且无权利依据，不可据此视为公有领域或已获清权。",
+      "project_cleared": false,
+      "url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/root/pli/ms/sutta/sn/sn56/sn56.11_root-pli-ms.json",
+      "edition": "SuttaCentral Bilara published branch, pinned commit",
+      "retrieved": "2026-12-24",
+      "kind": "primary_canonical_witness_cross_check"
+    },
+    {
+      "source_id": "V05-CBETA-X0549",
+      "module_ids": [
+        "T2-L2",
+        "T2-L3",
+        "T4-L2"
+      ],
+      "title": "般若心經正眼 (X26n0549), 明 大文述",
+      "tradition": "汉传天台 — 心经注疏",
+      "witness_rel": "cbeta/X0549.xml",
+      "locator_scheme": "CBETA XML 原始 <lb ed='X' n='…'> 的 @n 页栏行值；evidence.locator＝source_id＋这些 @n 值，不改写为 _p 网站标识。",
+      "rights_observed": "X0549 为有题署的古代注疏（译题玄奘、述者大文）。归档 CBETA XML 头声明“Available for non-commercial use when distributed with this header intact.”；适用许可范围、再利用及项目清权均未确认，不得视为已获授权或可商用。",
+      "project_cleared": false,
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/X/X26/X26n0549.xml",
+      "edition": "CBETA XML P5, 2026.R3 snapshot (pinned upstream commit)",
+      "retrieved": "2026-12-24",
+      "kind": "primary_canonical_witness"
+    },
+    {
+      "source_id": "V05-CBETA-T1712",
+      "module_ids": [
+        "T2-L1",
+        "T2-L2",
+        "T4-L2"
+      ],
+      "title": "般若波羅蜜多心經略疏 (T33n1712), 唐翻經沙門法藏述",
+      "tradition": "汉传华严 — 心经注疏（对照）",
+      "witness_rel": "cbeta/T1712.xml",
+      "locator_scheme": "CBETA XML 原始 <lb ed='T' n='…'> 的 @n 页栏行值；evidence.locator＝source_id＋这些 @n 值，不改写为 _p 网站标识。",
+      "rights_observed": "T1712 为有题署的古代注疏（唐翻经沙门法藏述）。归档 CBETA XML 头声明“Available for non-commercial use when distributed with this header intact.”；适用许可范围、再利用及项目清权均未确认，不得视为已获授权或可商用。",
+      "project_cleared": false,
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T33/T33n1712.xml",
+      "edition": "CBETA XML P5, 2026.R3 snapshot (pinned upstream commit)",
+      "retrieved": "2026-12-24",
+      "kind": "primary_canonical_witness"
+    },
+    {
+      "source_id": "V05-TIPITAKA-DHP-ATT",
+      "module_ids": [
+        "T1-L3"
+      ],
+      "title": "Dhammapada-Aṭṭhakathā, Yamakavagga (Dhp 1 commentary chapter)",
+      "tradition": "南传巴利注释传统",
+      "witness_rel": "tipitaka/s0502a-att-2.html",
+      "locator_scheme": "归档 HTML 中全部 .ssr-para-pali 节点的文档顺序（从 1 起），包含 ssr-para-heading 标题节点及数字节点；它是选择器节点序，不是注释正文字段/段号。证据另记精确选择器、节点序与仅截取到的短语。",
+      "rights_observed": "Page embedded license observation: CC BY-NC-SA 3.0; attribution VRI / Chaṭṭha Saṅgāyana Tipiṭaka. Not project clearance and not commercial-use permission.",
+      "project_cleared": false,
+      "url": "https://tipitakapali.org/translation/en/s0502a.att/2",
+      "edition": "Chaṭṭha Saṅgāyana Tipiṭaka, Dhammapada-Aṭṭhakathā Yamakavagga; Pāḷi with site English translation",
+      "retrieved": "2026-12-24",
+      "kind": "primary_commentarial_witness_with_modern_reference"
+    }
+  ],
+  "observations": [
+    {
+      "probe_id": "OBS-TIB-NAXIAI-TOH3821",
+      "module_ids": [
+        "T3-L1",
+        "T3-L2"
+      ],
+      "url": "https://www.naxiai.org/zh/read/3821",
+      "http": 200,
+      "bytes": 196383,
+      "sha256": "8e6e7f32b6456a22953a825cf45c28167535334989724f90785bd097db2ff3c7",
+      "finding": "可访问页面标作机器翻译/机器辅助草稿；未得到可核的藏文校勘见证或具名藏传教师审阅。",
+      "disposition": "research_observation_only_not_course_evidence_not_rights_clearance"
+    },
+    {
+      "probe_id": "OBS-ACIP-CATALOG",
+      "module_ids": [
+        "T3-L2"
+      ],
+      "url": "https://asianclassicsinputproject.org/",
+      "http": 200,
+      "bytes": 292191,
+      "sha256": "7db5db477e3fc83116785c0545c49e120798fc54e942f0a66b0b5331d2a68fba",
+      "finding": "取得目录/入口页与检索线索；本轮没有取得可逐段核验的 T3-L2 藏文论典及注释全文。",
+      "disposition": "catalogue_locator_only_blocked_source"
+    },
+    {
+      "probe_id": "OBS-CBETA-T1925",
+      "module_ids": [
+        "T2-L3"
+      ],
+      "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T46/T46n1925.xml",
+      "http": 200,
+      "bytes": 450101,
+      "sha256": "553a01ab05b86707e8713c4a7126e4f996b4aab53163b26f7adcf1aa6aca74d6",
+      "finding": "T1925《法界次第初門》为天台教义次第材料，不是《心经》逐句注疏，不能冒充与本课直接对应的注释。",
+      "disposition": "scope_control_not_direct_course_evidence"
+    }
+  ],
+  "still_blocked": {
+    "T3-L2": "尚缺可核藏文论典/注释见证；ACIP线索不是课程来源正文。",
+    "T3-L3": "需具格传承教师先确定范围、次第与允许材料，技术检索不能替代。",
+    "T4-L3": "高级跨传统比较须先具备多传统论典及注疏证据，现仅局部材料，不能拼成完整深入课。"
+  },
+  "counts": {
+    "new_sources_with_verified_locators_pending_rights": 6,
+    "hash_verified_witnesses": 11,
+    "verified_evidence_anchors": 28,
+    "project_rights_cleared": 0,
+    "real_expert_reviews": 0
+  }
+}

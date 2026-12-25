@@ -1,0 +1,829 @@
+{
+  "schema_version": "chengfo-v05-oneshot-source-rights-unified-v0.1",
+  "generated_date": "2026-12-24",
+  "status": "all_sources_rights_observation_only_none_project_cleared",
+  "counts": {
+    "sources_total": 26,
+    "legacy_m4_10_sources": 20,
+    "v05_new_witness_sources": 6,
+    "project_cleared": 0,
+    "verified_authorization_records": 0
+  },
+  "namespace_note": "Legacy M4-10 source IDs and V0.5 witness-archive source IDs retain their original namespaces. A similar title or edition is not merged into a prior clearance.",
+  "rows": [
+    {
+      "source_id": "AI-M1",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "M1 原创教学摘要"
+      ],
+      "rights_status_observed": [
+        "project_generated"
+      ],
+      "rights_basis_observed": [
+        "AI 生成的教学说明，未经专家审校。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "C-FAJIE",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [
+        "T2-L2"
+      ],
+      "observed_titles": [
+        "法界次第初门"
+      ],
+      "rights_status_observed": [
+        "unconfirmed"
+      ],
+      "rights_basis_observed": [
+        "CBETA 数据库使用条件需核实。仅登记链接。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "C-HEART-COM",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [
+        "T2-L3",
+        "T4-L3"
+      ],
+      "observed_titles": [
+        "般若心经正眼"
+      ],
+      "rights_status_observed": [
+        "unconfirmed"
+      ],
+      "rights_basis_observed": [
+        "版本及权利状态待核实。仅登记链接。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "C-HR",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [
+        "T2-L1",
+        "T2-L2",
+        "T2-L3",
+        "T4-L1",
+        "T4-L2",
+        "T4-L3"
+      ],
+      "observed_titles": [
+        "般若波罗蜜多心经"
+      ],
+      "rights_status_observed": [
+        "public_domain_original"
+      ],
+      "rights_basis_observed": [
+        "古代汉译原文独立转录。依据维基文库所示古代文本；CBETA 仅作对照链接，未导入其数据库。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "MOD-SHENGYEN-HEART",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "法鼓全集：二〇二〇紀念版．第七輯．心的經典"
+      ],
+      "rights_status_observed": [
+        "all_rights_reserved_presumption_unconfirmed"
+      ],
+      "rights_basis_observed": [
+        "現代出版書目；未見開放授權或本項目許可。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "P-DHP",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [
+        "T1-L1",
+        "T1-L2",
+        "T1-L3",
+        "T4-L1",
+        "T4-L3"
+      ],
+      "observed_titles": [
+        "法句"
+      ],
+      "rights_status_observed": [
+        "public_domain_original"
+      ],
+      "rights_basis_observed": [
+        "仅录古代巴利原文短句。来源页面标注巴利原文为公有领域。现代译文未收录。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "SC-MN141-MS",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "MN 141 Saccavibhaṅgasutta（中部第 141 经）"
+      ],
+      "rights_status_observed": [
+        "original_pali_text_regarded_as_public_domain_by_official_statement"
+      ],
+      "rights_basis_observed": [
+        "保存官方权利声明依据与归属，不替权利人签发许可，也不把网页可访问/公有领域声明等同于本项目扩量或发布授权。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "SC-SN56.11-MS",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "SN 56.11 Dhammacakkappavattanasutta（相应部第 56 相应第 11 经）"
+      ],
+      "rights_status_observed": [
+        "original_pali_text_regarded_as_public_domain_by_official_statement"
+      ],
+      "rights_basis_observed": [
+        "保存官方权利声明依据与归属，不替权利人签发许可，也不把网页可访问/公有领域声明等同于本项目扩量或发布授权。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "SRC-COMM-84000-TOH3821",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "藏传古典注疏：84000 Tengyur 占位记录，Toh 3821, An Extensive Commentary on “The Essence of the Perfection of Wisdom”（作者元数据：Praśāstrasena）"
+      ],
+      "rights_status_observed": [
+        "pending_no_license_or_availability_in_placeholder"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "SRC-ENG-84000-TOH21",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "84000 Toh 21 The Perfection of Wisdom in a Few Syllables 元数据",
+        "现代英译：84000, The Heart of the Perfection of Wisdom, the Blessed Mother（Toh 21），v1.0.14 (2024)"
+      ],
+      "rights_status_observed": [
+        "licence_mismatch_pending_resolution",
+        "observed_cc_by_nc_nd_3_0_pending_project_decision"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "SRC-PALI-SN56.11",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "Dhammacakkappavattanasutta（SN 56.11）"
+      ],
+      "rights_status_observed": [
+        "project_clearance_pending"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "SRC-T0251-CBETA",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "般若波羅蜜多心經"
+      ],
+      "rights_status_observed": [
+        "cc_by_nc_sa_4_0_observed_project_clearance_pending"
+      ],
+      "rights_basis_observed": [
+        "CBETA 官網核心授權與類別 A 列名；TEI 標題保留。古代經文、CBETA 新式標點與 TEI 編排的權利層次分開注意。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "SRC-T1712-CBETA",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "般若波羅蜜多心經略疏"
+      ],
+      "rights_status_observed": [
+        "cc_by_nc_sa_4_0_observed_project_clearance_pending"
+      ],
+      "rights_basis_observed": [
+        "CBETA 官網核心授權與類別 A 第 33 冊《大正新脩大藏經》；注疏屬現代可著作權意義下的古典注疏編排，仍按 CBETA 聲明記錄。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "SRC-TIB-DEGE-TH21",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "藏文原典见证：德格《甘珠尔》中的《薄伽梵母般若波罗蜜多心经》（Toh 21 对齐记录）"
+      ],
+      "rights_status_observed": [
+        "pending_no_explicit_digital_license_observed"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "SRC-TIB-THDL-TOH21",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "Toh 21／Kt.D.22 藏文《般若波罗蜜多心经》电子见证"
+      ],
+      "rights_status_observed": [
+        "project_clearance_pending"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "SRC-TIB-TOH3821",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "84000 Toh 3821《Prajñāpāramitāhṛdayaṭīkā》占位记录"
+      ],
+      "rights_status_observed": [
+        "unknown_no_reuse_assumed"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "SRC-ZH-CBETA-T0251",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "《般若波羅蜜多心經》（T08n0251）",
+        "汉传短本对照：CBETA 2026.R3, T08n0251《般若波羅蜜多心經》，唐玄奘译题署"
+      ],
+      "rights_status_observed": [
+        "cbta_public_statement_observed_project_clearance_pending",
+        "project_clearance_pending"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "SRC-ZH-CBETA-T1712",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [],
+      "observed_titles": [
+        "《般若波羅蜜多心經略疏》（T33n1712）"
+      ],
+      "rights_status_observed": [
+        "project_clearance_pending"
+      ],
+      "rights_basis_observed": [],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "T-HEART-EN",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [
+        "T3-L2",
+        "T3-L3",
+        "T4-L3"
+      ],
+      "observed_titles": [
+        "The Heart of the Perfection of Wisdom, the Blessed Mother"
+      ],
+      "rights_status_observed": [
+        "restricted"
+      ],
+      "rights_basis_observed": [
+        "译文适用 84000 条款。仅登记链接，署名待核实。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "T-HR",
+      "registry": "m4_10_rights_dockets",
+      "associated_modules": [
+        "T3-L1",
+        "T3-L2",
+        "T3-L3",
+        "T4-L1",
+        "T4-L2",
+        "T4-L3"
+      ],
+      "observed_titles": [
+        "般若心经（藏文长本）"
+      ],
+      "rights_status_observed": [
+        "public_domain_original"
+      ],
+      "rights_basis_observed": [
+        "仅转录古代藏文短句。84000 声明甘珠尔藏文原文为公有领域。见证本具体底本待核，现代译文和编排未收录。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "V05-CBETA-T1712",
+      "registry": "v05_witness_archive",
+      "associated_modules": [
+        "T2-L2",
+        "T2-L3"
+      ],
+      "witnesses": [
+        {
+          "witness_rel": "cbeta/T1712.xml",
+          "sha256": "dd13a756192b889a22bf1474376453b2518bd8c25810cadaf5794aa26e8e706d",
+          "hash_ok": true,
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T33/T33n1712.xml",
+          "edition": "CBETA XML P5, 2026.R3 snapshot (pinned upstream commit)",
+          "kind": "primary_canonical_witness"
+        }
+      ],
+      "rights_observations": [
+        "T1712 为有题署的古代注疏（唐翻经沙门法藏述）。归档 CBETA XML 头声明“Available for non-commercial use when distributed with this header intact.”；适用许可范围、再利用及项目清权均未确认，不得视为已获授权或可商用。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "V05-CBETA-X0549",
+      "registry": "v05_witness_archive",
+      "associated_modules": [
+        "T2-L2",
+        "T2-L3"
+      ],
+      "witnesses": [
+        {
+          "witness_rel": "cbeta/X0549.xml",
+          "sha256": "1adbbdc3b2eab82877082eb6633cd1345f6d7168d678effefe614e28dc8d5258",
+          "hash_ok": true,
+          "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/X/X26/X26n0549.xml",
+          "edition": "CBETA XML P5, 2026.R3 snapshot (pinned upstream commit)",
+          "kind": "primary_canonical_witness"
+        }
+      ],
+      "rights_observations": [
+        "X0549 为有题署的古代注疏（译题玄奘、述者大文）。归档 CBETA XML 头声明“Available for non-commercial use when distributed with this header intact.”；适用许可范围、再利用及项目清权均未确认，不得视为已获授权或可商用。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "V05-PALI-MN22",
+      "registry": "v05_witness_archive",
+      "associated_modules": [
+        "T1-L2"
+      ],
+      "witnesses": [
+        {
+          "witness_rel": "bilara/mn22-root.json",
+          "sha256": "d8b06b3d82b0d49eb465fcb1712c69f489103928696ad08d142647b104457a64",
+          "hash_ok": true,
+          "url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/root/pli/ms/sutta/mn/mn22_root-pli-ms.json",
+          "edition": "SuttaCentral Bilara published branch, pinned commit",
+          "kind": "primary_canonical_witness"
+        }
+      ],
+      "rights_observations": [
+        "本轮新归档的 Bilara 根文本；所交 M4-10 台账未载 MN22，不能归因于旧清权记录。归档仓库的适用许可与项目清权本轮均未核验；不视为公有领域或已获准使用。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "V05-PALI-SN12.15",
+      "registry": "v05_witness_archive",
+      "associated_modules": [
+        "T1-L2"
+      ],
+      "witnesses": [
+        {
+          "witness_rel": "bilara/sn12.15-root.json",
+          "sha256": "d4a413af2f647706d83cd0a0840ba7643f5971893c752b78d7ba5858ca4cae4d",
+          "hash_ok": true,
+          "url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/root/pli/ms/sutta/sn/sn12/sn12.15_root-pli-ms.json",
+          "edition": "SuttaCentral Bilara published branch, pinned commit",
+          "kind": "primary_canonical_witness"
+        }
+      ],
+      "rights_observations": [
+        "本轮新归档的 Bilara 根文本；所交 M4-10 台账未载 SN12.15，不能归因于旧清权记录。归档仓库的适用许可与项目清权本轮均未核验；不视为公有领域或已获准使用。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "V05-PALI-SN56.11",
+      "registry": "v05_witness_archive",
+      "associated_modules": [
+        "T1-L2"
+      ],
+      "witnesses": [
+        {
+          "witness_rel": "bilara/sn56.11-root.json",
+          "sha256": "c733b9ad6007f88b95bedd8904599f76d9b7fa999be2d56b9cd87c5acb4550d7",
+          "hash_ok": true,
+          "url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/root/pli/ms/sutta/sn/sn56/sn56.11_root-pli-ms.json",
+          "edition": "SuttaCentral Bilara published branch, pinned commit",
+          "kind": "primary_canonical_witness_cross_check"
+        }
+      ],
+      "rights_observations": [
+        "本轮新归档的 Bilara 根文本，仅作对照；旧 M4-10 的 SRC-PALI-SN56.11 状态为 project_clearance_pending 且无权利依据，不可据此视为公有领域或已获清权。"
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    },
+    {
+      "source_id": "V05-TIPITAKA-DHP-ATT",
+      "registry": "v05_witness_archive",
+      "associated_modules": [
+        "T1-L3"
+      ],
+      "witnesses": [
+        {
+          "witness_rel": "tipitaka/s0502a-att-2.html",
+          "sha256": "97f2b39f580e8f576eae6109b02e830fafb44a9149535922b6e0daaa6f71cb0b",
+          "hash_ok": true,
+          "url": "https://tipitakapali.org/translation/en/s0502a.att/2",
+          "edition": "Chaṭṭha Saṅgāyana Tipiṭaka, Dhammapada-Aṭṭhakathā Yamakavagga; Pāḷi with site English translation",
+          "kind": "primary_commentarial_witness_with_modern_reference"
+        }
+      ],
+      "rights_observations": [
+        "Page embedded license observation: CC BY-NC-SA 3.0; attribution VRI / Chaṭṭha Saṅgāyana Tipiṭaka. Not project clearance and not commercial-use permission."
+      ],
+      "project_cleared": false,
+      "verified_authorization_record": false,
+      "rights_observation_is_not_clearance": true,
+      "use_gate_status": {
+        "local_read_only_author_review": "author_responsibility_no_project_clearance_claimed",
+        "external_distribution_or_publication": "blocked_pending_rights_clearance",
+        "commercial_use_or_paid_course": "blocked_pending_rights_clearance",
+        "sending_full_text_to_model_vendor": "blocked_pending_rights_and_vendor_terms",
+        "translation_adaptation_or_redistribution": "blocked_pending_rights_clearance"
+      },
+      "required_receipt": [
+        "rightsholder/license text and chain for the exact witness/version/hash",
+        "permitted and prohibited purposes, territory, term, attribution and redistribution terms",
+        "named authorized signatory, date, scope, signature/verification record"
+      ]
+    }
+  ],
+  "boundaries": [
+    "Observed public availability, public-domain claims and CC metadata are not a project license determination.",
+    "No source is cleared for publication, commercial use, translation/redistribution or third-party model input by this local audit.",
+    "Old M4-10 registry IDs and new V0.5 witness IDs may describe different versions/witnesses even when titles overlap."
+  ]
+}

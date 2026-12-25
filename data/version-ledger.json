@@ -1,0 +1,772 @@
+{
+  "schema_version": "chengfo-v05-closeout-version-ledger-v0.1",
+  "generated_date": "2026-12-25",
+  "status": "candidate_read_only_recomputed",
+  "review_status": "prior_batch_candidate_review_passed_user_reported_not_new_candidate_acceptance",
+  "package_count": 22,
+  "legacy_umbrella_note": "M2-1 maps to historical directory chengfo-v05-m2 and archive chengfo-v05-m2-1.zip; M3-1 maps to chengfo-v05-m3 and chengfo-v05-m3-1.zip. Alternative archives such as the reviewed M4-9 ZIP and m4-3-collab are not the selected canonical baseline.",
+  "freeze_inference_policy": "Historical wording is quoted, not promoted. Only M3-5, M4-1 and M4-2 have explicit technical-acceptance-and-freeze wording here; M1 is retained as the historical V0.4 minimal-pilot baseline. M4-13 is not formally frozen.",
+  "rows": [
+    {
+      "order": 1,
+      "work_package": "M1",
+      "package_id": "chengfo-v05-m1",
+      "title": "最小技能闭环试点",
+      "source_dir": "chengfo-v05-m1",
+      "source_tree": {
+        "tree_sha256": "f10bb6c688f5f13326ae440f2ed690ca9197b3374b0aebb98d3b15f93d35c435",
+        "file_count": 8,
+        "bytes": 14726
+      },
+      "zip_path": "chengfo-v05-m1.zip",
+      "zip": {
+        "zip_bytes": 7884,
+        "zip_sha256": "5e94ca89b98bfa8635deb3d1e7387dd3436fe6e2b9704342b1d2f839c542db26",
+        "zip_member_count": 8,
+        "zip_file_member_count": 8,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [],
+      "direct_depends_on": [],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "V0.4 冻结最小试点（沿用既有只读基线）",
+      "current_disposition": "historical_minimal_pilot_baseline",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 2,
+      "work_package": "M2-1",
+      "package_id": "chengfo-v05-m2",
+      "title": "分层课程框架",
+      "source_dir": "chengfo-v05-m2",
+      "source_tree": {
+        "tree_sha256": "1d87cf5f86b6cb6593e370f3c657d00369b0e716f1cf41f12552cdb3d0e6c49e",
+        "file_count": 6,
+        "bytes": 30833
+      },
+      "zip_path": "chengfo-v05-m2-1.zip",
+      "zip": {
+        "zip_bytes": 9563,
+        "zip_sha256": "38380cc13963f12af274b8104f7eedc1e93f4c5ed6340cb4428e566af13d1358",
+        "zip_member_count": 6,
+        "zip_file_member_count": 6,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m1"
+      ],
+      "direct_depends_on": [
+        "M1"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "独立技术复验通过（不自行追认额外冻结状态）",
+      "current_disposition": "technical_review_evidence_only_no_new_freeze",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 3,
+      "work_package": "M2-2",
+      "package_id": "chengfo-v05-m2-2",
+      "title": "课程单元样章",
+      "source_dir": "chengfo-v05-m2-2",
+      "source_tree": {
+        "tree_sha256": "0985c07d30ed86cc3c3a3096cbd3c3da0e6d2e088ecf6c86f3e2d8dd6d752c8e",
+        "file_count": 8,
+        "bytes": 32418
+      },
+      "zip_path": "chengfo-v05-m2-2.zip",
+      "zip": {
+        "zip_bytes": 13375,
+        "zip_sha256": "82c84d15c50455ce0abed4aaf72d84e279162a4aa8b73b70c3ee60d2d52a8e84",
+        "zip_member_count": 8,
+        "zip_file_member_count": 8,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m2",
+        "chengfo-v05-m1"
+      ],
+      "direct_depends_on": [
+        "M2-1",
+        "M1"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "独立技术复验通过（不自行追认额外冻结状态）",
+      "current_disposition": "technical_review_evidence_only_no_new_freeze",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 4,
+      "work_package": "M2-3",
+      "package_id": "chengfo-v05-m2-3",
+      "title": "学习目标与评价框架",
+      "source_dir": "chengfo-v05-m2-3",
+      "source_tree": {
+        "tree_sha256": "0f829a2ad136ddcc49b8ce6bf7ff3d49061dd91d465ddff53a0f723df953fab3",
+        "file_count": 10,
+        "bytes": 46664
+      },
+      "zip_path": "chengfo-v05-m2-3.zip",
+      "zip": {
+        "zip_bytes": 14353,
+        "zip_sha256": "77df9a69941479751cc46acb3c9fe252c54b1850fe981eb95e8f773f9876a308",
+        "zip_member_count": 10,
+        "zip_file_member_count": 10,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m2-2",
+        "chengfo-v05-m2"
+      ],
+      "direct_depends_on": [
+        "M2-2",
+        "M2-1"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "独立技术复验通过（不自行追认额外冻结状态）",
+      "current_disposition": "technical_review_evidence_only_no_new_freeze",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 5,
+      "work_package": "M3-1",
+      "package_id": "chengfo-v05-m3",
+      "title": "离线检索与证据格式",
+      "source_dir": "chengfo-v05-m3",
+      "source_tree": {
+        "tree_sha256": "64a0f404432e9959cfcc390d9c3fb3508667a380457f5b3c98989155f491e21c",
+        "file_count": 10,
+        "bytes": 23266
+      },
+      "zip_path": "chengfo-v05-m3-1.zip",
+      "zip": {
+        "zip_bytes": 11427,
+        "zip_sha256": "0687bb943b44f7bce21470898d6cd88751020feae05276f0e31f62ef0eea1937",
+        "zip_member_count": 10,
+        "zip_file_member_count": 10,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m2",
+        "chengfo-v05-m1"
+      ],
+      "direct_depends_on": [
+        "M2-1",
+        "M1"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "独立技术复验通过（不自行追认额外冻结状态）",
+      "current_disposition": "technical_review_evidence_only_no_new_freeze",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 6,
+      "work_package": "M3-2",
+      "package_id": "chengfo-v05-m3-2",
+      "title": "来源核验与权利登记",
+      "source_dir": "chengfo-v05-m3-2",
+      "source_tree": {
+        "tree_sha256": "5f2c83ac28ee40e2c201d8715e5f6dd3554e9e53f46431ea32ec6feb36251c9d",
+        "file_count": 20,
+        "bytes": 56964
+      },
+      "zip_path": "chengfo-v05-m3-2.zip",
+      "zip": {
+        "zip_bytes": 26971,
+        "zip_sha256": "59706b818e71884845fbdfb19a302b6ef2748890248675132b72565e57bf4373",
+        "zip_member_count": 20,
+        "zip_file_member_count": 20,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m3",
+        "chengfo-v05-m1"
+      ],
+      "direct_depends_on": [
+        "M3-1",
+        "M1"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术复验通过，建议技术冻结，待用户决定",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 7,
+      "work_package": "M3-3",
+      "package_id": "chengfo-v05-m3-3",
+      "title": "离线课程草案与证据绑定",
+      "source_dir": "chengfo-v05-m3-3",
+      "source_tree": {
+        "tree_sha256": "c270bfb3ea199a21a349a3b95a741116ea5c75123f5daa7aeda151e112e909ca",
+        "file_count": 22,
+        "bytes": 178253
+      },
+      "zip_path": "chengfo-v05-m3-3.zip",
+      "zip": {
+        "zip_bytes": 50149,
+        "zip_sha256": "2c1b0c638e191add5cdfa8c415480277c68a5f60c6979618a9da329d38f3b361",
+        "zip_member_count": 22,
+        "zip_file_member_count": 22,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m3",
+        "chengfo-v05-m3-2"
+      ],
+      "direct_depends_on": [
+        "M3-1",
+        "M3-2"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术可冻结；未据此追认额外冻结",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 8,
+      "work_package": "M3-4",
+      "package_id": "chengfo-v05-m3-4",
+      "title": "可追溯证据卡与学习反馈",
+      "source_dir": "chengfo-v05-m3-4",
+      "source_tree": {
+        "tree_sha256": "39d086d46a3c8ddc2a0c807e266e0041bd5bf3bee9cbd2dc297ea93e7f508d9c",
+        "file_count": 62,
+        "bytes": 451915
+      },
+      "zip_path": "chengfo-v05-m3-4.zip",
+      "zip": {
+        "zip_bytes": 130128,
+        "zip_sha256": "33836e2022afa509a4675c91fa0963ad8c940d268ef5113b6a5b45cedc4b7358",
+        "zip_member_count": 62,
+        "zip_file_member_count": 62,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m3-3"
+      ],
+      "direct_depends_on": [
+        "M3-3"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术复验通过，建议技术冻结，待用户决定",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 9,
+      "work_package": "M3-5",
+      "package_id": "chengfo-v05-m3-5",
+      "title": "离线学习试点与冻结版本",
+      "source_dir": "chengfo-v05-m3-5",
+      "source_tree": {
+        "tree_sha256": "9d430204e5dfed638868cef6df7ae7371c873f9322fb3f23c86e41f2c53302d5",
+        "file_count": 77,
+        "bytes": 721903
+      },
+      "zip_path": "chengfo-v05-m3-5.zip",
+      "zip": {
+        "zip_bytes": 189713,
+        "zip_sha256": "cb81fd35a7f1302a19f72e30f72fbb8d2baa1e6468c957e966d077edcdf4c961",
+        "zip_member_count": 77,
+        "zip_file_member_count": 77,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m3-4",
+        "chengfo-v05-m3-3"
+      ],
+      "direct_depends_on": [
+        "M3-4",
+        "M3-3"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术验收通过并冻结",
+      "current_disposition": "technical_acceptance_freeze_recorded",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 10,
+      "work_package": "M4-1",
+      "package_id": "chengfo-v05-m4-1",
+      "title": "学习闭环最小集成",
+      "source_dir": "chengfo-v05-m4-1",
+      "source_tree": {
+        "tree_sha256": "2f79c5d53070176aa8a7a3a7ecd6226183b7aee136e15bc03dbc922b8edb27d7",
+        "file_count": 20,
+        "bytes": 300871
+      },
+      "zip_path": "chengfo-v05-m4-1.zip",
+      "zip": {
+        "zip_bytes": 68828,
+        "zip_sha256": "259bdce13ac4b0723d9722106973f828c7ccf44d8a372a327a6c8cf111dfd78b",
+        "zip_member_count": 20,
+        "zip_file_member_count": 20,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m3-5",
+        "chengfo-v05-m3-2",
+        "chengfo-v05-m2-2"
+      ],
+      "direct_depends_on": [
+        "M3-5",
+        "M3-2",
+        "M2-2"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术验收通过并冻结",
+      "current_disposition": "technical_acceptance_freeze_recorded",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 11,
+      "work_package": "M4-2",
+      "package_id": "chengfo-v05-m4-2",
+      "title": "多轮学习反馈与计划调整试点",
+      "source_dir": "chengfo-v05-m4-2",
+      "source_tree": {
+        "tree_sha256": "7c0f23033aea1108e80a595a4a20c02a2385cffd90cd1cd2e482ead6033664b3",
+        "file_count": 22,
+        "bytes": 663746
+      },
+      "zip_path": "chengfo-v05-m4-2.zip",
+      "zip": {
+        "zip_bytes": 96027,
+        "zip_sha256": "23425f98fb1c57c934eb45c7e50f9bb00f37af31a47758afa9a02048ed1a9f3d",
+        "zip_member_count": 22,
+        "zip_file_member_count": 22,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m4-1",
+        "chengfo-v05-m3-5"
+      ],
+      "direct_depends_on": [
+        "M4-1",
+        "M3-5"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术验收通过并冻结",
+      "current_disposition": "technical_acceptance_freeze_recorded",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 12,
+      "work_package": "M4-3",
+      "package_id": "chengfo-v05-m4-3",
+      "title": "内部集成与交付准备核对",
+      "source_dir": "chengfo-v05-m4-3",
+      "source_tree": {
+        "tree_sha256": "d498dec7f21a70b3bbad5eb3bf613a918da6cdc80d18c8b5c4c89124a9b313f6",
+        "file_count": 33,
+        "bytes": 713512
+      },
+      "zip_path": "chengfo-v05-m4-3.zip",
+      "zip": {
+        "zip_bytes": 145181,
+        "zip_sha256": "92455db45cb40d1a465711ffc4d55823103ee50d7e3e3768ac046ba408be1413",
+        "zip_member_count": 33,
+        "zip_file_member_count": 33,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m4-1",
+        "chengfo-v05-m4-2",
+        "chengfo-v05-m3-5"
+      ],
+      "direct_depends_on": [
+        "M4-1",
+        "M4-2",
+        "M3-5"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "独立复验通过，建议技术冻结，待用户决定",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 13,
+      "work_package": "M4-4",
+      "package_id": "chengfo-v05-m4-4",
+      "title": "覆盖与权利登记",
+      "source_dir": "chengfo-v05-m4-4",
+      "source_tree": {
+        "tree_sha256": "62d9616823f97139696a85576a2cfad36aa66e480eb5d97cabe7f5796c4a7b1b",
+        "file_count": 36,
+        "bytes": 441875
+      },
+      "zip_path": "chengfo-v05-m4-4.zip",
+      "zip": {
+        "zip_bytes": 134665,
+        "zip_sha256": "4f33a3930efbf8aa289142b7a3695574f5edfa68a347d16281bb3fd3255dbcfe",
+        "zip_member_count": 36,
+        "zip_file_member_count": 36,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m4-3",
+        "chengfo-v05-m2-3"
+      ],
+      "direct_depends_on": [
+        "M4-3",
+        "M2-3"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术复验通过，建议技术冻结，待用户决定",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 14,
+      "work_package": "M4-5",
+      "package_id": "chengfo-v05-m4-5",
+      "title": "来源与版本核对",
+      "source_dir": "chengfo-v05-m4-5",
+      "source_tree": {
+        "tree_sha256": "344de83cf693eeb1142ededde48aaf796d2964dde45431c8929e72db94c506ae",
+        "file_count": 39,
+        "bytes": 315288
+      },
+      "zip_path": "chengfo-v05-m4-5.zip",
+      "zip": {
+        "zip_bytes": 103668,
+        "zip_sha256": "b6f0b60e03d08f34d417a4ccba0d7881d52ff10f6efabe7cd99f27a0cf7e8285",
+        "zip_member_count": 39,
+        "zip_file_member_count": 39,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m4-4",
+        "chengfo-v05-m2"
+      ],
+      "direct_depends_on": [
+        "M4-4",
+        "M2-1"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术复验通过，建议技术冻结，待用户决定",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 15,
+      "work_package": "M4-6",
+      "package_id": "chengfo-v05-m4-6",
+      "title": "T1-L1 有限内部草稿与虚构学习样例",
+      "source_dir": "chengfo-v05-m4-6",
+      "source_tree": {
+        "tree_sha256": "b661538565b85ca811c3a8e15c5c26fbcd9869d92bf4e256c66883f697cbf285",
+        "file_count": 37,
+        "bytes": 380120
+      },
+      "zip_path": "chengfo-v05-m4-6.zip",
+      "zip": {
+        "zip_bytes": 126929,
+        "zip_sha256": "9745f1ee3ac162b436af08991bc4c3278a6b5467ebf788112fb1f0e2562d6191",
+        "zip_member_count": 45,
+        "zip_file_member_count": 37,
+        "zip_directory_member_count": 8,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m4-5",
+        "chengfo-v05-m4-4"
+      ],
+      "direct_depends_on": [
+        "M4-5",
+        "M4-4"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术复验通过，建议技术冻结，待用户决定",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 16,
+      "work_package": "M4-7",
+      "package_id": "chengfo-v05-m4-7",
+      "title": "T1-L1 专家审阅准备",
+      "source_dir": "chengfo-v05-m4-7",
+      "source_tree": {
+        "tree_sha256": "d22abeb446b771e5b3f1702e288dca5211219299ae94163d5c4d6e51ab0acf50",
+        "file_count": 44,
+        "bytes": 623709
+      },
+      "zip_path": "chengfo-v05-m4-7.zip",
+      "zip": {
+        "zip_bytes": 176852,
+        "zip_sha256": "6d08e477e1bf89dd43d8d4c9931547bac5e833730c40ccf6af6867fe52cf8317",
+        "zip_member_count": 44,
+        "zip_file_member_count": 44,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m4-6",
+        "chengfo-v05-m4-5"
+      ],
+      "direct_depends_on": [
+        "M4-6",
+        "M4-5"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术复验通过，建议技术冻结，待用户决定",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 17,
+      "work_package": "M4-8",
+      "package_id": "chengfo-v05-m4-8",
+      "title": "T2-L1 有限内部草稿与汉传审阅准备",
+      "source_dir": "chengfo-v05-m4-8",
+      "source_tree": {
+        "tree_sha256": "82175175bca5eba3333933939a2bebe22b830d96b8f02f578455f6672d75acfb",
+        "file_count": 52,
+        "bytes": 552200
+      },
+      "zip_path": "chengfo-v05-m4-8.zip",
+      "zip": {
+        "zip_bytes": 173263,
+        "zip_sha256": "ad11aa01315e6d7fbca17ab037a20998afca1cc85460c5ed810eeb01c60b63a6",
+        "zip_member_count": 52,
+        "zip_file_member_count": 52,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m4-4",
+        "chengfo-v05-m4-5",
+        "chengfo-v05-m4-6",
+        "chengfo-v05-m4-7"
+      ],
+      "direct_depends_on": [
+        "M4-4",
+        "M4-5",
+        "M4-6",
+        "M4-7"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术复验通过，建议技术冻结，待用户决定",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 18,
+      "work_package": "M4-9",
+      "package_id": "chengfo-v05-m4-9",
+      "title": "T3-L1 有限内部草稿与藏传审阅准备",
+      "source_dir": "chengfo-v05-m4-9",
+      "source_tree": {
+        "tree_sha256": "c24e3d58b195ec9623e330f8421272436cd5817e4b7f63a3d9173230b1ed94c6",
+        "file_count": 56,
+        "bytes": 608181
+      },
+      "zip_path": "chengfo-v05-m4-9.zip",
+      "zip": {
+        "zip_bytes": 198055,
+        "zip_sha256": "c01f36b9a96dc4a3d92dbc3b26d6bc350c102ae706bc528bf920aac1e6c06761",
+        "zip_member_count": 51,
+        "zip_file_member_count": 51,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m4-8",
+        "chengfo-v05-m4-7",
+        "chengfo-v05-m4-6"
+      ],
+      "direct_depends_on": [
+        "M4-8",
+        "M4-7",
+        "M4-6"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术复验通过，建议技术冻结，待用户决定",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 19,
+      "work_package": "M4-10",
+      "package_id": "chengfo-v05-m4-10",
+      "title": "T4-L1/L2 跨传统有限内部草稿与审阅准备",
+      "source_dir": "chengfo-v05-m4-10",
+      "source_tree": {
+        "tree_sha256": "de1b5a22b110fc8819a57b5557d5c560b495d6312a42aee040a66177449e8ab5",
+        "file_count": 48,
+        "bytes": 459279
+      },
+      "zip_path": "chengfo-v05-m4-10.zip",
+      "zip": {
+        "zip_bytes": 135302,
+        "zip_sha256": "b8bfa84655eac86148a92ea2247250541e8dc95a9353cfa6cdbf97d535cec562",
+        "zip_member_count": 44,
+        "zip_file_member_count": 44,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m4-9",
+        "chengfo-v05-m4-8",
+        "chengfo-v05-m4-7"
+      ],
+      "direct_depends_on": [
+        "M4-9",
+        "M4-8",
+        "M4-7"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术复验通过，建议技术冻结，待用户决定",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 20,
+      "work_package": "M4-11",
+      "package_id": "chengfo-v05-m4-11",
+      "title": "36 槽模型评测准备与调用账本",
+      "source_dir": "chengfo-v05-m4-11",
+      "source_tree": {
+        "tree_sha256": "4a1b51d9599f4a08c7ed22ac4b602c6803db34b515716dcbfa9bea2226e21855",
+        "file_count": 49,
+        "bytes": 616451
+      },
+      "zip_path": "chengfo-v05-m4-11.zip",
+      "zip": {
+        "zip_bytes": 161346,
+        "zip_sha256": "6390f3081807f2e3d73452d7ddcdd0e1edaa9de2578dc86277a83efdff2221d9",
+        "zip_member_count": 44,
+        "zip_file_member_count": 44,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m4-10",
+        "chengfo-v05-m4-9",
+        "chengfo-v05-m4-8"
+      ],
+      "direct_depends_on": [
+        "M4-10",
+        "M4-9",
+        "M4-8"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术复验通过，建议技术冻结，待用户决定",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 21,
+      "work_package": "M4-12",
+      "package_id": "chengfo-v05-m4-12",
+      "title": "小规模用户试用与真实评测准备",
+      "source_dir": "chengfo-v05-m4-12",
+      "source_tree": {
+        "tree_sha256": "f00ba8b6cb26749621de5efd9ea06b41870be4a5721c83541782aafaae20aa92",
+        "file_count": 62,
+        "bytes": 600950
+      },
+      "zip_path": "chengfo-v05-m4-12.zip",
+      "zip": {
+        "zip_bytes": 179115,
+        "zip_sha256": "be3ab07157fa5889091cb5eb6d1c4d7ed24534538b4c358d16aa8e3cd4b1a4f1",
+        "zip_member_count": 56,
+        "zip_file_member_count": 56,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [
+        "chengfo-v05-m4-10",
+        "chengfo-v05-m4-11"
+      ],
+      "direct_depends_on": [
+        "M4-10",
+        "M4-11"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "技术复验通过，建议技术冻结，待用户决定",
+      "current_disposition": "technical_review_recommendation_only",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    },
+    {
+      "order": 22,
+      "work_package": "M4-13",
+      "package_id": "chengfo-v05-m4-13",
+      "title": "批次收尾与独立复验候选（M4-13）",
+      "source_dir": "chengfo-v05-m4-13",
+      "source_tree": {
+        "tree_sha256": "aa0182e3bb099719d4a2b1f48350a8ebde5c7d7174e03b3a8b0e34a912de4801",
+        "file_count": 32,
+        "bytes": 263456
+      },
+      "zip_path": "chengfo-v05-m4-13.zip",
+      "zip": {
+        "zip_bytes": 77603,
+        "zip_sha256": "4abc6f3f09a20020a6f32585886b2dbc9c45c2191b31bf46b6514c9b01d3cff5",
+        "zip_member_count": 32,
+        "zip_file_member_count": 32,
+        "zip_directory_member_count": 0,
+        "zip_crc_ok": true,
+        "zip_duplicate_names": 0
+      },
+      "historical_depends_on_direct_legacy_ids": [],
+      "direct_depends_on": [
+        "M4-4",
+        "M4-6",
+        "M4-7",
+        "M4-8",
+        "M4-9",
+        "M4-10",
+        "M4-11",
+        "M4-12"
+      ],
+      "basis": "read-only snapshot taken from the supplied workspace during this candidate build",
+      "historical_technical_review_evidence": "作者草稿自测；DSH 已按工作区参数复跑；用户随后转交上一候选的独立技术复验通过；未据此正式冻结",
+      "current_disposition": "technical_review_and_rerun_reported_passed_not_formally_frozen",
+      "new_freeze_or_acceptance_granted_by_this_candidate": false
+    }
+  ],
+  "counts": {
+    "total": 22,
+    "explicit_technical_acceptance_freeze_wording": 3,
+    "historical_v04_minimal_pilot_baseline": 1,
+    "not_formally_frozen_user_decision_pending": 1
+  }
+}

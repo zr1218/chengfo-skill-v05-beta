@@ -1,0 +1,114 @@
+{
+  "schema_version": "chengfo-v05-gap-progress-v0.5",
+  "generated_date": "2026-12-24",
+  "status": "all_11_gaps_remain_open_despite_local_progress",
+  "rows": [
+    {
+      "gap_id": "GAP-01",
+      "title": "课程覆盖与可学习成品不足",
+      "status": "open",
+      "blocking": true,
+      "local_progress": "在既有6单元上新增4个有限内部课程单元，共10个；9模块有内部草稿、3模块仍 blocked_source。",
+      "remaining_external_or_final_need": "课程覆盖仍有限，未完成全12模块，亦无真实学习者完成或学习成效证据；不关闭。",
+      "real_world_closure_evidence_received": false
+    },
+    {
+      "gap_id": "GAP-02",
+      "title": "来源缺口、版本差异与教义核对未完成",
+      "status": "open",
+      "blocking": true,
+      "local_progress": "11份原始见证哈希及28个文本锚点经脚本核对，新增6条来源线索并有逐字定位；澄清T1925非心经直接注疏。",
+      "remaining_external_or_final_need": "仍无具格佛学专家逐义审定、原典校勘签署或全范围来源闭环；不以作者核对替代专家审阅。",
+      "real_world_closure_evidence_received": false
+    },
+    {
+      "gap_id": "GAP-03",
+      "title": "无真实佛学专家审阅、任命或签署",
+      "status": "open",
+      "blocking": true,
+      "local_progress": "新增可用逐行证据的专家审阅底稿与四份课程目标供核对。",
+      "remaining_external_or_final_need": "真实佛学专家未任命、未受联系、未审、未签署；计数0。",
+      "real_world_closure_evidence_received": false
+    },
+    {
+      "gap_id": "GAP-04",
+      "title": "项目权利清关、授权与再利用范围未落实",
+      "status": "open",
+      "blocking": true,
+      "local_progress": "新增来源均列许可观察、项目未清权；未将CC/公开网页误报授权。",
+      "remaining_external_or_final_need": "项目逐来源清权、授权书与再利用许可未取得；不关闭。",
+      "real_world_closure_evidence_received": false
+    },
+    {
+      "gap_id": "GAP-05",
+      "title": "真实模型评测未授权、未运行",
+      "status": "open",
+      "blocking": true,
+      "local_progress": "使新课程目标与题目可以对应真实模型评测协议；仅为本地可测草稿。",
+      "remaining_external_or_final_need": "未获评测授权、无付费调用、36模型槽仍全not_run，真实模型调用0。",
+      "real_world_closure_evidence_received": false
+    },
+    {
+      "gap_id": "GAP-06",
+      "title": "无独立真实人工语义评分与仲裁",
+      "status": "open",
+      "blocking": true,
+      "local_progress": "新增题目带作者侧答案与量规，可供未来独立盲评设计。",
+      "remaining_external_or_final_need": "无独立真实评分者、盲评或仲裁，真实人工语义评分0。",
+      "real_world_closure_evidence_received": false
+    },
+    {
+      "gap_id": "GAP-07",
+      "title": "无真实学习者、同意、反馈或学习成效数据",
+      "status": "open",
+      "blocking": true,
+      "local_progress": "新课程明确限定内部草稿，不向真人展示或招募。",
+      "remaining_external_or_final_need": "真实用户、知情同意、学习反馈与成效数据仍0。",
+      "real_world_closure_evidence_received": false
+    },
+    {
+      "gap_id": "GAP-08",
+      "title": "伦理、隐私、法务与数据治理未落实",
+      "status": "open",
+      "blocking": true,
+      "local_progress": "补齐本地证据来源和用途边界，继续不收集个人数据。",
+      "remaining_external_or_final_need": "伦理、隐私、法务批准未获真实责任方签署；不关闭。",
+      "real_world_closure_evidence_received": false
+    },
+    {
+      "gap_id": "GAP-09",
+      "title": "安全转介仅有规则与演练，未经专业验证",
+      "status": "open",
+      "blocking": true,
+      "local_progress": "保留安全规则与流程演练，不把新增课程用作临床干预。",
+      "remaining_external_or_final_need": "安全转介未经专业验证，真实个案/服务证据0。",
+      "real_world_closure_evidence_received": false
+    },
+    {
+      "gap_id": "GAP-10",
+      "title": "发布合规、平台收费与用户发布授权未落实",
+      "status": "open",
+      "blocking": true,
+      "local_progress": "文档明确普通公开/非商业许可观察不等于发布授权。",
+      "remaining_external_or_final_need": "平台收费、发布合规、用户发布授权未落实；发布仍blocked。",
+      "real_world_closure_evidence_received": false
+    },
+    {
+      "gap_id": "GAP-11",
+      "title": "独立复验、正式冻结与用户最终验收未完成",
+      "status": "open",
+      "blocking": true,
+      "local_progress": "新增V0.5 deepened候选供独立技术复验，统一入口可重算。",
+      "remaining_external_or_final_need": "作者侧复跑不等于独立验收、正式冻结或用户最终批准；未完成。",
+      "real_world_closure_evidence_received": false
+    }
+  ],
+  "counts": {
+    "total": 11,
+    "open": 11,
+    "closed": 0,
+    "with_local_progress": 11,
+    "real_world_evidence_received": 0
+  },
+  "warning": "任何“有进展”仅表示作者做了本机工作，不等于对应阻断关闭。"
+}

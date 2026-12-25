@@ -1,0 +1,390 @@
+{
+  "schema_version": "m4-9-evidence-catalog-v0.1",
+  "generated": "2026-12-23",
+  "status": "draft",
+  "review_status": "unreviewed",
+  "notice": "所有证据为作者侧可复查观察；短节录仅供内部核验。证据哈希证明本包所存字串/结构化记录的完整性，并不自动证明其教义真伪或授权。",
+  "counts": {
+    "entries": 21,
+    "verbatim_short_primary_excerpts": 9,
+    "structured_metadata": 7,
+    "secondary_scholarship_verbatim_excerpts": 4,
+    "verbatim_licence_observation": 1
+  },
+  "evidence": [
+    {
+      "evidence_id": "EV-TIB-01",
+      "source_id": "SRC-TIB-DEGE-TH21",
+      "evidence_type": "verbatim_short_primary_excerpt",
+      "locator": "THDL:kt-d-0022:144b.6",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།",
+      "evidence_sha256": "87af01b503407b628be158dc19a1d4f7e52993e47e1c57948c2ee885d73cff00",
+      "source_artifact_sha256": "76d2ca09e06ccf8d162dcedb91cfa9082aa8d65659eb220f1e4a035c5c8c679a",
+      "limitations": "短内部核对节录，非全句翻译；词义/教义解释待专家。"
+    },
+    {
+      "evidence_id": "EV-TIB-02",
+      "source_id": "SRC-TIB-DEGE-TH21",
+      "evidence_type": "verbatim_short_primary_excerpt",
+      "locator": "THDL:kt-d-0022:144b.7",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "འདི་སྐད་བདག་གིས་ཐོས་པ་དུས་གཅིག་ན། བཅོམ་ལྡན་འདས་རྒྱལ་པོའི་ཁབ་ན་བྱ་རྒོད་ཕུང་པོའི་རི་ལ།",
+      "evidence_sha256": "f48fb460ec518e1a4db39f6b412a7d0b6d8eab077a3e0ac6bc0738d04805c993",
+      "source_artifact_sha256": "e10d05773c9622884140147116897ec2d5e7ac3f4d47b68ecd20e1fb3c1df5f0",
+      "limitations": "短内部核对节录，非全句翻译；词义/教义解释待专家。"
+    },
+    {
+      "evidence_id": "EV-TIB-03",
+      "source_id": "SRC-TIB-DEGE-TH21",
+      "evidence_type": "verbatim_short_primary_excerpt",
+      "locator": "THDL:kt-d-0022:145a.1",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "ཟབ་མོ་སྣང་བ་ཞེས་བྱ་བའི་ཆོས་ཀྱི་རྣམ་གྲངས་ཀྱི་ཏིང་ངེ་འཛིན",
+      "evidence_sha256": "1422cd3d26744bf6c8384633c16e55a14589632d301b55a4f1abfe0d8f18c8fb",
+      "source_artifact_sha256": "58b83f178d0cd131ac9fa4c1aee10c3e90bf608818709abd5280f50a529caafb",
+      "limitations": "短内部核对节录，非全句翻译；词义/教义解释待专家。"
+    },
+    {
+      "evidence_id": "EV-TIB-04",
+      "source_id": "SRC-TIB-DEGE-TH21",
+      "evidence_type": "verbatim_short_primary_excerpt",
+      "locator": "THDL:kt-d-0022:145a.2",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "ཕུང་པོ་ལྔ་པོ་དེ་དག་ལ་ཡང་རང་བཞིན་གྱིས་སྟོང་པར་རྣམ་པར་ལྟའོ།",
+      "evidence_sha256": "ef1231b01940be5df18579848dc5bdd4e85cc8af27114e7179c1701afdecef17",
+      "source_artifact_sha256": "0f6a1f83e1ff26346c12b3efa2bc503e3849e2b60ff0817abc5781980f24d451",
+      "limitations": "短内部核对节录，非全句翻译；词义/教义解释待专家。"
+    },
+    {
+      "evidence_id": "EV-TIB-05",
+      "source_id": "SRC-TIB-DEGE-TH21",
+      "evidence_type": "verbatim_short_primary_excerpt",
+      "locator": "THDL:kt-d-0022:145a.5",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "གཟུགས་སྟོང་པའོ། །སྟོང་པ་ཉིད་གཟུགས་སོ། །གཟུགས་ལས་སྟོང་པ་ཉིད་གཞན་མ་ཡིན། སྟོང་པ་ཉིད་ལས་ཀྱང་གཟུགས་གཞན་མ་ཡིན་ནོ།",
+      "evidence_sha256": "b4508707148a6824aabe2130980eef728a20268e7b6fe8b20092bcd090badef8",
+      "source_artifact_sha256": "7b5f078cfa22f90d4715077277a97d8f8f6c0cdd502a5e82faa5e2ce8eeeaa4c",
+      "limitations": "短内部核对节录，非全句翻译；词义/教义解释待专家。"
+    },
+    {
+      "evidence_id": "EV-TIB-06",
+      "source_id": "SRC-TIB-DEGE-TH21",
+      "evidence_type": "verbatim_short_primary_excerpt",
+      "locator": "THDL:kt-d-0022:146a.2",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "རྒྱ་གར་གྱི་མཁན་པོ་བི་མ་ལ་མི་ཏྲ་དང། ལོཙྪ་བ་དགེ་སློང་རིན་ཆེན་སྡེས་བསྒྱུར་ཅིང",
+      "evidence_sha256": "ab8258b0212fc5a11003f7eea6dd8efe2908bec5a76ee25ab9fb45f4cfda80b8",
+      "source_artifact_sha256": "cad9ffcba8591177d93be212c47d9fc6f1cbc10e29148fe7f98ad0df3bcc3646",
+      "limitations": "短内部核对节录，非全句翻译；词义/教义解释待专家。"
+    },
+    {
+      "evidence_id": "EV-TIB-07",
+      "source_id": "SRC-TIB-DEGE-TH21",
+      "evidence_type": "verbatim_short_primary_excerpt",
+      "locator": "THDL:kt-d-0022:146a.2",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "ཞུ་ཆེན་གྱི་ལོ་ཙྪ་བ་དགེ་བློ་དང་ནམ་མཁའ་ལ་སོགས་པས་ཞུས་ཏེ་གཏན་ལ་ཕབ་པ",
+      "evidence_sha256": "57fb83935fc96782dc14575c12d2712dc0afa003b82542e880ea1e9d25c5cf2f",
+      "source_artifact_sha256": "cad9ffcba8591177d93be212c47d9fc6f1cbc10e29148fe7f98ad0df3bcc3646",
+      "limitations": "短内部核对节录，非全句翻译；词义/教义解释待专家。"
+    },
+    {
+      "evidence_id": "EV-TIB-META-01",
+      "source_id": "SRC-TIB-DEGE-TH21",
+      "evidence_type": "structured_metadata",
+      "locator": "THDL Solr kt-d-0022-bib/title/textpg/agent记录",
+      "review_status": "author_observed_pending_expert_review",
+      "evidence_sha256": "6e8c1c09ed1eaf950e0bb4fb9613726e6c3ebe8628baab99a3520d85615aef6b",
+      "source_artifact_sha256": "294d7c3d3bfb5f11b331a669945ffc3243bf922156fb8497225e983d5ddedf46",
+      "structured_claim": {
+        "id": "kt-d-0022-bib",
+        "type": "tibbibl",
+        "display_id": "Kt.D.22",
+        "ed": "Degé",
+        "edsig": "d",
+        "text_num": 22,
+        "vol_num": 34,
+        "vol_bo_s": "ཀ",
+        "vol_txtnum_i": 9,
+        "pg_start_text_s": "144b.6",
+        "pg_end_text_s": "146a.3",
+        "id_master_ss": [
+          "fmpdb:0021"
+        ],
+        "dox_relation_bo": [
+          "བཀའ་འགྱུར།"
+        ],
+        "doxcat": [
+          "བཀའ་འགྱུར།",
+          "ཤེར་ཕྱིན།",
+          "ཤེས་རབ་སྣ་ཚོགས།"
+        ],
+        "title_main_bo": "ཤེས་རབ་སྙིང་པོ།",
+        "timestamp": "2025-06-20T14:46:12.379Z",
+        "agents": [
+          {
+            "name_sa": "Vimalamitra",
+            "name_bo": null,
+            "role": "translator"
+          },
+          {
+            "name_sa": null,
+            "name_bo": "རིན་ཆེན་སྡེ།",
+            "role": "translator"
+          },
+          {
+            "name_sa": null,
+            "name_bo": "དགེ་བའི་བློ་གྲོས་༡།",
+            "role": "reviser"
+          },
+          {
+            "name_sa": null,
+            "name_bo": "ནམ་མཁའ་༡།",
+            "role": "reviser"
+          },
+          {
+            "name_sa": null,
+            "name_bo": "ནམ་མཁའ་༡།",
+            "role": "reviser"
+          }
+        ],
+        "pages": [
+          {
+            "page_id": "kt-d-0022-text-v34p144b",
+            "display_id": "D.22",
+            "text_num": 22,
+            "pnum": 144,
+            "side": "b"
+          },
+          {
+            "page_id": "kt-d-0022-text-v34p145a",
+            "display_id": "D.22",
+            "text_num": 22,
+            "pnum": 145,
+            "side": "a"
+          },
+          {
+            "page_id": "kt-d-0022-text-v34p145b",
+            "display_id": "D.22",
+            "text_num": 22,
+            "pnum": 145,
+            "side": "b"
+          },
+          {
+            "page_id": "kt-d-0022-text-v34p146a",
+            "display_id": "D.22",
+            "text_num": 22,
+            "pnum": 146,
+            "side": "a"
+          }
+        ]
+      },
+      "limitations": "THDL电子目录/转写元数据；不等同亲验纸本；原始Solr响应不入包，派生文件保存字段。"
+    },
+    {
+      "evidence_id": "EV-EN-META-01",
+      "source_id": "SRC-ENG-84000-TOH21",
+      "evidence_type": "structured_metadata",
+      "locator": "84000 TEI titleStmt/editionStmt/publicationStmt/sourceDesc bibl key=toh21",
+      "review_status": "author_observed_pending_expert_review",
+      "evidence_sha256": "26a5042bfd118522d21bdd1ffb3dd78c58138b35b6af5798049cc3c8c512d56a",
+      "source_artifact_sha256": "92544d513d1519681414adda661c4fe52c62374a2976b6ddc4ede9406ae62582",
+      "structured_claim": {
+        "title_en": "The Heart of the Perfection of Wisdom, the Blessed Mother",
+        "title_bo": "བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།",
+        "title_bo_latn": "bcom ldan ’das ma shes rab kyi pha rol tu phyin pa’i snying po",
+        "edition": "v 1.0.14, 2024",
+        "publisher": "84000: Translating the Words of the Buddha",
+        "translation_team": "Dharmachakra Translation Committee under patronage and supervision of 84000",
+        "english_translators": [
+          "Andreas Doctor",
+          "Catherine Dalton"
+        ],
+        "availability_status": "1",
+        "licence": "Creative Commons CC BY-NC-ND 3.0",
+        "colophon_translator_roles": [
+          "Vimalamitra",
+          "Rinchen Dé",
+          "Gelo",
+          "Namkha"
+        ],
+        "bibl_toh21": {
+          "key": "toh21",
+          "ref": "Toh 21",
+          "scope": "Degé Kangyur, vol. 34 (sher phyin, ka), folios 144b–146a"
+        },
+        "bibl_toh531": {
+          "key": "toh531",
+          "ref": "Toh 531",
+          "scope": "Degé Kangyur, vol. 88 (rgyud, na), folios 77b–78b"
+        }
+      },
+      "limitations": "固定commit元数据；翻译是否准确/德格印刷叶与THDL是否逐字一致未评估。"
+    },
+    {
+      "evidence_id": "EV-EN-META-02",
+      "source_id": "SRC-ENG-84000-TOH21",
+      "evidence_type": "structured_metadata",
+      "locator": "84000 TEI sourceDesc bibl key=toh531",
+      "review_status": "author_observed_pending_expert_review",
+      "evidence_sha256": "f64dee97faf461e09b6735a0e6a5737817a1cad5f5ea38c12023fa1503778b4d",
+      "source_artifact_sha256": "92544d513d1519681414adda661c4fe52c62374a2976b6ddc4ede9406ae62582",
+      "structured_claim": {
+        "key": "toh531",
+        "ref": "Toh 531",
+        "scope": "Degé Kangyur, vol. 88 (rgyud, na), folios 77b–78b"
+      },
+      "limitations": "仅从Toh21英文TEI的书目中见Toh531条目；未独立取回Toh531文本。"
+    },
+    {
+      "evidence_id": "EV-EN-LIC-01",
+      "source_id": "SRC-ENG-84000-TOH21",
+      "evidence_type": "verbatim_licence_observation",
+      "locator": "84000 TEI publicationStmt/licence (Toh21/531 file)",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "This work is provided under the protection of a Creative Commons CC BY-NC-ND (Attribution - Non-commercial - No-derivatives) 3.0 copyright. It may be copied or printed for fair use, but only with full attribution, and not for commercial advantage or personal compensation. For full details, see the Creative Commons license.",
+      "evidence_sha256": "1187a6a16a62f9eb7d5c3048e0aff3a4f83b699269dfefb778d0e101a4bf8df5",
+      "source_artifact_sha256": "92544d513d1519681414adda661c4fe52c62374a2976b6ddc4ede9406ae62582",
+      "finding": "CC BY-NC-ND 3.0；非公有领域声明。",
+      "limitations": "权利声明观察，不是法律意见或项目许可；英文译文未复制。"
+    },
+    {
+      "evidence_id": "EV-EN-REL-01",
+      "source_id": "SRC-ENG-84000-TOH21",
+      "evidence_type": "secondary_scholarship_verbatim_excerpt",
+      "locator": "84000 Toh21 TEI introduction tid=26",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "In Tibet, only the longer version of The Heart Sūtra was included in the various Kangyur collections, where it has been preserved in two recensions, which Jonathan Silk has designated Recension A and Recension B.",
+      "evidence_sha256": "57fc29650ad0e922d9082d3c4a8fdf5fbaf92465cc35f6ecbc0ca1573d47f4d7",
+      "source_artifact_sha256": "92544d513d1519681414adda661c4fe52c62374a2976b6ddc4ede9406ae62582",
+      "finding": "藏文被收于Kangyur者为长本，有Recension A/B；A具Vimalamitra与Rinchen Dé译跋，B无此译跋。",
+      "limitations": "84000导言对学界的概述，非本包亲校所有Kangyur；A/B术语据Jonathan Silk。"
+    },
+    {
+      "evidence_id": "EV-EN-02",
+      "source_id": "SRC-ENG-84000-TOH21",
+      "evidence_type": "secondary_scholarship_verbatim_excerpt",
+      "locator": "84000 Toh21 TEI introduction tid=27",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "In the Degé Kangyur, however, the text appears in both the Perfection of Wisdom and the Tantra sections, but, unlike the Thempangma Kangyurs, the Degé Kangyur includes Recension A both times, thus omitting Recension B.",
+      "evidence_sha256": "2208d99761a9da58b6458537441b53ff7f516f3e8d1dbd2fbc6b1cfce213782a",
+      "source_artifact_sha256": "92544d513d1519681414adda661c4fe52c62374a2976b6ddc4ede9406ae62582",
+      "finding": "据84000导言，Degé两见Toh21/Toh531均为Recension A，省略B。",
+      "limitations": "二手学术陈述；Toh531未见本包独立电子文本，标待核实；不得写Degé含B。"
+    },
+    {
+      "evidence_id": "EV-EN-REL-03",
+      "source_id": "SRC-ENG-84000-TOH21",
+      "evidence_type": "secondary_scholarship_verbatim_excerpt",
+      "locator": "84000 Toh21 TEI introduction tid=28",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "Our translation is based primarily on the version of Recension A that is included in the Degé Kangyur.",
+      "evidence_sha256": "a7cc5cc27945ec6c6ee6d9cd5a495b37676ac29b541ceaa6cce620a251f0ed59",
+      "source_artifact_sha256": "92544d513d1519681414adda661c4fe52c62374a2976b6ddc4ede9406ae62582",
+      "finding": "84000英译主要据Degé Kangyur的Recension A；本包核对的Toh21为对应藏文见证。",
+      "limitations": "证明出版方声明的底本关系，不证明译文准确或与THDL逐字一致；未使用英文译句。"
+    },
+    {
+      "evidence_id": "EV-EN-REL-04",
+      "source_id": "SRC-ENG-84000-TOH21",
+      "evidence_type": "secondary_scholarship_verbatim_excerpt",
+      "locator": "84000 Toh21 TEI introduction tid=14",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "The short version of The Heart Sūtra was first compiled—most likely as an abstract of longer Prajñāpāramitā sūtras—in China sometime in the middle of the seventh century ce.",
+      "evidence_sha256": "8c0ee99fa34a9401132024d8d0cfa4673ec486c1b4cad660898c28a65a5f9d9f",
+      "source_artifact_sha256": "92544d513d1519681414adda661c4fe52c62374a2976b6ddc4ede9406ae62582",
+      "finding": "84000导言把短本最早在中国编成视为较有解释力的学术观点，并讨论争议。",
+      "limitations": "归属性学术假说，不是本包独立文本史证明，不当作无争议定论或宗派判决。"
+    },
+    {
+      "evidence_id": "EV-COMM-META-01",
+      "source_id": "SRC-COMM-84000-TOH3821",
+      "evidence_type": "structured_metadata",
+      "locator": "84000 Tengyur placeholder translations/tengyur/placeholders/095-010_toh3821-prajnaparamitahrdayatika.xml",
+      "review_status": "author_observed_pending_expert_review",
+      "evidence_sha256": "0852f0b0e98f3f41ff1db912d19c8065e08eac1294eb30cd337360f0d3ecfeea",
+      "source_artifact_sha256": "c0c1d63649ecb0f847101be176b3b4c47d193ff777b5c2be5c8666c4caaff170",
+      "structured_claim": {
+        "title_en": "An Extensive Commentary on “The Essence of the Perfection of Wisdom”",
+        "title_bo": "འཕགས་པ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ་རྒྱ་ཆེར་འགྲེལ་པ།",
+        "title_bo_latn": "'phags pa shes rab kyi pha rol tu phyin pa'i snying po rgya cher 'grel pa/",
+        "title_sa": "Āryaprajñāpāramitā-hṛdaya-ṭīkā",
+        "author": "Praśāstrasena",
+        "bibl_ref": "Toh 3821",
+        "bibl_scope": "ff. 295r-303v",
+        "volume": "95",
+        "availability_status": ""
+      },
+      "limitations": "只有占位元数据：正文未阅，作者/题名/卷叶待核，无许可条款；不用于义理教学。"
+    },
+    {
+      "evidence_id": "EV-CN-01",
+      "source_id": "SRC-ZH-CBETA-T0251",
+      "evidence_type": "verbatim_short_primary_excerpt",
+      "locator": "CBETA:T08n0251:p0848c05–p0848c06",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "唐三藏法師玄奘譯\n觀自在菩薩行深般若波羅蜜多時",
+      "evidence_sha256": "d708fad8f44d6cd2419ce2374d7eb047b937ceea98f21cb6237c7576208236d8",
+      "source_artifact_sha256": "687cd4fdecd39c58b670af06c18e081eeca78c6489a92e0842d8c74832359951",
+      "finding": "汉本译题及正文起始；在所查CBETA T08n0251中直接以观自在菩萨起，不见藏文长本开场。",
+      "limitations": "只据M4-8既有18行电子观察；不是全藏经异文调查；不证明谁影响谁。"
+    },
+    {
+      "evidence_id": "EV-CN-02",
+      "source_id": "SRC-ZH-CBETA-T0251",
+      "evidence_type": "verbatim_short_primary_excerpt",
+      "locator": "CBETA:T08n0251:p0848c07–p0848c08",
+      "review_status": "author_observed_pending_expert_review",
+      "verbatim_text": "舍利子！色不異空，空不異色，色即是空，空即是色",
+      "evidence_sha256": "c3a223f1bac800aa576bc20fc7ca2d15111e4363a5a5b395f75da80344133e89",
+      "source_artifact_sha256": "687cd4fdecd39c58b670af06c18e081eeca78c6489a92e0842d8c74832359951",
+      "finding": "汉本含色空相即句；本包只据结构/共有主题作版本对照，不逐字判定等值。",
+      "limitations": "短节录不供发布；不据共同词句推断直接译源。"
+    },
+    {
+      "evidence_id": "EV-CN-META-01",
+      "source_id": "SRC-ZH-CBETA-T0251",
+      "evidence_type": "structured_metadata",
+      "locator": "M4-8 T08n0251.lines.json（只读快照）",
+      "review_status": "author_observed_pending_expert_review",
+      "evidence_sha256": "119fac99bff4d8b3e84dcb558f32308e0a22417c6ee034bd39e9d53af3fb5101",
+      "source_artifact_sha256": "687cd4fdecd39c58b670af06c18e081eeca78c6489a92e0842d8c74832359951",
+      "structured_claim": {
+        "line_count": 18,
+        "range": "p0848c05–p0848c22"
+      },
+      "limitations": "只读复用M4-8观察；不修改其来源记录。"
+    },
+    {
+      "evidence_id": "EV-TIB-WITNESS-01",
+      "source_id": "SRC-TIB-DEGE-TH21",
+      "evidence_type": "structured_line_ledger",
+      "locator": "THDL:kt-d-0022 pages v34p144b–146a共19行",
+      "review_status": "author_observed_pending_expert_review",
+      "evidence_sha256": "612c787de02f601000bee651b8029b745a1f552019eca7d5354c0b950c565ae1",
+      "source_artifact_sha256": "294d7c3d3bfb5f11b331a669945ffc3243bf922156fb8497225e983d5ddedf46",
+      "structured_claim": {
+        "line_count": 19,
+        "first": "144b.6",
+        "last": "146a.3",
+        "normalized_lines_sha256": "32d4888b6ee30ca68d6199d1d06f7e2f38f2a697c8d86edad2eb9194ca4c86fe"
+      },
+      "limitations": "仅电子转写行哈希；逐行原文未入包。"
+    },
+    {
+      "evidence_id": "EV-CN-WITNESS-01",
+      "source_id": "SRC-ZH-CBETA-T0251",
+      "evidence_type": "structured_line_ledger",
+      "locator": "M4-8 T08n0251.lines.json p0848c05–p0848c22",
+      "review_status": "author_observed_pending_expert_review",
+      "evidence_sha256": "119fac99bff4d8b3e84dcb558f32308e0a22417c6ee034bd39e9d53af3fb5101",
+      "source_artifact_sha256": "687cd4fdecd39c58b670af06c18e081eeca78c6489a92e0842d8c74832359951",
+      "structured_claim": {
+        "range": "p0848c05–p0848c22",
+        "line_count": 18
+      },
+      "limitations": "只读复用M4-8已存电子行观察，不是大正藏纸本全本校勘。"
+    }
+  ]
+}

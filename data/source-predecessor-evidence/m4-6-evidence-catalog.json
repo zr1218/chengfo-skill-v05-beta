@@ -1,0 +1,245 @@
+{
+  "schema_version": "m4-5-evidence-index-v0.1",
+  "generated": "2026-12-22",
+  "status": "draft",
+  "review_status": "unreviewed",
+  "note": "段落证据索引；只存定位与摘要哈希，正文不随包分发。evidence_sha256 绑定 source_id 与按序（段落键, 段落文本哈希）列表；任何来源、顺序或内容改动都会改变绑定。",
+  "hash_algorithm": "SHA-256 over canonical JSON (sort_keys=True, ensure_ascii=False, separators=(comma, colon)) UTF-8",
+  "counts": {
+    "evidence_items": 12,
+    "sn_evidence_items": 6,
+    "mn_evidence_items": 6,
+    "segments_covered": 67
+  },
+  "evidence_items": [
+    {
+      "evidence_id": "EV-SN-01",
+      "source_id": "SC-SN56.11-MS",
+      "segment_keys": [
+        "sn56.11:1.1",
+        "sn56.11:1.2"
+      ],
+      "segment_count": 2,
+      "evidence_sha256": "e8d3e47da130d9d533e967fad4e14478d8d273118449bb74bd5acf88399b1762",
+      "role": "setting",
+      "author_summary": "初转法轮的时空处所与听众语境：佛陀在波罗奈鹿野苑对五比丘说法。",
+      "mapped_target_ids": [
+        "TGT-T1-L1-01",
+        "TGT-T1-L1-04"
+      ]
+    },
+    {
+      "evidence_id": "EV-SN-02",
+      "source_id": "SC-SN56.11-MS",
+      "segment_keys": [
+        "sn56.11:2.1",
+        "sn56.11:2.2",
+        "sn56.11:2.3",
+        "sn56.11:2.4"
+      ],
+      "segment_count": 4,
+      "evidence_sha256": "e236c10930a6268eb353b3ceb7f375390f4f6057723f60bee5c154654cb8b50c",
+      "role": "context",
+      "author_summary": "两种极端与中道的语境：不趋逐欲乐也不以自苦为道，中道引向寂静、证知与涅槃。",
+      "mapped_target_ids": [
+        "TGT-T1-L1-04"
+      ]
+    },
+    {
+      "evidence_id": "EV-SN-03",
+      "source_id": "SC-SN56.11-MS",
+      "segment_keys": [
+        "sn56.11:3.1",
+        "sn56.11:3.2",
+        "sn56.11:3.3",
+        "sn56.11:3.4"
+      ],
+      "segment_count": 4,
+      "evidence_sha256": "d84d847b760a0e1c1ce9ea1b380001afb08042686f6f63831881b454470f7b27",
+      "role": "path-definition",
+      "author_summary": "中道即八正道，列出正见、正思惟、正语、正业、正命、正精进、正念、正定。",
+      "mapped_target_ids": [
+        "TGT-T1-L1-03"
+      ]
+    },
+    {
+      "evidence_id": "EV-SN-04",
+      "source_id": "SC-SN56.11-MS",
+      "segment_keys": [
+        "sn56.11:4.1",
+        "sn56.11:4.2",
+        "sn56.11:4.3",
+        "sn56.11:4.4",
+        "sn56.11:4.5",
+        "sn56.11:4.6",
+        "sn56.11:4.7",
+        "sn56.11:4.8",
+        "sn56.11:4.9",
+        "sn56.11:4.10"
+      ],
+      "segment_count": 10,
+      "evidence_sha256": "5eab880685534905f5211f766dd38088a32cd68177b973887e5503ccd56f743f",
+      "role": "four-truths",
+      "author_summary": "逐项指出苦、集、灭、道：五取蕴苦等；渴爱为集；渴爱离灭为灭；八正道为道。",
+      "mapped_target_ids": [
+        "TGT-T1-L1-01"
+      ]
+    },
+    {
+      "evidence_id": "EV-SN-05",
+      "source_id": "SC-SN56.11-MS",
+      "segment_keys": [
+        "sn56.11:5.1",
+        "sn56.11:5.2",
+        "sn56.11:5.3",
+        "sn56.11:6.1",
+        "sn56.11:6.2",
+        "sn56.11:6.3",
+        "sn56.11:7.1",
+        "sn56.11:7.2",
+        "sn56.11:7.3",
+        "sn56.11:8.1",
+        "sn56.11:8.2",
+        "sn56.11:8.3"
+      ],
+      "segment_count": 12,
+      "evidence_sha256": "505781c487937e709a69fa5daee36698b31c6764a3ff30ebb0879597c8b6ae94",
+      "role": "three-turn-twelve-aspects",
+      "author_summary": "四圣谛各三转的十二行相段落：知、应作、已作（苦为遍知，集为断，灭为证，道为修）的文本结构。",
+      "mapped_target_ids": [
+        "TGT-T1-L1-02"
+      ]
+    },
+    {
+      "evidence_id": "EV-SN-06",
+      "source_id": "SC-SN56.11-MS",
+      "segment_keys": [
+        "sn56.11:9.1",
+        "sn56.11:10.1",
+        "sn56.11:10.2",
+        "sn56.11:10.3"
+      ],
+      "segment_count": 4,
+      "evidence_sha256": "bf80704776cd4a2bc5c97d2a0c30cfdc7f14267fa21396f259d8efce0d08ab1e",
+      "role": "realization-conclusion",
+      "author_summary": "以四圣谛三转十二行相清净为条件而宣称正觉，并述解脱；可作三转十二行相段落的结语语境。",
+      "mapped_target_ids": [
+        "TGT-T1-L1-02",
+        "TGT-T1-L1-04"
+      ]
+    },
+    {
+      "evidence_id": "EV-MN-01",
+      "source_id": "SC-MN141-MS",
+      "segment_keys": [
+        "mn141:7.1",
+        "mn141:7.2",
+        "mn141:7.3",
+        "mn141:7.4"
+      ],
+      "segment_count": 4,
+      "evidence_sha256": "2a45d2fe1c9409b1ca4f20ccb023398f9ac74d824c712d77bf0ae5c485b87868",
+      "role": "speaker-context",
+      "author_summary": "舍利弗在佛陀离去后对诸比丘开示的叙述框架，提示本经的说话者层次。",
+      "mapped_target_ids": [
+        "TGT-T1-L1-01",
+        "TGT-T1-L1-03"
+      ]
+    },
+    {
+      "evidence_id": "EV-MN-02",
+      "source_id": "SC-MN141-MS",
+      "segment_keys": [
+        "mn141:10.1",
+        "mn141:10.2"
+      ],
+      "segment_count": 2,
+      "evidence_sha256": "0dc260a446304c065f765d6de1c444e95f1b121da13da1847fe112ab6ac5278b",
+      "role": "dukkha-summary",
+      "author_summary": "分别苦圣谛的总说：生、老、死、忧悲苦恼、求不得苦；简要说五取蕴苦。",
+      "mapped_target_ids": [
+        "TGT-T1-L1-01"
+      ]
+    },
+    {
+      "evidence_id": "EV-MN-03",
+      "source_id": "SC-MN141-MS",
+      "segment_keys": [
+        "mn141:21.1",
+        "mn141:21.2",
+        "mn141:21.3",
+        "mn141:21.4",
+        "mn141:22.1",
+        "mn141:22.2",
+        "mn141:22.3"
+      ],
+      "segment_count": 7,
+      "evidence_sha256": "bd93771d404c2b3f50111aa68af110919fc9dd281ab8d3382d518e92c6b6f5ae",
+      "role": "origin-and-cessation",
+      "author_summary": "分别集圣谛为渴爱，灭圣谛为彼渴爱的无余离灭、舍离、解脱、无执。",
+      "mapped_target_ids": [
+        "TGT-T1-L1-01",
+        "TGT-T1-L1-04"
+      ]
+    },
+    {
+      "evidence_id": "EV-MN-04",
+      "source_id": "SC-MN141-MS",
+      "segment_keys": [
+        "mn141:23.1",
+        "mn141:23.2",
+        "mn141:23.3"
+      ],
+      "segment_count": 3,
+      "evidence_sha256": "db63c42b2218f6064ede1aa4d59920d9a6aa9410cc13ec80398b32907326c113",
+      "role": "path-list",
+      "author_summary": "道圣谛即八正道，逐支列名，衔接后续依八支逐项分别。",
+      "mapped_target_ids": [
+        "TGT-T1-L1-01",
+        "TGT-T1-L1-03"
+      ]
+    },
+    {
+      "evidence_id": "EV-MN-05",
+      "source_id": "SC-MN141-MS",
+      "segment_keys": [
+        "mn141:24.1",
+        "mn141:24.2",
+        "mn141:24.3",
+        "mn141:25.1",
+        "mn141:25.2",
+        "mn141:25.3"
+      ],
+      "segment_count": 6,
+      "evidence_sha256": "1fec0b6814aa1e99a5df990fa01c80688b8ffebcb2f164d7126326e33a1aeb3e",
+      "role": "view-and-intention",
+      "author_summary": "正见是对四圣谛的知；正思惟是出离、无瞋、无害的意向。供专家判断其可否支撑“动机/意向”维度的教学表述。",
+      "mapped_target_ids": [
+        "TGT-T1-L1-03",
+        "TGT-T1-L1-04"
+      ]
+    },
+    {
+      "evidence_id": "EV-MN-06",
+      "source_id": "SC-MN141-MS",
+      "segment_keys": [
+        "mn141:26.1",
+        "mn141:26.2",
+        "mn141:26.3",
+        "mn141:27.1",
+        "mn141:27.2",
+        "mn141:27.3",
+        "mn141:28.1",
+        "mn141:28.2",
+        "mn141:28.3"
+      ],
+      "segment_count": 9,
+      "evidence_sha256": "d10957cdd8dbbddfbaf6d203ca3c796c858828f110e6872b6434138a90a6fe1e",
+      "role": "speech-action-livelihood",
+      "author_summary": "分别正语（离妄语、离间语、粗恶语、杂秽语）、正业（离杀生、不与取、邪淫）、正命（舍邪命，以正命生活）。",
+      "mapped_target_ids": [
+        "TGT-T1-L1-03"
+      ]
+    }
+  ]
+}

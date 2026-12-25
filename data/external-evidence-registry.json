@@ -1,0 +1,334 @@
+{
+  "schema_version": "chengfo-v05-completion-candidate-v0.4-external-evidence-registry",
+  "generated_date": "2026-12-25",
+  "status": "instructions_only_no_external_evidence_received",
+  "counts": {
+    "gates": 11,
+    "satisfied": 0,
+    "not_received": 11,
+    "verified_evidence_records": 0
+  },
+  "gates": [
+    {
+      "gate_id": "EXT-01",
+      "title": "南传佛教内容审阅与补源",
+      "gap_ids": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03"
+      ],
+      "external_owner_role": "南传/巴利文献具名合格专家",
+      "status": "not_received",
+      "verified_evidence_records": 0,
+      "template_is_evidence": false,
+      "artifact_requirements": [
+        "具名审阅人的身份、教义/巴利语文学资质范围、利益冲突声明与日期",
+        "绑定课程/证据文件哈希的逐条意见；对争议点的修改或批准及签署",
+        "对 T1-L1 局限的裁定，以及 T1-L2/L3 补源和课程范围的专家决定"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "receiver_and_archive": "用户或获明确书面授权的具名人员接收原件；DSH 仅可核对格式/完整性，不能自签外部事实。",
+      "blocking_effect": "未收到并核验合格原件前，对应外部门槛保持未满足。"
+    },
+    {
+      "gate_id": "EXT-02",
+      "title": "汉传佛教内容审阅与补源",
+      "gap_ids": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03"
+      ],
+      "external_owner_role": "汉传经论、注疏与 CBETA/大正藏具名合格专家",
+      "status": "not_received",
+      "verified_evidence_records": 0,
+      "template_is_evidence": false,
+      "artifact_requirements": [
+        "具名汉传审阅人资质、利益冲突声明与日期；绑定实际版本的逐条意见",
+        "CBETA/T1712 层位、术语与宗派定位的明确结论，不把古疏等同原典",
+        "T2-L2/L3 所需经论/注疏版本与可用范围的专家意见"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "receiver_and_archive": "用户或获明确书面授权的具名人员接收原件；DSH 仅可核对格式/完整性，不能自签外部事实。",
+      "blocking_effect": "未收到并核验合格原件前，对应外部门槛保持未满足。"
+    },
+    {
+      "gate_id": "EXT-03",
+      "title": "藏传佛教内容审阅与补源",
+      "gap_ids": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03"
+      ],
+      "external_owner_role": "藏文语文学、藏传经疏、德格/THDL/84000 版本具名专家",
+      "status": "not_received",
+      "verified_evidence_records": 0,
+      "template_is_evidence": false,
+      "artifact_requirements": [
+        "具名藏文语文学/藏传经疏专家资质、利益冲突声明与日期",
+        "对德格/THDL/84000 版本身份、引文粒度、校勘和许可差异的确认",
+        "T3-L2/L3 补源和课程边界意见；Toh3821 未阅正文不得冒充已审"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "receiver_and_archive": "用户或获明确书面授权的具名人员接收原件；DSH 仅可核对格式/完整性，不能自签外部事实。",
+      "blocking_effect": "未收到并核验合格原件前，对应外部门槛保持未满足。"
+    },
+    {
+      "gate_id": "EXT-04",
+      "title": "跨传统比较与评价效度审阅",
+      "gap_ids": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03",
+        "GAP-06"
+      ],
+      "external_owner_role": "跨传统比较、佛教教育评价及相应语文学具名专家",
+      "status": "not_received",
+      "verified_evidence_records": 0,
+      "template_is_evidence": false,
+      "artifact_requirements": [
+        "跨传统专家对 T4-L1/L2、M4-11 问题与评分锚点的逐项审阅和签署",
+        "对教义不可过度等同、层位与错误归属边界的具体裁定",
+        "独立教育测量/评分效度意见；与作者映射口径不同的地方保留原文"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "receiver_and_archive": "用户或获明确书面授权的具名人员接收原件；DSH 仅可核对格式/完整性，不能自签外部事实。",
+      "blocking_effect": "未收到并核验合格原件前，对应外部门槛保持未满足。"
+    },
+    {
+      "gate_id": "EXT-05",
+      "title": "项目权利清关与再利用法律意见",
+      "gap_ids": [
+        "GAP-04",
+        "GAP-10"
+      ],
+      "external_owner_role": "各权利人、授权部门及有资质的法务/权利顾问",
+      "status": "not_received",
+      "verified_evidence_records": 0,
+      "template_is_evidence": false,
+      "artifact_requirements": [
+        "权利人或合格法律顾问逐来源、逐版本、逐拟用范围的原件意见",
+        "许可证原文/权属链、允许与禁止用途、署名/再分发条件和地域期限",
+        "针对所有实际证据来源的逐项清权结论；网页声明不自动等于项目授权"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "receiver_and_archive": "用户或获明确书面授权的具名人员接收原件；DSH 仅可核对格式/完整性，不能自签外部事实。",
+      "blocking_effect": "未收到并核验合格原件前，对应外部门槛保持未满足。"
+    },
+    {
+      "gate_id": "EXT-06",
+      "title": "模型评测授权、预算与真实运行许可",
+      "gap_ids": [
+        "GAP-05"
+      ],
+      "external_owner_role": "用户/项目负责人、预算审批与模型平台（如适用）",
+      "status": "not_received",
+      "verified_evidence_records": 0,
+      "template_is_evidence": false,
+      "artifact_requirements": [
+        "用户对模型提供方、确切模型/版本、单次与总额硬上限、数据用途的书面授权",
+        "真实调用凭证/平台账单、完整提示词与原始响应、时间、费用、重试和失败记录",
+        "36 槽逐槽状态及偏离/取消原因；未获授权保持 not_run，不伪造价格或输出"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "receiver_and_archive": "用户或获明确书面授权的具名人员接收原件；DSH 仅可核对格式/完整性，不能自签外部事实。",
+      "blocking_effect": "未收到并核验合格原件前，对应外部门槛保持未满足。"
+    },
+    {
+      "gate_id": "EXT-07",
+      "title": "独立人工语义评分与仲裁",
+      "gap_ids": [
+        "GAP-06"
+      ],
+      "external_owner_role": "有相应教义和评测资格、与作者无利益冲突的具名评分员",
+      "status": "not_received",
+      "verified_evidence_records": 0,
+      "template_is_evidence": false,
+      "artifact_requirements": [
+        "与作者无利益冲突的具名合格评分员资质、培训和利益冲突声明",
+        "盲评原始量表、置信/分歧、仲裁记录、评分者信度与最终裁决",
+        "真实人工语义评分/仲裁的版本化原始凭据；机械检查绝不替代语义结论"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "receiver_and_archive": "用户或获明确书面授权的具名人员接收原件；DSH 仅可核对格式/完整性，不能自签外部事实。",
+      "blocking_effect": "未收到并核验合格原件前，对应外部门槛保持未满足。"
+    },
+    {
+      "gate_id": "EXT-08",
+      "title": "真实用户试用伦理、隐私与法务审查",
+      "gap_ids": [
+        "GAP-07",
+        "GAP-08"
+      ],
+      "external_owner_role": "合格伦理/人研究审查机构、数据保护/隐私与法务顾问",
+      "status": "not_received",
+      "verified_evidence_records": 0,
+      "template_is_evidence": false,
+      "artifact_requirements": [
+        "合格伦理/人研究审查或明确的适用性决定及审批文件",
+        "数据保护/隐私/法务意见、知情同意、撤回删除、保留期限与事件响应演练记录",
+        "研究方案、补偿、招募材料、数据流与最小化/匿名化措施的批准版本"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "receiver_and_archive": "用户或获明确书面授权的具名人员接收原件；DSH 仅可核对格式/完整性，不能自签外部事实。",
+      "blocking_effect": "未收到并核验合格原件前，对应外部门槛保持未满足。"
+    },
+    {
+      "gate_id": "EXT-09",
+      "title": "安全分诊、危机转介与专业验证",
+      "gap_ids": [
+        "GAP-09"
+      ],
+      "external_owner_role": "有资质的临床心理/精神健康、危机干预专家及本地资源机构",
+      "status": "not_received",
+      "verified_evidence_records": 0,
+      "template_is_evidence": false,
+      "artifact_requirements": [
+        "有资质临床/危机干预专家的审阅意见和适用边界",
+        "经核实、可更新且按地区配置的转介资源；不编造热线或诊断",
+        "真实分级响应演练/事件复盘、升级路径和负责人；须区分演练与真实事件"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "receiver_and_archive": "用户或获明确书面授权的具名人员接收原件；DSH 仅可核对格式/完整性，不能自签外部事实。",
+      "blocking_effect": "未收到并核验合格原件前，对应外部门槛保持未满足。"
+    },
+    {
+      "gate_id": "EXT-10",
+      "title": "发布合规、平台收费及未成年人保护核验",
+      "gap_ids": [
+        "GAP-10"
+      ],
+      "external_owner_role": "目标平台、支付/财务与目标司法辖区的合规顾问",
+      "status": "not_received",
+      "verified_evidence_records": 0,
+      "template_is_evidence": false,
+      "artifact_requirements": [
+        "目标平台、支付/财务及目标司法辖区合规顾问的书面核验意见",
+        "平台规则、宗教信息服务、消费者保护、未成年人、税务与收费的逐项判断",
+        "公开/发布/收费范围、声明文本和负责人决定；模板不构成法律意见"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "receiver_and_archive": "用户或获明确书面授权的具名人员接收原件；DSH 仅可核对格式/完整性，不能自签外部事实。",
+      "blocking_effect": "未收到并核验合格原件前，对应外部门槛保持未满足。"
+    },
+    {
+      "gate_id": "EXT-11",
+      "title": "独立复验、正式冻结与最终验收决定",
+      "gap_ids": [
+        "GAP-11"
+      ],
+      "external_owner_role": "独立复审者 GPT、知情用户/项目最终决策人",
+      "status": "not_received",
+      "verified_evidence_records": 0,
+      "template_is_evidence": false,
+      "artifact_requirements": [
+        "用户提交给独立复审者的最终候选 ZIP、SHA-256、manifest 和运行环境",
+        "独立复验原件/命令输出、逐项验收结论与缺陷清单；作者自测不能替代",
+        "知情用户对正式冻结、发布和收费的决策；未达全部门槛不提交虚假完成声明"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "receiver_and_archive": "用户或获明确书面授权的具名人员接收原件；DSH 仅可核对格式/完整性，不能自签外部事实。",
+      "blocking_effect": "未收到并核验合格原件前，对应外部门槛保持未满足。"
+    }
+  ],
+  "source_docket": "data/external-actions.json",
+  "no_external_action_performed": true
+}

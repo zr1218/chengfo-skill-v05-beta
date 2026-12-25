@@ -1,0 +1,93 @@
+{
+  "schema": "chengfo-v05-external-preparation-summary/1.0",
+  "date": "2026-12-25",
+  "status": "author_prepared_not_contacted_not_cleared_not_accepted",
+  "counts": {
+    "source_records_total": 6,
+    "new_candidate_sources": 4,
+    "baseline_source_references": 2,
+    "expert_pool_candidates": 11,
+    "expert_profiles_screened_out_of_outreach": 1,
+    "review_question_sets": 11,
+    "review_questions": 88,
+    "external_action_items": 15,
+    "outreach_templates": 9,
+    "forms_or_channels_listed": 7,
+    "rights_scenarios": 3,
+    "contacts_attempted": 0,
+    "messages_sent": 0,
+    "forms_submitted": 0,
+    "written_permissions_recorded": 0,
+    "project_rights_cleared": 0,
+    "real_expert_signatures_recorded": 0,
+    "real_human_semantic_scores": 0,
+    "real_learners": 0,
+    "real_external_evidence_records": 0,
+    "approved_budget_cny": 0,
+    "new_draft_course_modules_written": 0
+  },
+  "rights_budget": {
+    "scenario_totals_cny": {
+      "S1-INTERNAL": {
+        "total_low_cny": 84480,
+        "total_high_cny": 409200
+      },
+      "S2-PUBLIC-FREE": {
+        "total_low_cny": 347070,
+        "total_high_cny": 1729600
+      },
+      "S3-COMMERCIAL-FUTURE": {
+        "total_low_cny": 217120,
+        "total_high_cny": 1242000
+      }
+    },
+    "s2_plus_s3_cumulative_cny": {
+      "low": 564190,
+      "high": 2971600,
+      "period_basis": "所有金额只是列明期间/工作量的规划占位：S1与S2为独立场景不可相加；S3是相对S2的未来商业增量。S2+S3仅作12个月首年商业化情景的累计占位，不是已批准支出、报价或长期运营总价。",
+      "label": "首年（12个月）商业化进入情景的规划累计，不是报价、长期总价或已批准预算"
+    },
+    "quotes_obtained": 0,
+    "spend_approved_cny": 0
+  },
+  "gate": {
+    "local_preparation_artifacts_generated": true,
+    "local_technical_selfcheck_report": "results/self-test-report.json（由 chengfo.py test/all 另行写入，位于静态 manifest 之外；生成此静态账时不预设通过）",
+    "external_materials_cleared": false,
+    "experts_contacted": false,
+    "real_review_or_authorization_obtained": false,
+    "project_complete": false,
+    "release_decision": "blocked",
+    "release_authorized": false,
+    "v05_1_frozen_baseline_recheck_ok": true,
+    "scope_note": "Passing this package's engineering checks only shows internal consistency and safe boundaries. It does not close any expert, permission, ethics, legal, safety, model-evaluation, user-trial or final-acceptance gate."
+  },
+  "target_modules": {
+    "T3-L2": {
+      "state": "blocked_source",
+      "candidate_source_ids": [
+        "CAND-T3L2-TOH210"
+      ],
+      "new_draft_created": false
+    },
+    "T3-L3": {
+      "state": "blocked_source",
+      "candidate_source_ids": [
+        "CAND-T3L3-B444"
+      ],
+      "new_draft_created": false
+    },
+    "T4-L3": {
+      "state": "blocked_source",
+      "candidate_source_ids": [
+        "CAND-T4L3-T1564",
+        "CAND-T4L3-T1824",
+        "BASELINE-PALI-SN12.15",
+        "BASELINE-X0549-T1712",
+        "CAND-T3L3-B444"
+      ],
+      "new_draft_created": false
+    },
+    "unchanged_prior_states": "V0.5.1 remains the read-only historical baseline; this preparation does not rewrite its statuses."
+  }
+}

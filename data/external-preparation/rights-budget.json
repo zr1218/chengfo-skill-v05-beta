@@ -1,0 +1,320 @@
+{
+  "schema": "chengfo-v05-rights-budget/1.1",
+  "date": "2026-12-25",
+  "currency": "CNY",
+  "basis": "Hours are planning assumptions authored for this preparation; hourly rates are placeholder CNY ranges. Arithmetic is deterministic; no vendor quoted or agreed these numbers.",
+  "not_a_quote_or_authority": true,
+  "spend_approved_cny": 0,
+  "rate_assumptions": {
+    "tradition_expert": {
+      "low": 1200,
+      "high": 3000,
+      "label": "具相关文本专长的独立学者／具格教师；非报价"
+    },
+    "rights_legal": {
+      "low": 1800,
+      "high": 4500,
+      "label": "有版权、宗教出版或数据合规经验的执业律师；非报价"
+    },
+    "learning_evaluation": {
+      "low": 1200,
+      "high": 2800,
+      "label": "独立测量／教育评价专家；非报价"
+    },
+    "trained_rater": {
+      "low": 400,
+      "high": 900,
+      "label": "受训语义评分员；非报价"
+    },
+    "ethics_privacy": {
+      "low": 1500,
+      "high": 3500,
+      "label": "独立研究伦理／隐私顾问；非报价"
+    },
+    "clinical_safety": {
+      "low": 1200,
+      "high": 3000,
+      "label": "了解冥想／宗教学习风险的临床或安全顾问；非报价"
+    },
+    "content_ops": {
+      "low": 300,
+      "high": 600,
+      "label": "编辑、无障碍、去标识与运营支持；非报价"
+    },
+    "commercial_counsel": {
+      "low": 2000,
+      "high": 4500,
+      "label": "商业合同、消费者、支付与税务顾问；非报价"
+    },
+    "security": {
+      "low": 1200,
+      "high": 3000,
+      "label": "应用安全、隐私工程与测试；非报价"
+    },
+    "maintenance": {
+      "low": 400,
+      "high": 900,
+      "label": "持续内容维护与学习者支持；非报价"
+    }
+  },
+  "results": [
+    {
+      "id": "S1-INTERNAL",
+      "title": "内部封闭审阅／不对外、无真实用户",
+      "incremental_over_previous": false,
+      "entry_or_completion_condition": "只有用户批准的有限审阅范围与书面意见到位才可结束内部阶段；未取得不视为课程或发布已通过。",
+      "budget_period": "单次有界内部封闭审阅周期；不是长期运营预算。",
+      "recurring_cost_note": "若后续续做、增员或延长，须重新批准。",
+      "stop_or_exit_triggers": [
+        "用户未批准/撤销有限范围、预算、委任或书面批准条件未满足。",
+        "任何权利方明确拒绝、要求停止使用，或许可条款被法律顾问认为不适用。",
+        "发现不可管理的利益冲突、伦理/隐私/法律/安全风险，或无法限定有权人员与保密边界。",
+        "预计支出将超过用户书面批准上限或合同无法在法域内履行。"
+      ],
+      "stop_decision_owner": "用户（项目发起人）与书面授权的预算/合同负责人；获授权的伦理/安全/法律负责人可立即叫停相应活动。",
+      "incurred_cost_handling": "立即停止新增对外承诺、邀请与支出，保留已批准合同下应付的实际完成工作的账单与凭证并交用户处理；按许可/法律意见暂停使用、返还或删除资料；不把已发生支出当作成果或验收。",
+      "line_items": [
+        {
+          "id": "S1-EXPERTS",
+          "label": "四类专门审阅的预读、书面意见与汇聚讨论",
+          "rate_key": "tradition_expert",
+          "rate_low_cny_per_hour": 1200,
+          "rate_high_cny_per_hour": 3000,
+          "hours_low": 50,
+          "hours_high": 90,
+          "low_cny": 60000,
+          "high_cny": 270000
+        },
+        {
+          "id": "S1-LEGAL",
+          "label": "权利范围与内部共享/引用/保密法律审阅",
+          "rate_key": "rights_legal",
+          "rate_low_cny_per_hour": 1800,
+          "rate_high_cny_per_hour": 4500,
+          "hours_low": 8,
+          "hours_high": 20,
+          "low_cny": 14400,
+          "high_cny": 90000
+        },
+        {
+          "id": "S1-OPS",
+          "label": "修订、标注、去标识、受控分发与合成演练记录",
+          "rate_key": "content_ops",
+          "rate_low_cny_per_hour": 300,
+          "rate_high_cny_per_hour": 600,
+          "hours_low": 8,
+          "hours_high": 20,
+          "low_cny": 2400,
+          "high_cny": 12000
+        }
+      ],
+      "subtotal_low_cny": 76800,
+      "subtotal_high_cny": 372000,
+      "contingency_rate": 0.1,
+      "contingency_low_cny": 7680,
+      "contingency_high_cny": 37200,
+      "total_low_cny": 84480,
+      "total_high_cny": 409200,
+      "unknown_costs": [
+        "任何单独的内部审阅许可费、数据库/文献购买、专家差旅、税费、机构管理费；均未估算。"
+      ],
+      "not_included": [
+        "专家全部签署、完成多轮内容修订、真实用户试用、公开或商业发布许可、持续维护。"
+      ],
+      "status": "planning_range_only_not_quote_or_spend_authorization"
+    },
+    {
+      "id": "S2-PUBLIC-FREE",
+      "title": "公开免费试点／不收费，但对外提供内容并收真实学习与评价数据",
+      "incremental_over_previous": false,
+      "entry_or_completion_condition": "只有在临床/伦理/法律风险可管理、权利书面到位、专家签署和独立真实评价报告齐全后才可讨论有限公开试点；本预算不保证成功或可收费。",
+      "budget_period": "单个有界公开免费试点周期；规划假设自首次真实招收起最长12个月，实际期限以用户/伦理批准为准，未获批准。",
+      "recurring_cost_note": "长期公开课程运营与系统维护未包含；若延长须另编预算与审批。",
+      "stop_or_exit_triggers": [
+        "上述适用风险；权利书面依据、伦理批准/豁免、专家签署、临床/隐私/安全审查中任一项缺失、被拒、过期或范围不覆盖实际用途。",
+        "发现未授权的收费/广告/商业利用，或平台/供应商条款改变非营利前提；无法管理宗教、心理健康、未成年人或隐私风险。",
+        "发生严重隐私/安全事件、伤害/危机事件、无法处理投诉，或无法维持学习者同意/退出/删数与独立安全监督。",
+        "试点支出逼近未获批准的上限、招募或样本质量使评价无意义，或用户决定暂停。"
+      ],
+      "stop_decision_owner": "项目运营主体负责人/用户；指定的伦理、隐私、安全或临床有权负责人发现即时风险时可直接暂停招募/教学/数据处理，再报告用户。",
+      "incurred_cost_handling": "立即停止招募、公开提供内容、新数据收集与新增支出；向已参与者作安全/隐私/退出通知并启动转介、撤回资料、暂停处理或必要时删除；依照伦理/合同保存必要事件与同意撤回记录；处理已批准退款/供应商退出，待有权方书面解禁或永久停止。",
+      "line_items": [
+        {
+          "id": "S2-EXPERTS",
+          "label": "跨南传/汉传/藏传/比较四组的多名独立专家深度审阅、汇谈与签署",
+          "rate_key": "tradition_expert",
+          "rate_low_cny_per_hour": 1200,
+          "rate_high_cny_per_hour": 3000,
+          "hours_low": 140,
+          "hours_high": 260,
+          "low_cny": 168000,
+          "high_cny": 780000
+        },
+        {
+          "id": "S2-LEGAL",
+          "label": "逐来源权利/许可谈判、发布协议、隐私与免责声明审阅",
+          "rate_key": "rights_legal",
+          "rate_low_cny_per_hour": 1800,
+          "rate_high_cny_per_hour": 4500,
+          "hours_low": 24,
+          "hours_high": 60,
+          "low_cny": 43200,
+          "high_cny": 270000
+        },
+        {
+          "id": "S2-EVAL-DESIGN",
+          "label": "独立教育测量设计、目标/评分/预注册与结果分析",
+          "rate_key": "learning_evaluation",
+          "rate_low_cny_per_hour": 1200,
+          "rate_high_cny_per_hour": 2800,
+          "hours_low": 20,
+          "hours_high": 40,
+          "low_cny": 24000,
+          "high_cny": 112000
+        },
+        {
+          "id": "S2-RATERS",
+          "label": "独立受训语义评分与仲裁（非模型自动打分替代）",
+          "rate_key": "trained_rater",
+          "rate_low_cny_per_hour": 400,
+          "rate_high_cny_per_hour": 900,
+          "hours_low": 60,
+          "hours_high": 120,
+          "low_cny": 24000,
+          "high_cny": 108000
+        },
+        {
+          "id": "S2-ETHICS",
+          "label": "伦理申请/知情同意/隐私影响评估与治理",
+          "rate_key": "ethics_privacy",
+          "rate_low_cny_per_hour": 1500,
+          "rate_high_cny_per_hour": 3500,
+          "hours_low": 16,
+          "hours_high": 36,
+          "low_cny": 24000,
+          "high_cny": 126000
+        },
+        {
+          "id": "S2-SAFETY",
+          "label": "冥想风险、宗派及心理安全审查与转介流程",
+          "rate_key": "clinical_safety",
+          "rate_low_cny_per_hour": 1200,
+          "rate_high_cny_per_hour": 3000,
+          "hours_low": 8,
+          "hours_high": 20,
+          "low_cny": 9600,
+          "high_cny": 60000
+        },
+        {
+          "id": "S2-OPS",
+          "label": "去标识、内容编辑、无障碍、学习者支持和版本记录",
+          "rate_key": "content_ops",
+          "rate_low_cny_per_hour": 300,
+          "rate_high_cny_per_hour": 600,
+          "hours_low": 30,
+          "hours_high": 80,
+          "low_cny": 9000,
+          "high_cny": 48000
+        }
+      ],
+      "subtotal_low_cny": 301800,
+      "subtotal_high_cny": 1504000,
+      "contingency_rate": 0.15,
+      "contingency_low_cny": 45270,
+      "contingency_high_cny": 225600,
+      "total_low_cny": 347070,
+      "total_high_cny": 1729600,
+      "unknown_costs": [
+        "逐来源授权/版税/许可预付、保险、平台费、翻译/口译、文件获取、税费、心理健康转介资源、外部机构管理费；均未估算。"
+      ],
+      "not_included": [
+        "收费/广告/订阅、全12模块完整建设、长期课程运营、所有学习者的心理治疗或急救服务、许可证保证。"
+      ],
+      "status": "planning_range_only_not_quote_or_spend_authorization"
+    },
+    {
+      "id": "S3-COMMERCIAL-FUTURE",
+      "title": "未来收费场景／商业增量（叠加于公开免费阶段）",
+      "incremental_over_previous": true,
+      "entry_or_completion_condition": "只有各权利人的商业许可、法律/税务/消费者/隐私合规、独立安全与伦理审核都通过且用户书面决定商业化，才可测试收费；本表不构成商业可行性结论。",
+      "budget_period": "商业化准备加首年（12个月）安排；其中“持续内容纠错、客服、可访问性与年度更新”按首年一次计入。",
+      "recurring_cost_note": "不是永久授权或无限期服务总价；后续每年维护/客服/合规需另列年度经常费与批准。",
+      "stop_or_exit_triggers": [
+        "缺少每项权利的商业书面许可、法律/税务/消费者/隐私/安全或伦理批准，或许可/批准被撤、过期、限制收费或衍生。",
+        "发生重大安全事故、消费者/隐私投诉、误导宣传/宗教操纵风险、支付/退款/广告合规问题，或独立安全监督提出停止。",
+        "实际成本/许可费/版税/平台费超过获批准上限或偿付能力，或收入/成本假设显著失效；平台/供应商退出或无法保障数据可携。",
+        "用户决定不商业化或终止；无法维持独立评价与营销隔离。"
+      ],
+      "stop_decision_owner": "项目运营主体负责人/用户与授权的财务/法律负责人；独立安全/临床/隐私负责人有即时暂停收费宣传或下架内容的权限。",
+      "incurred_cost_handling": "立即停售、停止新订阅/广告投放/新用户收集与新增支出；按消费者/平台规则通知、取消自动续费/下架、处理退款和申诉，保留交易/投诉/事故记录；按许可/隐私/合同义务交还或删除数据并启动迁移；未获书面解禁不得恢复。",
+      "line_items": [
+        {
+          "id": "S3-LICENSE-NEGOTIATION",
+          "label": "商业权利谈判、合同起草、版税结算与重组",
+          "rate_key": "commercial_counsel",
+          "rate_low_cny_per_hour": 2000,
+          "rate_high_cny_per_hour": 4500,
+          "hours_low": 40,
+          "hours_high": 100,
+          "low_cny": 80000,
+          "high_cny": 450000
+        },
+        {
+          "id": "S3-CONSUMER",
+          "label": "消费者/支付/税务/广告/平台合规审查",
+          "rate_key": "commercial_counsel",
+          "rate_low_cny_per_hour": 2000,
+          "rate_high_cny_per_hour": 4500,
+          "hours_low": 24,
+          "hours_high": 60,
+          "low_cny": 48000,
+          "high_cny": 270000
+        },
+        {
+          "id": "S3-SECURITY",
+          "label": "安全架构、渗透/隐私工程、DPIA和持续监测",
+          "rate_key": "security",
+          "rate_low_cny_per_hour": 1200,
+          "rate_high_cny_per_hour": 3000,
+          "hours_low": 24,
+          "hours_high": 60,
+          "low_cny": 28800,
+          "high_cny": 180000
+        },
+        {
+          "id": "S3-MAINTENANCE",
+          "label": "持续内容纠错、客服、可访问性与年度更新",
+          "rate_key": "maintenance",
+          "rate_low_cny_per_hour": 400,
+          "rate_high_cny_per_hour": 900,
+          "hours_low": 80,
+          "hours_high": 200,
+          "low_cny": 32000,
+          "high_cny": 180000
+        }
+      ],
+      "subtotal_low_cny": 188800,
+      "subtotal_high_cny": 1080000,
+      "contingency_rate": 0.15,
+      "contingency_low_cny": 28320,
+      "contingency_high_cny": 162000,
+      "total_low_cny": 217120,
+      "total_high_cny": 1242000,
+      "unknown_costs": [
+        "版权许可费/预付款/版税/最低保证金（可能占商业收入显著比例且无公开报价）、保险、网络安全事故、翻译与本地化、客服/退费/诉讼准备金、广告获客、税费及平台抽成。未以猜测数字填入。"
+      ],
+      "not_included": [
+        "任何因收费而新增的许可费、专利/商标使用、实体出版、线下活动、企业定制、医疗/心理服务、国际多语言扩张或利润预测。"
+      ],
+      "status": "planning_range_only_not_quote_or_spend_authorization"
+    }
+  ],
+  "s2_plus_s3_cumulative_cny": {
+    "low": 564190,
+    "high": 2971600,
+    "period_basis": "所有金额只是列明期间/工作量的规划占位：S1与S2为独立场景不可相加；S3是相对S2的未来商业增量。S2+S3仅作12个月首年商业化情景的累计占位，不是已批准支出、报价或长期运营总价。",
+    "status": "derived_12_month_commercial_entry_scenario_not_approved_budget"
+  },
+  "planning_period_note": "所有金额只是列明期间/工作量的规划占位：S1与S2为独立场景不可相加；S3是相对S2的未来商业增量。S2+S3仅作12个月首年商业化情景的累计占位，不是已批准支出、报价或长期运营总价。",
+  "reading_note": "S1 and S2 are separate non-incremental ranges and must not be added. S3 is only the first-12-month increment over S2; S2+S3 is a derived first-year commercial-entry planning figure, not a price, approved budget or perpetual annual cost. Excluded licensing fees, taxes, insurance and other unknown costs can materially increase the total."
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "chengfo-v05-closeout-release-decision-v0.1",
+  "generated_date": "2026-12-25",
+  "decision": "blocked",
+  "release_authorized": false,
+  "v05_complete": false,
+  "accepted": false,
+  "formal_freeze_granted": false,
+  "publication_allowed": false,
+  "charging_allowed": false,
+  "m4_14_started": false,
+  "m4_14_authorized": false,
+  "external_contact_authorized": false,
+  "paid_model_call_authorized": false,
+  "real_user_recruitment_or_data_collection_authorized": false,
+  "blocking_reasons": [
+    {
+      "code": "CURRICULUM_INCOMPLETE",
+      "gap_ids": [
+        "GAP-01"
+      ],
+      "observed": {
+        "limited_internal_draft_modules": 9,
+        "blocked_source_modules": 3,
+        "accepted_modules": 0,
+        "draft_course_units": 10,
+        "author_listed_course_objectives": 37
+      },
+      "required": "12 模块有完整、可审学并能验收的课程与闭环。",
+      "satisfied": false
+    },
+    {
+      "code": "EXPERT_CONTENT_REVIEW_AND_SIGNATURE_MISSING",
+      "gap_ids": [
+        "GAP-02",
+        "GAP-03"
+      ],
+      "observed": {
+        "real_expert_signatures_recorded": 0,
+        "review_handoffs": 4
+      },
+      "required": "来源/版本由相应真专家核对，四传统所需具名专家真实审阅并签署。",
+      "satisfied": false
+    },
+    {
+      "code": "RIGHTS_NOT_CLEARED",
+      "gap_ids": [
+        "GAP-04"
+      ],
+      "observed": {
+        "expansion_use_allowed_sources": 0,
+        "open_source_requests": 8,
+        "real_authorizations_recorded": 0
+      },
+      "required": "按每个拟用来源/用途取得所需权利许可或合法不用决定并获法务意见。",
+      "satisfied": false
+    },
+    {
+      "code": "REAL_MODEL_EVALUATION_NOT_RUN",
+      "gap_ids": [
+        "GAP-05"
+      ],
+      "observed": {
+        "planned": 36,
+        "completed": 0,
+        "real_model_runs_declared": 0,
+        "paid_calls_declared": 0
+      },
+      "required": "取得明确模型/预算/数据处理授权并完成预注册真实评测。",
+      "satisfied": false
+    },
+    {
+      "code": "HUMAN_SEMANTIC_SCORING_ABSENT",
+      "gap_ids": [
+        "GAP-06"
+      ],
+      "observed": {
+        "real_human_semantic_ratings": 0,
+        "real_responses": 0
+      },
+      "required": "真实输出产生后由合格独立具名评审按定版量表实评、仲裁并报告信度。",
+      "satisfied": false
+    },
+    {
+      "code": "REAL_USER_TRIAL_NOT_STARTED",
+      "gap_ids": [
+        "GAP-07"
+      ],
+      "observed": {
+        "real_trial_categories_nonzero": 0,
+        "real_activity_count_total": 0
+      },
+      "required": "获批后真实同意、试用、反馈、学习/安全记录及如实分析；虚构样例和合成演练不计。",
+      "satisfied": false
+    },
+    {
+      "code": "ETHICS_PRIVACY_LEGAL_NOT_REVIEWED",
+      "gap_ids": [
+        "GAP-08"
+      ],
+      "observed": {
+        "ethics_or_human_subjects_review": "not_reviewed",
+        "privacy_and_legal_review": "not_reviewed",
+        "real_consent_or_authorization_records": 0
+      },
+      "required": "适用伦理/人研究、隐私/法务审查与数据治理获批并落实。",
+      "satisfied": false
+    },
+    {
+      "code": "SAFETY_ONLY_DRAFT_AND_SYNTHETIC",
+      "gap_ids": [
+        "GAP-09"
+      ],
+      "observed": {
+        "real_safety_events_recorded": 0,
+        "workflow_rehearsal_all_expectations_met": true,
+        "clinical_safety_evidence": false
+      },
+      "required": "合格临床/危机专业审阅、本地资源核实和经批准真实安全证据；规则与合成演练不足。",
+      "satisfied": false
+    },
+    {
+      "code": "RELEASE_COMPLIANCE_AND_AUTHORIZATION_MISSING",
+      "gap_ids": [
+        "GAP-10"
+      ],
+      "observed": {
+        "publication_authorized": false,
+        "charging_authorized": false,
+        "platform_or_jurisdiction_opinion": false,
+        "user_publication_or_charging_authorization": false
+      },
+      "required": "地区/平台/未成年人与收费合规意见及用户单独、知情的发布/收费授权。",
+      "satisfied": false
+    },
+    {
+      "code": "INDEPENDENT_REVIEW_AND_USER_ACCEPTANCE_PENDING",
+      "gap_ids": [
+        "GAP-11"
+      ],
+      "observed": {
+        "m4_13_gpt_review": "pending",
+        "closeout_gpt_review": "not_yet_submitted_for_final_review",
+        "user_final_acceptance": "not_granted",
+        "formal_freeze": "not_granted"
+      },
+      "required": "GPT 独立复核处理发现，用户知情后正式验收/冻结并另行授权后续。",
+      "satisfied": false
+    }
+  ],
+  "blocking_reason_count": 10,
+  "all_blocking_reasons_resolved": false,
+  "changed_original_M4_13_status": false,
+  "m4_13_review_state": "Prior batch candidate technical review passed, received via user; M4-13/current integrated candidate not formally frozen or finally accepted",
+  "decision_rule": "Fail closed: release/accepted/complete may be true only when all substantive gates have independently verified, real evidence. Author-side repeatability and this candidate's tests are necessary at most, never sufficient. Any pending, failing, missing or unauthorized gate keeps blocked.",
+  "permitted_next_step": "Submit this candidate and its independent extraction/verification records to GPT for consolidated independent review; then the user decides with full information. Merely submitting or reviewing does not grant acceptance, freeze, paid model runs, contact, human recruitment or publication.",
+  "prohibited_actions": [
+    "start M4-14",
+    "contact real experts/rights holders/users/resources",
+    "send drafted emails",
+    "run or pay for real model calls",
+    "recruit participants or collect real personal data",
+    "claim real expert signatures or rights permission",
+    "publish, charge or promote",
+    "edit M4-13 or prior baselines to backfill acceptance"
+  ],
+  "evidence_scope": "Decision follows from the supplied workspace's recorded zero activity and incomplete coverage, not from an absence of files alone. It must not be flipped by candidate self-tests or manifest hashing."
+}

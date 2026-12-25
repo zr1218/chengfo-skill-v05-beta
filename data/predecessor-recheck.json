@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "expected_candidate_tree_sha256": "2eb392376094cb4c37dddb44304e341cbb5fb77f92471e8f7ad334b9a6489fd2",
+  "actual_candidate_tree_sha256": "2eb392376094cb4c37dddb44304e341cbb5fb77f92471e8f7ad334b9a6489fd2",
+  "expected_zip_sha256": "e89b02e1b079c407067b72c2178f2e198a6471e209b0cf4c84d99c2229f4c247",
+  "actual_zip_sha256": "e89b02e1b079c407067b72c2178f2e198a6471e209b0cf4c84d99c2229f4c247",
+  "file_count": 75,
+  "note": "Only the two supplied predecessor inputs are checked here; no file in the predecessor is written."
+}

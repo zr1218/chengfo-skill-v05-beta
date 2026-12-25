@@ -1,0 +1,35 @@
+{
+  "schema_version": "chengfo-v05-local-completion-author-supplement-v0.1-public-beta-readiness",
+  "generated_date": "2026-12-25",
+  "status": "author_side_experimental_beta_ready_for_owner_upload",
+  "decision": "ready_for_owner_github_upload",
+  "public_beta_ready": true,
+  "publication_target": "free public experimental test beta on GitHub for community feedback",
+  "owner_authorization_observed": true,
+  "why_now_publishable": "The owner has set public GitHub testing as the delivery target and removed formal expert pre-approval as a precondition. All locally completable author materials have now been written and mechanically checked.",
+  "not_claimed": [
+    "formal V0.5 certification or acceptance",
+    "professional expert review, clinical approval, or authoritative doctrine",
+    "third-party rights clearance or legal advice",
+    "real model evaluation, paid calls, or independent human semantic scoring",
+    "real learner outcomes, psychometric validity, or exhaustion of all future improvements"
+  ],
+  "what_changes_after_publication": "Real community feedback, bug reports, and professional comments may support later revisions and separate evidence records. Download counts or friendly comments are not automatically expert signatures or measured learning outcomes.",
+  "kept_truthful": {
+    "limited_internal_draft_modules": 9,
+    "blocked_source_modules": 3,
+    "author_supplements_structurally_valid": 9,
+    "source_gap_briefs_structurally_valid": 3,
+    "modules_accepted_formally": 0,
+    "real_expert_signatures_recorded": 0,
+    "project_rights_cleared_sources_recorded_by_this_build": 0,
+    "real_model_runs_recorded": 0,
+    "real_human_semantic_ratings_recorded": 0,
+    "real_learner_activity_recorded": 0
+  },
+  "formal_curriculum_release_decision_unchanged": "blocked",
+  "formal_release_blocks_this_experimental_beta": false,
+  "external_only_tasks_are_optional_evidence_improvements_not_publish_gate": true,
+  "remaining_action": "The owner uploads the verified candidate/archive to the owner-selected GitHub repository, enables issues/discussions if desired, and can paste optional professional-review requests only when the owner chooses. No contact, payment, repo creation, or remote push is performed by this offline build.",
+  "issues": []
+}

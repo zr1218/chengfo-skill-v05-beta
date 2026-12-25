@@ -1,0 +1,265 @@
+{
+  "schema_version": "chengfo-v05-closeout-coverage-matrix-v0.1",
+  "generated_date": "2026-12-25",
+  "status": "candidate_not_acceptance",
+  "counts": {
+    "modules_total": 12,
+    "modules_with_limited_internal_drafts": 5,
+    "modules_blocked_source": 7,
+    "modules_accepted_complete": 0,
+    "draft_course_units": 6,
+    "author_listed_objectives_not_cross_package_normalized": 25
+  },
+  "rows": [
+    {
+      "module_id": "T1-L1",
+      "track": "南传",
+      "level": "初学",
+      "registry_course_status_at_m4_4": "pilot",
+      "deliverable_state": "limited_internal_draft_not_for_learners",
+      "latest_course_or_design_owner": "chengfo-v05-m4-6",
+      "draft_unit_count": 2,
+      "author_listed_objectives": 6,
+      "estimated_minutes": null,
+      "minutes_verified_by_teaching": false,
+      "evidence_bound_objective_count": null,
+      "acceptance_status": "not_accepted",
+      "missing_or_blocker": "仅有作者侧有限内部草稿；未获真专家签署、清权或真实学习证据，不得对外"
+    },
+    {
+      "module_id": "T1-L2",
+      "track": "南传",
+      "level": "中级",
+      "registry_course_status_at_m4_4": "blocked_source",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "latest_course_or_design_owner": null,
+      "draft_unit_count": 0,
+      "author_listed_objectives": null,
+      "estimated_minutes": null,
+      "minutes_verified_by_teaching": false,
+      "evidence_bound_objective_count": null,
+      "acceptance_status": "not_accepted",
+      "missing_or_blocker": "未形成可发布课程；需补源、补写、清权并获真专家审阅"
+    },
+    {
+      "module_id": "T1-L3",
+      "track": "南传",
+      "level": "高阶",
+      "registry_course_status_at_m4_4": "blocked_source",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "latest_course_or_design_owner": null,
+      "draft_unit_count": 0,
+      "author_listed_objectives": null,
+      "estimated_minutes": null,
+      "minutes_verified_by_teaching": false,
+      "evidence_bound_objective_count": null,
+      "acceptance_status": "not_accepted",
+      "missing_or_blocker": "未形成可发布课程；需补源、补写、清权并获真专家审阅"
+    },
+    {
+      "module_id": "T2-L1",
+      "track": "汉传",
+      "level": "初学",
+      "registry_course_status_at_m4_4": "pilot",
+      "deliverable_state": "limited_internal_draft_not_for_learners",
+      "latest_course_or_design_owner": "chengfo-v05-m4-8",
+      "draft_unit_count": 1,
+      "author_listed_objectives": 3,
+      "estimated_minutes": null,
+      "minutes_verified_by_teaching": false,
+      "evidence_bound_objective_count": null,
+      "acceptance_status": "not_accepted",
+      "missing_or_blocker": "仅有作者侧有限内部草稿；未获真专家签署、清权或真实学习证据，不得对外"
+    },
+    {
+      "module_id": "T2-L2",
+      "track": "汉传",
+      "level": "中级",
+      "registry_course_status_at_m4_4": "blocked_source",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "latest_course_or_design_owner": null,
+      "draft_unit_count": 0,
+      "author_listed_objectives": null,
+      "estimated_minutes": null,
+      "minutes_verified_by_teaching": false,
+      "evidence_bound_objective_count": null,
+      "acceptance_status": "not_accepted",
+      "missing_or_blocker": "未形成可发布课程；需补源、补写、清权并获真专家审阅"
+    },
+    {
+      "module_id": "T2-L3",
+      "track": "汉传",
+      "level": "高阶",
+      "registry_course_status_at_m4_4": "blocked_source",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "latest_course_or_design_owner": null,
+      "draft_unit_count": 0,
+      "author_listed_objectives": null,
+      "estimated_minutes": null,
+      "minutes_verified_by_teaching": false,
+      "evidence_bound_objective_count": null,
+      "acceptance_status": "not_accepted",
+      "missing_or_blocker": "未形成可发布课程；需补源、补写、清权并获真专家审阅"
+    },
+    {
+      "module_id": "T3-L1",
+      "track": "藏传",
+      "level": "初学",
+      "registry_course_status_at_m4_4": "pilot",
+      "deliverable_state": "limited_internal_draft_not_for_learners",
+      "latest_course_or_design_owner": "chengfo-v05-m4-9",
+      "draft_unit_count": 1,
+      "author_listed_objectives": 6,
+      "estimated_minutes": 58,
+      "minutes_verified_by_teaching": false,
+      "evidence_bound_objective_count": null,
+      "acceptance_status": "not_accepted",
+      "missing_or_blocker": "仅有作者侧有限内部草稿；未获真专家签署、清权或真实学习证据，不得对外"
+    },
+    {
+      "module_id": "T3-L2",
+      "track": "藏传",
+      "level": "中级",
+      "registry_course_status_at_m4_4": "blocked_source",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "latest_course_or_design_owner": null,
+      "draft_unit_count": 0,
+      "author_listed_objectives": null,
+      "estimated_minutes": null,
+      "minutes_verified_by_teaching": false,
+      "evidence_bound_objective_count": null,
+      "acceptance_status": "not_accepted",
+      "missing_or_blocker": "未形成可发布课程；需补源、补写、清权并获真专家审阅"
+    },
+    {
+      "module_id": "T3-L3",
+      "track": "藏传",
+      "level": "高阶",
+      "registry_course_status_at_m4_4": "blocked_source",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "latest_course_or_design_owner": null,
+      "draft_unit_count": 0,
+      "author_listed_objectives": null,
+      "estimated_minutes": null,
+      "minutes_verified_by_teaching": false,
+      "evidence_bound_objective_count": null,
+      "acceptance_status": "not_accepted",
+      "missing_or_blocker": "未形成可发布课程；需补源、补写、清权并获真专家审阅"
+    },
+    {
+      "module_id": "T4-L1",
+      "track": "跨传统比较方法",
+      "level": "初学",
+      "registry_course_status_at_m4_4": "pilot",
+      "deliverable_state": "limited_internal_draft_not_for_learners",
+      "latest_course_or_design_owner": "chengfo-v05-m4-10",
+      "draft_unit_count": 1,
+      "author_listed_objectives": 5,
+      "estimated_minutes": 50,
+      "minutes_verified_by_teaching": false,
+      "evidence_bound_objective_count": null,
+      "acceptance_status": "not_accepted",
+      "missing_or_blocker": "仅有作者侧有限内部草稿；未获真专家签署、清权或真实学习证据，不得对外"
+    },
+    {
+      "module_id": "T4-L2",
+      "track": "跨传统比较方法",
+      "level": "中级",
+      "registry_course_status_at_m4_4": "pilot",
+      "deliverable_state": "limited_internal_draft_not_for_learners",
+      "latest_course_or_design_owner": "chengfo-v05-m4-10",
+      "draft_unit_count": 1,
+      "author_listed_objectives": 5,
+      "estimated_minutes": 60,
+      "minutes_verified_by_teaching": false,
+      "evidence_bound_objective_count": null,
+      "acceptance_status": "not_accepted",
+      "missing_or_blocker": "仅有作者侧有限内部草稿；未获真专家签署、清权或真实学习证据，不得对外"
+    },
+    {
+      "module_id": "T4-L3",
+      "track": "跨传统比较方法",
+      "level": "高阶",
+      "registry_course_status_at_m4_4": "blocked_source",
+      "deliverable_state": "blocked_source_no_course_draft",
+      "latest_course_or_design_owner": null,
+      "draft_unit_count": 0,
+      "author_listed_objectives": null,
+      "estimated_minutes": null,
+      "minutes_verified_by_teaching": false,
+      "evidence_bound_objective_count": null,
+      "acceptance_status": "not_accepted",
+      "missing_or_blocker": "未形成可发布课程；需补源、补写、清权并获真专家审阅"
+    }
+  ],
+  "draft_sources": {
+    "T1-L1": {
+      "owner": "chengfo-v05-m4-6",
+      "source_ref": "chengfo-v05-m4-6/data/course.json",
+      "source_status": "draft",
+      "source_review_status": "unreviewed",
+      "draft_unit_count": 2,
+      "unit_labels": [
+        "T1-L1-L01",
+        "T1-L1-L02"
+      ],
+      "author_listed_objectives": 6,
+      "estimated_minutes": null,
+      "time_basis": "两份课时均只记 suggested_periods=1，未给出可实证的分钟数。"
+    },
+    "T2-L1": {
+      "owner": "chengfo-v05-m4-8",
+      "source_ref": "chengfo-v05-m4-8/data/course.json",
+      "source_status": "draft",
+      "source_review_status": "unreviewed",
+      "draft_unit_count": 1,
+      "unit_labels": [
+        "T2-L1-L01"
+      ],
+      "author_listed_objectives": 3,
+      "estimated_minutes": null,
+      "time_basis": "单课只记 suggested_periods=2，未给出可实证的分钟数。"
+    },
+    "T3-L1": {
+      "owner": "chengfo-v05-m4-9",
+      "source_ref": "chengfo-v05-m4-9/data/course.json",
+      "source_status": "draft",
+      "source_review_status": "unreviewed",
+      "draft_unit_count": 1,
+      "unit_labels": [
+        "T3-L1"
+      ],
+      "author_listed_objectives": 6,
+      "estimated_minutes": 58,
+      "time_basis": "课程稿建议时长，未获真实教学校准。"
+    },
+    "T4-L1": {
+      "owner": "chengfo-v05-m4-10",
+      "source_ref": "chengfo-v05-m4-10/data/course-T4-L1.json",
+      "source_status": "draft",
+      "source_review_status": "unreviewed",
+      "draft_unit_count": 1,
+      "unit_labels": [
+        "T4-L1"
+      ],
+      "author_listed_objectives": 5,
+      "estimated_minutes": 50,
+      "time_basis": "课程稿建议时长，未获真实教学校准。"
+    },
+    "T4-L2": {
+      "owner": "chengfo-v05-m4-10",
+      "source_ref": "chengfo-v05-m4-10/data/course-T4-L2.json",
+      "source_status": "draft",
+      "source_review_status": "unreviewed",
+      "draft_unit_count": 1,
+      "unit_labels": [
+        "T4-L2"
+      ],
+      "author_listed_objectives": 5,
+      "estimated_minutes": 60,
+      "time_basis": "课程稿建议时长，未获真实教学校准。"
+    }
+  },
+  "interpretation": "六个课程单元的二十五个作者列出目标来自不同结构，未做语义等值或达标率归一；有限内部草稿数不是完成率，0 个模块通过验收。",
+  "source_rule": "Draft detection requires both M4-4 registry course_status=pilot and an actual course file; blocked_source rows contribute no draft or objectives."
+}

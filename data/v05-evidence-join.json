@@ -1,0 +1,162 @@
+{
+  "schema_version": "chengfo-v05-evidence-join-v0.5",
+  "generated_date": "2026-12-24",
+  "status": "author_side_text_anchors_verified_not_expert_accepted",
+  "rows": [
+    {
+      "module_id": "T1-L2",
+      "course_id": "V05-T1-L2",
+      "title": "从筏喻到中道：初识缘起与正见",
+      "limited_draft": true,
+      "accepted": false,
+      "evidence_ids": [
+        "EV-mn22:13.1",
+        "EV-mn22:13.26",
+        "EV-mn22:14.1",
+        "EV-sn12.15:2.1",
+        "EV-sn12.15:2.7",
+        "EV-sn12.15:3.3",
+        "EV-sn56.11:2.4",
+        "EV-sn56.11:3.3"
+      ],
+      "anchors_verified": true,
+      "sources": [
+        {
+          "source_id": "V05-PALI-MN22",
+          "witness_rel": "bilara/mn22-root.json",
+          "project_cleared": false,
+          "rights_observed_only": "本轮新归档的 Bilara 根文本；所交 M4-10 台账未载 MN22，不能归因于旧清权记录。归档仓库的适用许可与项目清权本轮均未核验；不视为公有领域或已获准使用。"
+        },
+        {
+          "source_id": "V05-PALI-SN12.15",
+          "witness_rel": "bilara/sn12.15-root.json",
+          "project_cleared": false,
+          "rights_observed_only": "本轮新归档的 Bilara 根文本；所交 M4-10 台账未载 SN12.15，不能归因于旧清权记录。归档仓库的适用许可与项目清权本轮均未核验；不视为公有领域或已获准使用。"
+        },
+        {
+          "source_id": "V05-PALI-SN56.11",
+          "witness_rel": "bilara/sn56.11-root.json",
+          "project_cleared": false,
+          "rights_observed_only": "本轮新归档的 Bilara 根文本，仅作对照；旧 M4-10 的 SRC-PALI-SN56.11 状态为 project_clearance_pending 且无权利依据，不可据此视为公有领域或已获清权。"
+        }
+      ],
+      "expert_review_received": false,
+      "real_human_semantic_score": false,
+      "real_learner_activity": false
+    },
+    {
+      "module_id": "T1-L3",
+      "course_id": "V05-T1-L3",
+      "title": "注释怎么读：以《法句经注·双品》第一颂为限",
+      "limited_draft": true,
+      "accepted": false,
+      "evidence_ids": [
+        "EV-tipitaka:para12",
+        "EV-tipitaka:para4",
+        "EV-tipitaka:para5",
+        "EV-tipitaka:para6",
+        "EV-tipitaka:para7"
+      ],
+      "anchors_verified": true,
+      "sources": [
+        {
+          "source_id": "V05-TIPITAKA-DHP-ATT",
+          "witness_rel": "tipitaka/s0502a-att-2.html",
+          "project_cleared": false,
+          "rights_observed_only": "Page embedded license observation: CC BY-NC-SA 3.0; attribution VRI / Chaṭṭha Saṅgāyana Tipiṭaka. Not project clearance and not commercial-use permission."
+        }
+      ],
+      "expert_review_received": false,
+      "real_human_semantic_score": false,
+      "real_learner_activity": false
+    },
+    {
+      "module_id": "T2-L2",
+      "course_id": "V05-T2-L2",
+      "title": "天台三观读《心经》一句：色与空的三种表述",
+      "limited_draft": true,
+      "accepted": false,
+      "evidence_ids": [
+        "EV-t1712:author",
+        "EV-t1712:three_views",
+        "EV-t1712:three_views_2",
+        "EV-t1712:three_views_3",
+        "EV-t1712:three_views_4",
+        "EV-x0549:author",
+        "EV-x0549:five_chapters",
+        "EV-x0549:heart",
+        "EV-x0549:one_mind",
+        "EV-x0549:three_views",
+        "EV-x0549:three_views_2",
+        "EV-x0549:three_views_3",
+        "EV-x0549:title",
+        "EV-x0549:translator"
+      ],
+      "anchors_verified": true,
+      "sources": [
+        {
+          "source_id": "V05-CBETA-X0549",
+          "witness_rel": "cbeta/X0549.xml",
+          "project_cleared": false,
+          "rights_observed_only": "X0549 为有题署的古代注疏（译题玄奘、述者大文）。归档 CBETA XML 头声明“Available for non-commercial use when distributed with this header intact.”；适用许可范围、再利用及项目清权均未确认，不得视为已获授权或可商用。"
+        },
+        {
+          "source_id": "V05-CBETA-T1712",
+          "witness_rel": "cbeta/T1712.xml",
+          "project_cleared": false,
+          "rights_observed_only": "T1712 为有题署的古代注疏（唐翻经沙门法藏述）。归档 CBETA XML 头声明“Available for non-commercial use when distributed with this header intact.”；适用许可范围、再利用及项目清权均未确认，不得视为已获授权或可商用。"
+        }
+      ],
+      "expert_review_received": false,
+      "real_human_semantic_score": false,
+      "real_learner_activity": false
+    },
+    {
+      "module_id": "T2-L3",
+      "course_id": "V05-T2-L3",
+      "title": "天台与华严如何读同一句：以《心经》两疏限定范围",
+      "limited_draft": true,
+      "accepted": false,
+      "evidence_ids": [
+        "EV-t1712:author",
+        "EV-t1712:heart",
+        "EV-t1712:three_views",
+        "EV-t1712:three_views_2",
+        "EV-t1712:three_views_3",
+        "EV-t1712:three_views_4",
+        "EV-x0549:author",
+        "EV-x0549:one_mind",
+        "EV-x0549:three_views",
+        "EV-x0549:three_views_2",
+        "EV-x0549:three_views_3",
+        "EV-x0549:title"
+      ],
+      "anchors_verified": true,
+      "sources": [
+        {
+          "source_id": "V05-CBETA-X0549",
+          "witness_rel": "cbeta/X0549.xml",
+          "project_cleared": false,
+          "rights_observed_only": "X0549 为有题署的古代注疏（译题玄奘、述者大文）。归档 CBETA XML 头声明“Available for non-commercial use when distributed with this header intact.”；适用许可范围、再利用及项目清权均未确认，不得视为已获授权或可商用。"
+        },
+        {
+          "source_id": "V05-CBETA-T1712",
+          "witness_rel": "cbeta/T1712.xml",
+          "project_cleared": false,
+          "rights_observed_only": "T1712 为有题署的古代注疏（唐翻经沙门法藏述）。归档 CBETA XML 头声明“Available for non-commercial use when distributed with this header intact.”；适用许可范围、再利用及项目清权均未确认，不得视为已获授权或可商用。"
+        }
+      ],
+      "expert_review_received": false,
+      "real_human_semantic_score": false,
+      "real_learner_activity": false
+    }
+  ],
+  "counts": {
+    "modules_joined": 4,
+    "distinct_anchor_uses": 39,
+    "verified_anchor_uses": 39,
+    "project_cleared": 0,
+    "expert_reviews": 0
+  },
+  "boundary": "行号命中与哈希证明的是文本定位和字节稳定，不是义理正确、项目授权或教学有效。T1925不进入直接心经注疏对读证据。"
+}

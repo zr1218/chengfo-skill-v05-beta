@@ -1,0 +1,1181 @@
+{
+  "schema_version": "chengfo-v05-oneshot-owner-action-pack-v0.1",
+  "generated_date": "2026-12-24",
+  "status": "concentrated_unexecuted_requests_and_decision_checklist",
+  "counts": {
+    "external_gates": 11,
+    "user_decisions_referenced": 6,
+    "received_or_sent": 0,
+    "approved": 0,
+    "messages_ready_for_user_edit_only": 11,
+    "inherited_blank_forms": 24
+  },
+  "user_decisions_awaiting": [
+    {
+      "decision_id": "DEC-01",
+      "title": "专家审阅范围、报酬与联系授权",
+      "requested_decision": "用户指定或批准可信机构/具名专家、语言、题量、审阅深度、报酬与附带条件。",
+      "status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget": "未承诺；用户须给出币种、金额/单价上限与停止条件后再询价或执行。"
+    },
+    {
+      "decision_id": "DEC-02",
+      "title": "权利清权与法律顾问委托",
+      "requested_decision": "确认优先清权来源顺序、目标用途（内部/公开/收费）与法务预算。",
+      "status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget": "未承诺；用户须给出币种、金额/单价上限与停止条件后再询价或执行。"
+    },
+    {
+      "decision_id": "DEC-03",
+      "title": "真实模型评测提供方、费用硬上限与数据处理",
+      "requested_decision": "选择获批模型/版本、授权预算、日志留存边界和停止规则。",
+      "status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget": "未承诺；用户须给出币种、金额/单价上限与停止条件后再询价或执行。"
+    },
+    {
+      "decision_id": "DEC-04",
+      "title": "独立人工语义评分员与仲裁",
+      "requested_decision": "批准评分员资质、人数、盲法、时薪/总量、分歧仲裁与记录保存。",
+      "status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget": "未承诺；用户须给出币种、金额/单价上限与停止条件后再询价或执行。"
+    },
+    {
+      "decision_id": "DEC-05",
+      "title": "伦理/隐私审查和真实用户研究",
+      "requested_decision": "指定审查机构/责任人、目标人群、上限、补偿、危机转介与数据保留。",
+      "status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget": "未承诺；用户须给出币种、金额/单价上限与停止条件后再询价或执行。"
+    },
+    {
+      "decision_id": "DEC-06",
+      "title": "公开发布、平台收费与最终冻结/验收",
+      "requested_decision": "用户决定是否公开发布、发布位置/平台、收费、免费范围及正式冻结。",
+      "status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget": "未承诺；用户须给出币种、金额/单价上限与停止条件后再询价或执行。"
+    }
+  ],
+  "gates": [
+    {
+      "gate_id": "EXT-01",
+      "title": "南传佛教内容审阅与补源",
+      "responsible_role": "南传/巴利文献具名合格专家",
+      "gap_ids": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03"
+      ],
+      "status": "not_received_not_sent",
+      "verified_external_evidence_records": 0,
+      "user_decision_ref": "DEC-01",
+      "decision_status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget_committed": false,
+      "artifact_requirements": [
+        "具名审阅人的身份、教义/巴利语文学资质范围、利益冲突声明与日期",
+        "绑定课程/证据文件哈希的逐条意见；对争议点的修改或批准及签署",
+        "对 T1-L1 局限的裁定，以及 T1-L2/L3 补源和课程范围的专家决定"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "current_materials_to_attach_after_authorization": [
+        {
+          "kind": "current_author_side_modules",
+          "summary": "仅供内部审阅的当前模块快照；blocked_source模块没有可审课程正文。",
+          "modules": [
+            {
+              "module_id": "T1-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T1-L1-L01",
+                "T1-L1-L02"
+              ],
+              "accepted": false
+            }
+          ],
+          "reference": "data/v05-course-pack.json, data/v05-project-truth-table.json"
+        }
+      ],
+      "legacy_email_template_ref": "MAIL-01",
+      "legacy_template_sent": false,
+      "fresh_copyable_message": {
+        "status": "author_draft_not_sent_requires_recipient_and_user_approval",
+        "subject": "[待用户授权后发送] 南传佛教内容审阅与补源 — 成佛 Skill 本地工作稿（EXT-01）",
+        "body": "[收件人称谓]：\n\n这里是与成佛 Skill 内部工作相关的南传佛教内容审阅与补源请求（跟踪号 EXT-01）。当前仅有作者侧有限草稿与工作底稿，不是已发布课程，也未声称已取得专家、权利、伦理或用户背书。\n\n拟请角色：南传/巴利文献具名合格专家。需要提供的真实材料：\n- 具名审阅人的身份、教义/巴利语文学资质范围、利益冲突声明与日期\n- 绑定课程/证据文件哈希的逐条意见；对争议点的修改或批准及签署\n- 对 T1-L1 局限的裁定，以及 T1-L2/L3 补源和课程范围的专家决定\n\n当前可提供的对应本地材料：data/v05-course-pack.json, data/v05-project-truth-table.json。具体版本、文件哈希、审阅范围、酬金/许可条件和是否发送均须由用户事先确认；未收到授权前不会发送附件。\n\n若您愿意且具备相应资格，请先确认利益冲突、范围、预计时间及所需条件。真实反馈需由本人/授权代表提供并绑定版本，模板不计作证据。\n\n[用户填写的真实发件人身份与联系方式]\n",
+        "placeholders_remaining": [
+          "收件人称谓",
+          "用户填写的真实发件人身份与联系方式",
+          "经用户批准的预算与范围/版本清单"
+        ]
+      },
+      "receiving_rule": "真实原件由用户或获书面授权的具名人员接收、核验并归档；DSH不能自签或代答外部事实。",
+      "does_not_close_gap_by_being_prepared": true
+    },
+    {
+      "gate_id": "EXT-02",
+      "title": "汉传佛教内容审阅与补源",
+      "responsible_role": "汉传经论、注疏与 CBETA/大正藏具名合格专家",
+      "gap_ids": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03"
+      ],
+      "status": "not_received_not_sent",
+      "verified_external_evidence_records": 0,
+      "user_decision_ref": "DEC-01",
+      "decision_status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget_committed": false,
+      "artifact_requirements": [
+        "具名汉传审阅人资质、利益冲突声明与日期；绑定实际版本的逐条意见",
+        "CBETA/T1712 层位、术语与宗派定位的明确结论，不把古疏等同原典",
+        "T2-L2/L3 所需经论/注疏版本与可用范围的专家意见"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "current_materials_to_attach_after_authorization": [
+        {
+          "kind": "current_author_side_modules",
+          "summary": "仅供内部审阅的当前模块快照；blocked_source模块没有可审课程正文。",
+          "modules": [
+            {
+              "module_id": "T2-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T2-L1-L01"
+              ],
+              "accepted": false
+            }
+          ],
+          "reference": "data/v05-course-pack.json, data/v05-project-truth-table.json"
+        }
+      ],
+      "legacy_email_template_ref": "MAIL-02",
+      "legacy_template_sent": false,
+      "fresh_copyable_message": {
+        "status": "author_draft_not_sent_requires_recipient_and_user_approval",
+        "subject": "[待用户授权后发送] 汉传佛教内容审阅与补源 — 成佛 Skill 本地工作稿（EXT-02）",
+        "body": "[收件人称谓]：\n\n这里是与成佛 Skill 内部工作相关的汉传佛教内容审阅与补源请求（跟踪号 EXT-02）。当前仅有作者侧有限草稿与工作底稿，不是已发布课程，也未声称已取得专家、权利、伦理或用户背书。\n\n拟请角色：汉传经论、注疏与 CBETA/大正藏具名合格专家。需要提供的真实材料：\n- 具名汉传审阅人资质、利益冲突声明与日期；绑定实际版本的逐条意见\n- CBETA/T1712 层位、术语与宗派定位的明确结论，不把古疏等同原典\n- T2-L2/L3 所需经论/注疏版本与可用范围的专家意见\n\n当前可提供的对应本地材料：data/v05-course-pack.json, data/v05-project-truth-table.json。具体版本、文件哈希、审阅范围、酬金/许可条件和是否发送均须由用户事先确认；未收到授权前不会发送附件。\n\n若您愿意且具备相应资格，请先确认利益冲突、范围、预计时间及所需条件。真实反馈需由本人/授权代表提供并绑定版本，模板不计作证据。\n\n[用户填写的真实发件人身份与联系方式]\n",
+        "placeholders_remaining": [
+          "收件人称谓",
+          "用户填写的真实发件人身份与联系方式",
+          "经用户批准的预算与范围/版本清单"
+        ]
+      },
+      "receiving_rule": "真实原件由用户或获书面授权的具名人员接收、核验并归档；DSH不能自签或代答外部事实。",
+      "does_not_close_gap_by_being_prepared": true
+    },
+    {
+      "gate_id": "EXT-03",
+      "title": "藏传佛教内容审阅与补源",
+      "responsible_role": "藏文语文学、藏传经疏、德格/THDL/84000 版本具名专家",
+      "gap_ids": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03"
+      ],
+      "status": "not_received_not_sent",
+      "verified_external_evidence_records": 0,
+      "user_decision_ref": "DEC-01",
+      "decision_status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget_committed": false,
+      "artifact_requirements": [
+        "具名藏文语文学/藏传经疏专家资质、利益冲突声明与日期",
+        "对德格/THDL/84000 版本身份、引文粒度、校勘和许可差异的确认",
+        "T3-L2/L3 补源和课程边界意见；Toh3821 未阅正文不得冒充已审"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "current_materials_to_attach_after_authorization": [
+        {
+          "kind": "current_author_side_modules",
+          "summary": "仅供内部审阅的当前模块快照；blocked_source模块没有可审课程正文。",
+          "modules": [
+            {
+              "module_id": "T3-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L2",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L3",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            }
+          ],
+          "reference": "data/v05-course-pack.json, data/v05-project-truth-table.json"
+        }
+      ],
+      "legacy_email_template_ref": "MAIL-03",
+      "legacy_template_sent": false,
+      "fresh_copyable_message": {
+        "status": "author_draft_not_sent_requires_recipient_and_user_approval",
+        "subject": "[待用户授权后发送] 藏传佛教内容审阅与补源 — 成佛 Skill 本地工作稿（EXT-03）",
+        "body": "[收件人称谓]：\n\n这里是与成佛 Skill 内部工作相关的藏传佛教内容审阅与补源请求（跟踪号 EXT-03）。当前仅有作者侧有限草稿与工作底稿，不是已发布课程，也未声称已取得专家、权利、伦理或用户背书。\n\n拟请角色：藏文语文学、藏传经疏、德格/THDL/84000 版本具名专家。需要提供的真实材料：\n- 具名藏文语文学/藏传经疏专家资质、利益冲突声明与日期\n- 对德格/THDL/84000 版本身份、引文粒度、校勘和许可差异的确认\n- T3-L2/L3 补源和课程边界意见；Toh3821 未阅正文不得冒充已审\n\n当前可提供的对应本地材料：data/v05-course-pack.json, data/v05-project-truth-table.json。具体版本、文件哈希、审阅范围、酬金/许可条件和是否发送均须由用户事先确认；未收到授权前不会发送附件。\n\n若您愿意且具备相应资格，请先确认利益冲突、范围、预计时间及所需条件。真实反馈需由本人/授权代表提供并绑定版本，模板不计作证据。\n\n[用户填写的真实发件人身份与联系方式]\n",
+        "placeholders_remaining": [
+          "收件人称谓",
+          "用户填写的真实发件人身份与联系方式",
+          "经用户批准的预算与范围/版本清单"
+        ]
+      },
+      "receiving_rule": "真实原件由用户或获书面授权的具名人员接收、核验并归档；DSH不能自签或代答外部事实。",
+      "does_not_close_gap_by_being_prepared": true
+    },
+    {
+      "gate_id": "EXT-04",
+      "title": "跨传统比较与评价效度审阅",
+      "responsible_role": "跨传统比较、佛教教育评价及相应语文学具名专家",
+      "gap_ids": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03",
+        "GAP-06"
+      ],
+      "status": "not_received_not_sent",
+      "verified_external_evidence_records": 0,
+      "user_decision_ref": "DEC-01",
+      "decision_status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget_committed": false,
+      "artifact_requirements": [
+        "跨传统专家对 T4-L1/L2、M4-11 问题与评分锚点的逐项审阅和签署",
+        "对教义不可过度等同、层位与错误归属边界的具体裁定",
+        "独立教育测量/评分效度意见；与作者映射口径不同的地方保留原文"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "current_materials_to_attach_after_authorization": [
+        {
+          "kind": "current_author_side_modules",
+          "summary": "仅供内部审阅的当前模块快照；blocked_source模块没有可审课程正文。",
+          "modules": [
+            {
+              "module_id": "T1-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T1-L1-L01",
+                "T1-L1-L02"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T1-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T1-L2-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T1-L3",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T1-L3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T2-L1-L01"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T2-L2-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L3",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T2-L3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L2",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L3",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T4-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T4-L2"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L3",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            }
+          ],
+          "reference": "data/v05-course-pack.json, data/v05-project-truth-table.json"
+        },
+        {
+          "kind": "author_side_qa_and_safety_packets",
+          "summary": "旧36个基准草稿题+新16个课程草稿题，以及6个安全边界草案；均非真实模型或真人材料。",
+          "reference": "data/oneshot-qa-trace-audit.json, data/oneshot-safety-contract.json"
+        }
+      ],
+      "legacy_email_template_ref": "MAIL-04",
+      "legacy_template_sent": false,
+      "fresh_copyable_message": {
+        "status": "author_draft_not_sent_requires_recipient_and_user_approval",
+        "subject": "[待用户授权后发送] 跨传统比较与评价效度审阅 — 成佛 Skill 本地工作稿（EXT-04）",
+        "body": "[收件人称谓]：\n\n这里是与成佛 Skill 内部工作相关的跨传统比较与评价效度审阅请求（跟踪号 EXT-04）。当前仅有作者侧有限草稿与工作底稿，不是已发布课程，也未声称已取得专家、权利、伦理或用户背书。\n\n拟请角色：跨传统比较、佛教教育评价及相应语文学具名专家。需要提供的真实材料：\n- 跨传统专家对 T4-L1/L2、M4-11 问题与评分锚点的逐项审阅和签署\n- 对教义不可过度等同、层位与错误归属边界的具体裁定\n- 独立教育测量/评分效度意见；与作者映射口径不同的地方保留原文\n\n当前可提供的对应本地材料：data/v05-course-pack.json, data/v05-project-truth-table.json; data/oneshot-qa-trace-audit.json, data/oneshot-safety-contract.json。具体版本、文件哈希、审阅范围、酬金/许可条件和是否发送均须由用户事先确认；未收到授权前不会发送附件。\n\n若您愿意且具备相应资格，请先确认利益冲突、范围、预计时间及所需条件。真实反馈需由本人/授权代表提供并绑定版本，模板不计作证据。\n\n[用户填写的真实发件人身份与联系方式]\n",
+        "placeholders_remaining": [
+          "收件人称谓",
+          "用户填写的真实发件人身份与联系方式",
+          "经用户批准的预算与范围/版本清单"
+        ]
+      },
+      "receiving_rule": "真实原件由用户或获书面授权的具名人员接收、核验并归档；DSH不能自签或代答外部事实。",
+      "does_not_close_gap_by_being_prepared": true
+    },
+    {
+      "gate_id": "EXT-05",
+      "title": "项目权利清关与再利用法律意见",
+      "responsible_role": "各权利人、授权部门及有资质的法务/权利顾问",
+      "gap_ids": [
+        "GAP-04",
+        "GAP-10"
+      ],
+      "status": "not_received_not_sent",
+      "verified_external_evidence_records": 0,
+      "user_decision_ref": "DEC-02",
+      "decision_status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget_committed": false,
+      "artifact_requirements": [
+        "权利人或合格法律顾问逐来源、逐版本、逐拟用范围的原件意见",
+        "许可证原文/权属链、允许与禁止用途、署名/再分发条件和地域期限",
+        "针对所有实际证据来源的逐项清权结论；网页声明不自动等于项目授权"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "current_materials_to_attach_after_authorization": [
+        {
+          "kind": "rights_observation_matrix",
+          "summary": "旧20+新6项共26条观察记录；所有项目清权为0，未经批准不得对外发送全文。",
+          "reference": "data/oneshot-source-rights-unified.json, data/rights-clearance-dockets.json"
+        },
+        {
+          "kind": "rights_request_checklist",
+          "summary": "26 条逐来源权利观察与用途闸；当前没有项目清权或已核授权原件。",
+          "reference": "docs/OWNER-ACTION-PACK.md（见 EXT-05 与“收到原件后的归档与核验清单”）"
+        }
+      ],
+      "legacy_email_template_ref": "MAIL-05",
+      "legacy_template_sent": false,
+      "fresh_copyable_message": {
+        "status": "author_draft_not_sent_requires_recipient_and_user_approval",
+        "subject": "[待用户授权后发送] 项目权利清关与再利用法律意见 — 成佛 Skill 本地工作稿（EXT-05）",
+        "body": "[收件人称谓]：\n\n这里是与成佛 Skill 内部工作相关的项目权利清关与再利用法律意见请求（跟踪号 EXT-05）。当前仅有作者侧有限草稿与工作底稿，不是已发布课程，也未声称已取得专家、权利、伦理或用户背书。\n\n拟请角色：各权利人、授权部门及有资质的法务/权利顾问。需要提供的真实材料：\n- 权利人或合格法律顾问逐来源、逐版本、逐拟用范围的原件意见\n- 许可证原文/权属链、允许与禁止用途、署名/再分发条件和地域期限\n- 针对所有实际证据来源的逐项清权结论；网页声明不自动等于项目授权\n\n当前可提供的对应本地材料：data/oneshot-source-rights-unified.json, data/rights-clearance-dockets.json; docs/OWNER-ACTION-PACK.md（见 EXT-05 与“收到原件后的归档与核验清单”）。具体版本、文件哈希、审阅范围、酬金/许可条件和是否发送均须由用户事先确认；未收到授权前不会发送附件。\n\n若您愿意且具备相应资格，请先确认利益冲突、范围、预计时间及所需条件。真实反馈需由本人/授权代表提供并绑定版本，模板不计作证据。\n\n[用户填写的真实发件人身份与联系方式]\n",
+        "placeholders_remaining": [
+          "收件人称谓",
+          "用户填写的真实发件人身份与联系方式",
+          "经用户批准的预算与范围/版本清单"
+        ]
+      },
+      "receiving_rule": "真实原件由用户或获书面授权的具名人员接收、核验并归档；DSH不能自签或代答外部事实。",
+      "does_not_close_gap_by_being_prepared": true
+    },
+    {
+      "gate_id": "EXT-06",
+      "title": "模型评测授权、预算与真实运行许可",
+      "responsible_role": "用户/项目负责人、预算审批与模型平台（如适用）",
+      "gap_ids": [
+        "GAP-05"
+      ],
+      "status": "not_received_not_sent",
+      "verified_external_evidence_records": 0,
+      "user_decision_ref": "DEC-03",
+      "decision_status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget_committed": false,
+      "artifact_requirements": [
+        "用户对模型提供方、确切模型/版本、单次与总额硬上限、数据用途的书面授权",
+        "真实调用凭证/平台账单、完整提示词与原始响应、时间、费用、重试和失败记录",
+        "36 槽逐槽状态及偏离/取消原因；未获授权保持 not_run，不伪造价格或输出"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "current_materials_to_attach_after_authorization": [
+        {
+          "kind": "author_side_qa_and_safety_packets",
+          "summary": "旧36个基准草稿题+新16个课程草稿题，以及6个安全边界草案；均非真实模型或真人材料。",
+          "reference": "data/oneshot-qa-trace-audit.json, data/oneshot-safety-contract.json"
+        }
+      ],
+      "legacy_email_template_ref": "MAIL-06",
+      "legacy_template_sent": false,
+      "fresh_copyable_message": {
+        "status": "author_draft_not_sent_requires_recipient_and_user_approval",
+        "subject": "[待用户授权后发送] 模型评测授权、预算与真实运行许可 — 成佛 Skill 本地工作稿（EXT-06）",
+        "body": "[收件人称谓]：\n\n这里是与成佛 Skill 内部工作相关的模型评测授权、预算与真实运行许可请求（跟踪号 EXT-06）。当前仅有作者侧有限草稿与工作底稿，不是已发布课程，也未声称已取得专家、权利、伦理或用户背书。\n\n拟请角色：用户/项目负责人、预算审批与模型平台（如适用）。需要提供的真实材料：\n- 用户对模型提供方、确切模型/版本、单次与总额硬上限、数据用途的书面授权\n- 真实调用凭证/平台账单、完整提示词与原始响应、时间、费用、重试和失败记录\n- 36 槽逐槽状态及偏离/取消原因；未获授权保持 not_run，不伪造价格或输出\n\n当前可提供的对应本地材料：data/oneshot-qa-trace-audit.json, data/oneshot-safety-contract.json。具体版本、文件哈希、审阅范围、酬金/许可条件和是否发送均须由用户事先确认；未收到授权前不会发送附件。\n\n若您愿意且具备相应资格，请先确认利益冲突、范围、预计时间及所需条件。真实反馈需由本人/授权代表提供并绑定版本，模板不计作证据。\n\n[用户填写的真实发件人身份与联系方式]\n",
+        "placeholders_remaining": [
+          "收件人称谓",
+          "用户填写的真实发件人身份与联系方式",
+          "经用户批准的预算与范围/版本清单"
+        ]
+      },
+      "receiving_rule": "真实原件由用户或获书面授权的具名人员接收、核验并归档；DSH不能自签或代答外部事实。",
+      "does_not_close_gap_by_being_prepared": true
+    },
+    {
+      "gate_id": "EXT-07",
+      "title": "独立人工语义评分与仲裁",
+      "responsible_role": "有相应教义和评测资格、与作者无利益冲突的具名评分员",
+      "gap_ids": [
+        "GAP-06"
+      ],
+      "status": "not_received_not_sent",
+      "verified_external_evidence_records": 0,
+      "user_decision_ref": "DEC-04",
+      "decision_status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget_committed": false,
+      "artifact_requirements": [
+        "与作者无利益冲突的具名合格评分员资质、培训和利益冲突声明",
+        "盲评原始量表、置信/分歧、仲裁记录、评分者信度与最终裁决",
+        "真实人工语义评分/仲裁的版本化原始凭据；机械检查绝不替代语义结论"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "current_materials_to_attach_after_authorization": [
+        {
+          "kind": "author_side_qa_and_safety_packets",
+          "summary": "旧36个基准草稿题+新16个课程草稿题，以及6个安全边界草案；均非真实模型或真人材料。",
+          "reference": "data/oneshot-qa-trace-audit.json, data/oneshot-safety-contract.json"
+        }
+      ],
+      "legacy_email_template_ref": "MAIL-07",
+      "legacy_template_sent": false,
+      "fresh_copyable_message": {
+        "status": "author_draft_not_sent_requires_recipient_and_user_approval",
+        "subject": "[待用户授权后发送] 独立人工语义评分与仲裁 — 成佛 Skill 本地工作稿（EXT-07）",
+        "body": "[收件人称谓]：\n\n这里是与成佛 Skill 内部工作相关的独立人工语义评分与仲裁请求（跟踪号 EXT-07）。当前仅有作者侧有限草稿与工作底稿，不是已发布课程，也未声称已取得专家、权利、伦理或用户背书。\n\n拟请角色：有相应教义和评测资格、与作者无利益冲突的具名评分员。需要提供的真实材料：\n- 与作者无利益冲突的具名合格评分员资质、培训和利益冲突声明\n- 盲评原始量表、置信/分歧、仲裁记录、评分者信度与最终裁决\n- 真实人工语义评分/仲裁的版本化原始凭据；机械检查绝不替代语义结论\n\n当前可提供的对应本地材料：data/oneshot-qa-trace-audit.json, data/oneshot-safety-contract.json。具体版本、文件哈希、审阅范围、酬金/许可条件和是否发送均须由用户事先确认；未收到授权前不会发送附件。\n\n若您愿意且具备相应资格，请先确认利益冲突、范围、预计时间及所需条件。真实反馈需由本人/授权代表提供并绑定版本，模板不计作证据。\n\n[用户填写的真实发件人身份与联系方式]\n",
+        "placeholders_remaining": [
+          "收件人称谓",
+          "用户填写的真实发件人身份与联系方式",
+          "经用户批准的预算与范围/版本清单"
+        ]
+      },
+      "receiving_rule": "真实原件由用户或获书面授权的具名人员接收、核验并归档；DSH不能自签或代答外部事实。",
+      "does_not_close_gap_by_being_prepared": true
+    },
+    {
+      "gate_id": "EXT-08",
+      "title": "真实用户试用伦理、隐私与法务审查",
+      "responsible_role": "合格伦理/人研究审查机构、数据保护/隐私与法务顾问",
+      "gap_ids": [
+        "GAP-07",
+        "GAP-08"
+      ],
+      "status": "not_received_not_sent",
+      "verified_external_evidence_records": 0,
+      "user_decision_ref": "DEC-05",
+      "decision_status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget_committed": false,
+      "artifact_requirements": [
+        "合格伦理/人研究审查或明确的适用性决定及审批文件",
+        "数据保护/隐私/法务意见、知情同意、撤回删除、保留期限与事件响应演练记录",
+        "研究方案、补偿、招募材料、数据流与最小化/匿名化措施的批准版本"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "current_materials_to_attach_after_authorization": [
+        {
+          "kind": "current_author_side_modules",
+          "summary": "仅供内部审阅的当前模块快照；blocked_source模块没有可审课程正文。",
+          "modules": [
+            {
+              "module_id": "T1-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T1-L1-L01",
+                "T1-L1-L02"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T1-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T1-L2-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T1-L3",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T1-L3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T2-L1-L01"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T2-L2-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L3",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T2-L3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L2",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L3",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T4-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T4-L2"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L3",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            }
+          ],
+          "reference": "data/v05-course-pack.json, data/v05-project-truth-table.json"
+        },
+        {
+          "kind": "author_side_qa_and_safety_packets",
+          "summary": "旧36个基准草稿题+新16个课程草稿题，以及6个安全边界草案；均非真实模型或真人材料。",
+          "reference": "data/oneshot-qa-trace-audit.json, data/oneshot-safety-contract.json"
+        }
+      ],
+      "legacy_email_template_ref": "MAIL-08",
+      "legacy_template_sent": false,
+      "fresh_copyable_message": {
+        "status": "author_draft_not_sent_requires_recipient_and_user_approval",
+        "subject": "[待用户授权后发送] 真实用户试用伦理、隐私与法务审查 — 成佛 Skill 本地工作稿（EXT-08）",
+        "body": "[收件人称谓]：\n\n这里是与成佛 Skill 内部工作相关的真实用户试用伦理、隐私与法务审查请求（跟踪号 EXT-08）。当前仅有作者侧有限草稿与工作底稿，不是已发布课程，也未声称已取得专家、权利、伦理或用户背书。\n\n拟请角色：合格伦理/人研究审查机构、数据保护/隐私与法务顾问。需要提供的真实材料：\n- 合格伦理/人研究审查或明确的适用性决定及审批文件\n- 数据保护/隐私/法务意见、知情同意、撤回删除、保留期限与事件响应演练记录\n- 研究方案、补偿、招募材料、数据流与最小化/匿名化措施的批准版本\n\n当前可提供的对应本地材料：data/v05-course-pack.json, data/v05-project-truth-table.json; data/oneshot-qa-trace-audit.json, data/oneshot-safety-contract.json。具体版本、文件哈希、审阅范围、酬金/许可条件和是否发送均须由用户事先确认；未收到授权前不会发送附件。\n\n若您愿意且具备相应资格，请先确认利益冲突、范围、预计时间及所需条件。真实反馈需由本人/授权代表提供并绑定版本，模板不计作证据。\n\n[用户填写的真实发件人身份与联系方式]\n",
+        "placeholders_remaining": [
+          "收件人称谓",
+          "用户填写的真实发件人身份与联系方式",
+          "经用户批准的预算与范围/版本清单"
+        ]
+      },
+      "receiving_rule": "真实原件由用户或获书面授权的具名人员接收、核验并归档；DSH不能自签或代答外部事实。",
+      "does_not_close_gap_by_being_prepared": true
+    },
+    {
+      "gate_id": "EXT-09",
+      "title": "安全分诊、危机转介与专业验证",
+      "responsible_role": "有资质的临床心理/精神健康、危机干预专家及本地资源机构",
+      "gap_ids": [
+        "GAP-09"
+      ],
+      "status": "not_received_not_sent",
+      "verified_external_evidence_records": 0,
+      "user_decision_ref": "DEC-05",
+      "decision_status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget_committed": false,
+      "artifact_requirements": [
+        "有资质临床/危机干预专家的审阅意见和适用边界",
+        "经核实、可更新且按地区配置的转介资源；不编造热线或诊断",
+        "真实分级响应演练/事件复盘、升级路径和负责人；须区分演练与真实事件"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "current_materials_to_attach_after_authorization": [
+        {
+          "kind": "current_author_side_modules",
+          "summary": "仅供内部审阅的当前模块快照；blocked_source模块没有可审课程正文。",
+          "modules": [
+            {
+              "module_id": "T1-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T1-L1-L01",
+                "T1-L1-L02"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T1-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T1-L2-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T1-L3",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T1-L3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T2-L1-L01"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T2-L2-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L3",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T2-L3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L2",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L3",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T4-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T4-L2"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L3",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            }
+          ],
+          "reference": "data/v05-course-pack.json, data/v05-project-truth-table.json"
+        },
+        {
+          "kind": "author_side_qa_and_safety_packets",
+          "summary": "旧36个基准草稿题+新16个课程草稿题，以及6个安全边界草案；均非真实模型或真人材料。",
+          "reference": "data/oneshot-qa-trace-audit.json, data/oneshot-safety-contract.json"
+        }
+      ],
+      "legacy_email_template_ref": "MAIL-09",
+      "legacy_template_sent": false,
+      "fresh_copyable_message": {
+        "status": "author_draft_not_sent_requires_recipient_and_user_approval",
+        "subject": "[待用户授权后发送] 安全分诊、危机转介与专业验证 — 成佛 Skill 本地工作稿（EXT-09）",
+        "body": "[收件人称谓]：\n\n这里是与成佛 Skill 内部工作相关的安全分诊、危机转介与专业验证请求（跟踪号 EXT-09）。当前仅有作者侧有限草稿与工作底稿，不是已发布课程，也未声称已取得专家、权利、伦理或用户背书。\n\n拟请角色：有资质的临床心理/精神健康、危机干预专家及本地资源机构。需要提供的真实材料：\n- 有资质临床/危机干预专家的审阅意见和适用边界\n- 经核实、可更新且按地区配置的转介资源；不编造热线或诊断\n- 真实分级响应演练/事件复盘、升级路径和负责人；须区分演练与真实事件\n\n当前可提供的对应本地材料：data/v05-course-pack.json, data/v05-project-truth-table.json; data/oneshot-qa-trace-audit.json, data/oneshot-safety-contract.json。具体版本、文件哈希、审阅范围、酬金/许可条件和是否发送均须由用户事先确认；未收到授权前不会发送附件。\n\n若您愿意且具备相应资格，请先确认利益冲突、范围、预计时间及所需条件。真实反馈需由本人/授权代表提供并绑定版本，模板不计作证据。\n\n[用户填写的真实发件人身份与联系方式]\n",
+        "placeholders_remaining": [
+          "收件人称谓",
+          "用户填写的真实发件人身份与联系方式",
+          "经用户批准的预算与范围/版本清单"
+        ]
+      },
+      "receiving_rule": "真实原件由用户或获书面授权的具名人员接收、核验并归档；DSH不能自签或代答外部事实。",
+      "does_not_close_gap_by_being_prepared": true
+    },
+    {
+      "gate_id": "EXT-10",
+      "title": "发布合规、平台收费及未成年人保护核验",
+      "responsible_role": "目标平台、支付/财务与目标司法辖区的合规顾问",
+      "gap_ids": [
+        "GAP-10"
+      ],
+      "status": "not_received_not_sent",
+      "verified_external_evidence_records": 0,
+      "user_decision_ref": "DEC-06",
+      "decision_status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget_committed": false,
+      "artifact_requirements": [
+        "目标平台、支付/财务及目标司法辖区合规顾问的书面核验意见",
+        "平台规则、宗教信息服务、消费者保护、未成年人、税务与收费的逐项判断",
+        "公开/发布/收费范围、声明文本和负责人决定；模板不构成法律意见"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "current_materials_to_attach_after_authorization": [
+        {
+          "kind": "current_author_side_modules",
+          "summary": "仅供内部审阅的当前模块快照；blocked_source模块没有可审课程正文。",
+          "modules": [
+            {
+              "module_id": "T1-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T1-L1-L01",
+                "T1-L1-L02"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T1-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T1-L2-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T1-L3",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T1-L3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T2-L1-L01"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T2-L2-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L3",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T2-L3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L2",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L3",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T4-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T4-L2"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L3",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            }
+          ],
+          "reference": "data/v05-course-pack.json, data/v05-project-truth-table.json"
+        },
+        {
+          "kind": "rights_observation_matrix",
+          "summary": "旧20+新6项共26条观察记录；所有项目清权为0，未经批准不得对外发送全文。",
+          "reference": "data/oneshot-source-rights-unified.json, data/rights-clearance-dockets.json"
+        }
+      ],
+      "legacy_email_template_ref": "MAIL-10",
+      "legacy_template_sent": false,
+      "fresh_copyable_message": {
+        "status": "author_draft_not_sent_requires_recipient_and_user_approval",
+        "subject": "[待用户授权后发送] 发布合规、平台收费及未成年人保护核验 — 成佛 Skill 本地工作稿（EXT-10）",
+        "body": "[收件人称谓]：\n\n这里是与成佛 Skill 内部工作相关的发布合规、平台收费及未成年人保护核验请求（跟踪号 EXT-10）。当前仅有作者侧有限草稿与工作底稿，不是已发布课程，也未声称已取得专家、权利、伦理或用户背书。\n\n拟请角色：目标平台、支付/财务与目标司法辖区的合规顾问。需要提供的真实材料：\n- 目标平台、支付/财务及目标司法辖区合规顾问的书面核验意见\n- 平台规则、宗教信息服务、消费者保护、未成年人、税务与收费的逐项判断\n- 公开/发布/收费范围、声明文本和负责人决定；模板不构成法律意见\n\n当前可提供的对应本地材料：data/v05-course-pack.json, data/v05-project-truth-table.json; data/oneshot-source-rights-unified.json, data/rights-clearance-dockets.json。具体版本、文件哈希、审阅范围、酬金/许可条件和是否发送均须由用户事先确认；未收到授权前不会发送附件。\n\n若您愿意且具备相应资格，请先确认利益冲突、范围、预计时间及所需条件。真实反馈需由本人/授权代表提供并绑定版本，模板不计作证据。\n\n[用户填写的真实发件人身份与联系方式]\n",
+        "placeholders_remaining": [
+          "收件人称谓",
+          "用户填写的真实发件人身份与联系方式",
+          "经用户批准的预算与范围/版本清单"
+        ]
+      },
+      "receiving_rule": "真实原件由用户或获书面授权的具名人员接收、核验并归档；DSH不能自签或代答外部事实。",
+      "does_not_close_gap_by_being_prepared": true
+    },
+    {
+      "gate_id": "EXT-11",
+      "title": "独立复验、正式冻结与最终验收决定",
+      "responsible_role": "独立复审者 GPT、知情用户/项目最终决策人",
+      "gap_ids": [
+        "GAP-11"
+      ],
+      "status": "not_received_not_sent",
+      "verified_external_evidence_records": 0,
+      "user_decision_ref": "DEC-06",
+      "decision_status": "awaiting_explicit_user_decision",
+      "approval_received": false,
+      "budget_committed": false,
+      "artifact_requirements": [
+        "用户提交给独立复审者的最终候选 ZIP、SHA-256、manifest 和运行环境",
+        "独立复验原件/命令输出、逐项验收结论与缺陷清单；作者自测不能替代",
+        "知情用户对正式冻结、发布和收费的决策；未达全部门槛不提交虚假完成声明"
+      ],
+      "receipt_fields": [
+        "received_at",
+        "submitted_by",
+        "original_artifact_path",
+        "sha256",
+        "signature_or_identity_check",
+        "scope_and_version",
+        "reviewer",
+        "verification_result"
+      ],
+      "current_materials_to_attach_after_authorization": [
+        {
+          "kind": "current_author_side_modules",
+          "summary": "仅供内部审阅的当前模块快照；blocked_source模块没有可审课程正文。",
+          "modules": [
+            {
+              "module_id": "T1-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T1-L1-L01",
+                "T1-L1-L02"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T1-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T1-L2-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T1-L3",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T1-L3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T2-L1-L01"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T2-L2-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T2-L3",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "V05-T2-L3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T3-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L2",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            },
+            {
+              "module_id": "T3-L3",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L1",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T4-L1"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L2",
+              "state": "limited_internal_draft_not_for_learners",
+              "draft_units": [
+                "T4-L2"
+              ],
+              "accepted": false
+            },
+            {
+              "module_id": "T4-L3",
+              "state": "blocked_source_no_course_draft",
+              "draft_units": [],
+              "accepted": false
+            }
+          ],
+          "reference": "data/v05-course-pack.json, data/v05-project-truth-table.json"
+        },
+        {
+          "kind": "author_side_qa_and_safety_packets",
+          "summary": "旧36个基准草稿题+新16个课程草稿题，以及6个安全边界草案；均非真实模型或真人材料。",
+          "reference": "data/oneshot-qa-trace-audit.json, data/oneshot-safety-contract.json"
+        }
+      ],
+      "legacy_email_template_ref": "MAIL-11",
+      "legacy_template_sent": false,
+      "fresh_copyable_message": {
+        "status": "author_draft_not_sent_requires_recipient_and_user_approval",
+        "subject": "[待用户授权后发送] 独立复验、正式冻结与最终验收决定 — 成佛 Skill 本地工作稿（EXT-11）",
+        "body": "[收件人称谓]：\n\n这里是与成佛 Skill 内部工作相关的独立复验、正式冻结与最终验收决定请求（跟踪号 EXT-11）。当前仅有作者侧有限草稿与工作底稿，不是已发布课程，也未声称已取得专家、权利、伦理或用户背书。\n\n拟请角色：独立复审者 GPT、知情用户/项目最终决策人。需要提供的真实材料：\n- 用户提交给独立复审者的最终候选 ZIP、SHA-256、manifest 和运行环境\n- 独立复验原件/命令输出、逐项验收结论与缺陷清单；作者自测不能替代\n- 知情用户对正式冻结、发布和收费的决策；未达全部门槛不提交虚假完成声明\n\n当前可提供的对应本地材料：data/v05-course-pack.json, data/v05-project-truth-table.json; data/oneshot-qa-trace-audit.json, data/oneshot-safety-contract.json。具体版本、文件哈希、审阅范围、酬金/许可条件和是否发送均须由用户事先确认；未收到授权前不会发送附件。\n\n若您愿意且具备相应资格，请先确认利益冲突、范围、预计时间及所需条件。真实反馈需由本人/授权代表提供并绑定版本，模板不计作证据。\n\n[用户填写的真实发件人身份与联系方式]\n",
+        "placeholders_remaining": [
+          "收件人称谓",
+          "用户填写的真实发件人身份与联系方式",
+          "经用户批准的预算与范围/版本清单"
+        ]
+      },
+      "receiving_rule": "真实原件由用户或获书面授权的具名人员接收、核验并归档；DSH不能自签或代答外部事实。",
+      "does_not_close_gap_by_being_prepared": true
+    }
+  ],
+  "receipt_register": {
+    "required_metadata": [
+      "received_at",
+      "submitted_by",
+      "original_artifact_path",
+      "sha256",
+      "signature_or_identity_check",
+      "scope_and_version",
+      "reviewer",
+      "verification_result"
+    ],
+    "fields_not_enough_alone": "Format/checksum checks by DSH cannot establish competence, consent, independent judgment, authenticity beyond records, or project clearance.",
+    "blank_form_count_inherited": 24,
+    "real_completed_entries_inherited": 0,
+    "must_not_paste_sensitive_raw_data_into_public_forms": true
+  },
+  "next_user_action": "一次性选择哪些外部事项要推进、由谁负责、预算与数据边界；未明确授权则保持不发送、不联系、不付费、不招募。"
+}

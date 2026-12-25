@@ -1,0 +1,521 @@
+{
+  "witnesses": [
+    {
+      "witness_rel": "cbeta/X0549.xml",
+      "exists": true,
+      "bytes": 22557,
+      "sha256": "1adbbdc3b2eab82877082eb6633cd1345f6d7168d678effefe614e28dc8d5258",
+      "expected_sha256": "1adbbdc3b2eab82877082eb6633cd1345f6d7168d678effefe614e28dc8d5258",
+      "hash_ok": true,
+      "source": {
+        "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/X/X26/X26n0549.xml",
+        "edition": "CBETA XML P5, 2026.R3 snapshot (pinned upstream commit)",
+        "retrieved": "2026-12-24",
+        "kind": "primary_canonical_witness"
+      }
+    },
+    {
+      "witness_rel": "cbeta/T1712.xml",
+      "exists": true,
+      "bytes": 39919,
+      "sha256": "dd13a756192b889a22bf1474376453b2518bd8c25810cadaf5794aa26e8e706d",
+      "expected_sha256": "dd13a756192b889a22bf1474376453b2518bd8c25810cadaf5794aa26e8e706d",
+      "hash_ok": true,
+      "source": {
+        "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T33/T33n1712.xml",
+        "edition": "CBETA XML P5, 2026.R3 snapshot (pinned upstream commit)",
+        "retrieved": "2026-12-24",
+        "kind": "primary_canonical_witness"
+      }
+    },
+    {
+      "witness_rel": "cbeta/T1925.xml",
+      "exists": true,
+      "bytes": 450101,
+      "sha256": "553a01ab05b86707e8713c4a7126e4f996b4aab53163b26f7adcf1aa6aca74d6",
+      "expected_sha256": "553a01ab05b86707e8713c4a7126e4f996b4aab53163b26f7adcf1aa6aca74d6",
+      "hash_ok": true,
+      "source": {
+        "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T46/T46n1925.xml",
+        "edition": "CBETA XML P5, 2026.R3 snapshot (pinned upstream commit)",
+        "retrieved": "2026-12-24",
+        "kind": "scope_control_not_direct_commentary"
+      }
+    },
+    {
+      "witness_rel": "cbeta/T0251.xml",
+      "exists": true,
+      "bytes": 14711,
+      "sha256": "687cd4fdecd39c58b670af06c18e081eeca78c6489a92e0842d8c74832359951",
+      "expected_sha256": "687cd4fdecd39c58b670af06c18e081eeca78c6489a92e0842d8c74832359951",
+      "hash_ok": true,
+      "source": {
+        "url": "https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0251.xml",
+        "edition": "CBETA XML P5, 2026.R3 snapshot (pinned upstream commit)",
+        "retrieved": "2026-12-24",
+        "kind": "already_registered_root_cross_check"
+      }
+    },
+    {
+      "witness_rel": "bilara/mn22-root.json",
+      "exists": true,
+      "bytes": 38085,
+      "sha256": "d8b06b3d82b0d49eb465fcb1712c69f489103928696ad08d142647b104457a64",
+      "expected_sha256": "d8b06b3d82b0d49eb465fcb1712c69f489103928696ad08d142647b104457a64",
+      "hash_ok": true,
+      "source": {
+        "url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/root/pli/ms/sutta/mn/mn22_root-pli-ms.json",
+        "edition": "SuttaCentral Bilara published branch, pinned commit",
+        "retrieved": "2026-12-24",
+        "kind": "primary_canonical_witness"
+      }
+    },
+    {
+      "witness_rel": "bilara/mn22-en.json",
+      "exists": true,
+      "bytes": 29633,
+      "sha256": "28be395adcf6b1ac28facd1067d221c3078281c1a53bfec01574a0e4ca96300a",
+      "expected_sha256": "28be395adcf6b1ac28facd1067d221c3078281c1a53bfec01574a0e4ca96300a",
+      "hash_ok": true,
+      "source": {
+        "url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/translation/en/sujato/sutta/mn/mn22_translation-en-sujato.json",
+        "edition": "Bhikkhu Sujato English reference translation, pinned Bilara segment keys",
+        "retrieved": "2026-12-24",
+        "kind": "modern_reference_not_primary_root"
+      }
+    },
+    {
+      "witness_rel": "bilara/sn12.15-root.json",
+      "exists": true,
+      "bytes": 2105,
+      "sha256": "d4a413af2f647706d83cd0a0840ba7643f5971893c752b78d7ba5858ca4cae4d",
+      "expected_sha256": "d4a413af2f647706d83cd0a0840ba7643f5971893c752b78d7ba5858ca4cae4d",
+      "hash_ok": true,
+      "source": {
+        "url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/root/pli/ms/sutta/sn/sn12/sn12.15_root-pli-ms.json",
+        "edition": "SuttaCentral Bilara published branch, pinned commit",
+        "retrieved": "2026-12-24",
+        "kind": "primary_canonical_witness"
+      }
+    },
+    {
+      "witness_rel": "bilara/sn12.15-en.json",
+      "exists": true,
+      "bytes": 2116,
+      "sha256": "92f8c5a024f7517d5c37e31a74a6f458532f6f4af8e582c12993d0c856b7c51e",
+      "expected_sha256": "92f8c5a024f7517d5c37e31a74a6f458532f6f4af8e582c12993d0c856b7c51e",
+      "hash_ok": true,
+      "source": {
+        "url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/translation/en/sujato/sutta/sn/sn12/sn12.15_translation-en-sujato.json",
+        "edition": "Bhikkhu Sujato English reference translation, pinned Bilara segment keys",
+        "retrieved": "2026-12-24",
+        "kind": "modern_reference_not_primary_root"
+      }
+    },
+    {
+      "witness_rel": "bilara/sn56.11-root.json",
+      "exists": true,
+      "bytes": 7858,
+      "sha256": "c733b9ad6007f88b95bedd8904599f76d9b7fa999be2d56b9cd87c5acb4550d7",
+      "expected_sha256": "c733b9ad6007f88b95bedd8904599f76d9b7fa999be2d56b9cd87c5acb4550d7",
+      "hash_ok": true,
+      "source": {
+        "url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/root/pli/ms/sutta/sn/sn56/sn56.11_root-pli-ms.json",
+        "edition": "SuttaCentral Bilara published branch, pinned commit",
+        "retrieved": "2026-12-24",
+        "kind": "primary_canonical_witness_cross_check"
+      }
+    },
+    {
+      "witness_rel": "bilara/sn56.11-en.json",
+      "exists": true,
+      "bytes": 7265,
+      "sha256": "8900aeaeb3b922bdb428ee9ef80e05cc395ddcd3dda01ab8d3eef47dd181a3f7",
+      "expected_sha256": "8900aeaeb3b922bdb428ee9ef80e05cc395ddcd3dda01ab8d3eef47dd181a3f7",
+      "hash_ok": true,
+      "source": {
+        "url": "https://github.com/suttacentral/bilara-data/blob/608381e63a2bfbcdaa81e2624ab7fa5fc39a8eb6/translation/en/sujato/sutta/sn/sn56/sn56.11_translation-en-sujato.json",
+        "edition": "Bhikkhu Sujato English reference translation, pinned Bilara segment keys",
+        "retrieved": "2026-12-24",
+        "kind": "modern_reference_not_primary_root"
+      }
+    },
+    {
+      "witness_rel": "tipitaka/s0502a-att-2.html",
+      "exists": true,
+      "bytes": 230414,
+      "sha256": "97f2b39f580e8f576eae6109b02e830fafb44a9149535922b6e0daaa6f71cb0b",
+      "expected_sha256": "97f2b39f580e8f576eae6109b02e830fafb44a9149535922b6e0daaa6f71cb0b",
+      "hash_ok": true,
+      "source": {
+        "url": "https://tipitakapali.org/translation/en/s0502a.att/2",
+        "edition": "Chaṭṭha Saṅgāyana Tipiṭaka, Dhammapada-Aṭṭhakathā Yamakavagga; Pāḷi with site English translation",
+        "retrieved": "2026-12-24",
+        "kind": "primary_commentarial_witness_with_modern_reference"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EV-mn22:13.1",
+      "source_id": "V05-PALI-MN22",
+      "locator": "mn22:13.1",
+      "original_text": "Kullūpamaṁ vo, bhikkhave, dhammaṁ desessāmi nittharaṇatthāya, no gahaṇatthāya. ",
+      "verification": "cited_wording_verbatim_in_exact_segment",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "原始根文本短引；现代英译仅作内部参照，未清权。"
+    },
+    {
+      "evidence_id": "EV-mn22:13.26",
+      "source_id": "V05-PALI-MN22",
+      "locator": "mn22:13.26",
+      "original_text": "Evameva kho, bhikkhave, kullūpamo mayā dhammo desito nittharaṇatthāya, no gahaṇatthāya. ",
+      "verification": "cited_wording_verbatim_in_exact_segment",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "原始根文本短引；现代英译仅作内部参照，未清权。"
+    },
+    {
+      "evidence_id": "EV-mn22:14.1",
+      "source_id": "V05-PALI-MN22",
+      "locator": "mn22:14.1",
+      "original_text": "Kullūpamaṁ vo, bhikkhave, dhammaṁ desitaṁ, ājānantehi dhammāpi vo pahātabbā pageva adhammā. ",
+      "verification": "cited_wording_verbatim_in_exact_segment",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "原始根文本短引；现代英译仅作内部参照，未清权。"
+    },
+    {
+      "evidence_id": "EV-sn12.15:2.1",
+      "source_id": "V05-PALI-SN12.15",
+      "locator": "sn12.15:2.1",
+      "original_text": "“Dvayanissito khvāyaṁ, kaccāna, loko yebhuyyena—atthitañceva natthitañca. ",
+      "verification": "cited_wording_verbatim_in_exact_segment",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "原始根文本短引；现代英译仅作内部参照，未清权。"
+    },
+    {
+      "evidence_id": "EV-sn12.15:2.7",
+      "source_id": "V05-PALI-SN12.15",
+      "locator": "sn12.15:2.7",
+      "original_text": "Ettāvatā kho, kaccāna, sammādiṭṭhi hoti. ",
+      "verification": "cited_wording_verbatim_in_exact_segment",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "原始根文本短引；现代英译仅作内部参照，未清权。"
+    },
+    {
+      "evidence_id": "EV-sn12.15:3.3",
+      "source_id": "V05-PALI-SN12.15",
+      "locator": "sn12.15:3.3",
+      "original_text": "Ete te, kaccāna, ubho ante anupagamma majjhena tathāgato dhammaṁ deseti: ",
+      "verification": "cited_wording_verbatim_in_exact_segment",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "原始根文本短引；现代英译仅作内部参照，未清权。"
+    },
+    {
+      "evidence_id": "EV-sn56.11:2.4",
+      "source_id": "V05-PALI-SN56.11",
+      "locator": "sn56.11:2.4",
+      "original_text": "Ete kho, bhikkhave, ubho ante anupagamma majjhimā paṭipadā tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī upasamāya abhiññāya sambodhāya nibbānāya saṁvattati. ",
+      "verification": "cited_wording_verbatim_in_exact_segment",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "原始根文本短引；现代英译仅作内部参照，未清权。"
+    },
+    {
+      "evidence_id": "EV-sn56.11:3.3",
+      "source_id": "V05-PALI-SN56.11",
+      "locator": "sn56.11:3.3",
+      "original_text": "sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi. ",
+      "verification": "cited_wording_verbatim_in_exact_segment",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "原始根文本短引；现代英译仅作内部参照，未清权。"
+    },
+    {
+      "evidence_id": "EV-x0549:title",
+      "source_id": "V05-CBETA-X0549",
+      "locator": "V05-CBETA-X0549 0852b03",
+      "lines": [
+        "0852b03"
+      ],
+      "original_text": "般若波羅蜜多心經正眼",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-x0549:translator",
+      "source_id": "V05-CBETA-X0549",
+      "locator": "V05-CBETA-X0549 0852b05",
+      "lines": [
+        "0852b05"
+      ],
+      "original_text": "唐三藏法師玄奘譯",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-x0549:author",
+      "source_id": "V05-CBETA-X0549",
+      "locator": "V05-CBETA-X0549 0852b06",
+      "lines": [
+        "0852b06"
+      ],
+      "original_text": "明武林後學大文述",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-x0549:five_chapters",
+      "source_id": "V05-CBETA-X0549",
+      "locator": "V05-CBETA-X0549 0852b12",
+      "lines": [
+        "0852b12"
+      ],
+      "original_text": "天台大師嘗以名、體、宗、用、教相五章釋一切經題",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-x0549:heart",
+      "source_id": "V05-CBETA-X0549",
+      "locator": "V05-CBETA-X0549 0852c24/0853a01",
+      "lines": [
+        "0852c24",
+        "0853a01"
+      ],
+      "original_text": "色不異空，空不異色，色即是空，空即是色，受、想、行、識亦復如是",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-x0549:three_views",
+      "source_id": "V05-CBETA-X0549",
+      "locator": "V05-CBETA-X0549 0853a03",
+      "lines": [
+        "0853a03"
+      ],
+      "original_text": "色不異空，空觀也",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-x0549:three_views_2",
+      "source_id": "V05-CBETA-X0549",
+      "locator": "V05-CBETA-X0549 0853a05",
+      "lines": [
+        "0853a05"
+      ],
+      "original_text": "空不異色，假觀也",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-x0549:three_views_3",
+      "source_id": "V05-CBETA-X0549",
+      "locator": "V05-CBETA-X0549 0853a08",
+      "lines": [
+        "0853a08"
+      ],
+      "original_text": "色即是空，空即是色，中觀也",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-x0549:one_mind",
+      "source_id": "V05-CBETA-X0549",
+      "locator": "V05-CBETA-X0549 0853a12/0853a13",
+      "lines": [
+        "0853a12",
+        "0853a13"
+      ],
+      "original_text": "其實般若菩薩三觀一心、三諦一境也",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-t1712:author",
+      "source_id": "V05-CBETA-T1712",
+      "locator": "V05-CBETA-T1712 0552a13",
+      "lines": [
+        "0552a13"
+      ],
+      "original_text": "唐翻經沙門法藏述",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-t1712:heart",
+      "source_id": "V05-CBETA-T1712",
+      "locator": "V05-CBETA-T1712 0553a02/0553a03",
+      "lines": [
+        "0553a02",
+        "0553a03"
+      ],
+      "original_text": "色不異空，空不異色；色即是空，空即是色。受、想、行、識，亦復如是",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-t1712:three_views",
+      "source_id": "V05-CBETA-T1712",
+      "locator": "V05-CBETA-T1712 0553b21/0553b22",
+      "lines": [
+        "0553b21",
+        "0553b22"
+      ],
+      "original_text": "智者大師依《瓔珞經》立一心三觀義",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-t1712:three_views_2",
+      "source_id": "V05-CBETA-T1712",
+      "locator": "V05-CBETA-T1712 0553b22",
+      "lines": [
+        "0553b22"
+      ],
+      "original_text": "從假入空觀",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-t1712:three_views_3",
+      "source_id": "V05-CBETA-T1712",
+      "locator": "V05-CBETA-T1712 0553b23",
+      "lines": [
+        "0553b23"
+      ],
+      "original_text": "從空入假觀",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-t1712:three_views_4",
+      "source_id": "V05-CBETA-T1712",
+      "locator": "V05-CBETA-T1712 0553b24",
+      "lines": [
+        "0553b24"
+      ],
+      "original_text": "空、假平等觀",
+      "verification": "literal_anchor_in_lb_mapped_body",
+      "verified": true,
+      "language": "zh-Hant",
+      "use_limit": "短引；宗派边界与权利仍待审。"
+    },
+    {
+      "evidence_id": "EV-tipitaka:para4",
+      "source_id": "V05-TIPITAKA-DHP-ATT",
+      "locator": "tipitaka:para4",
+      "selector": "all .ssr-para-pali nodes in document order",
+      "ssr_para_pali_node_ordinal_1_based": 4,
+      "ordinal_scope": "includes .ssr-para-heading titles and the numeral node; not a prose paragraph number",
+      "ssr_para_pali_node_sha256": "d396ff7c4b7441863ca28a94867c4b1d460c3dbe6a7e7dd7c7953df468256514",
+      "ssr_para_pali_node_chars": 45,
+      "original_text": "Manopubbaṅgamā dhammā, manoseṭṭhā manomayā",
+      "verification": "cited_wording_verbatim_in_archived_ssr_para_pali_node",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "仅内部核对所引短语及定位；未清权、不得外发或当作教学许可；不是全注释或真实教师意见。"
+    },
+    {
+      "evidence_id": "EV-tipitaka:para5",
+      "source_id": "V05-TIPITAKA-DHP-ATT",
+      "locator": "tipitaka:para5",
+      "selector": "all .ssr-para-pali nodes in document order",
+      "ssr_para_pali_node_ordinal_1_based": 5,
+      "ordinal_scope": "includes .ssr-para-heading titles and the numeral node; not a prose paragraph number",
+      "ssr_para_pali_node_sha256": "8796d555889d7e294df4449baacdb8462a7202148b8ceda46b3a1d9baa04eda1",
+      "ssr_para_pali_node_chars": 43,
+      "original_text": "Manasā ce paduṭṭhena, bhāsati vā karoti vā",
+      "verification": "cited_wording_verbatim_in_archived_ssr_para_pali_node",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "仅内部核对所引短语及定位；未清权、不得外发或当作教学许可；不是全注释或真实教师意见。"
+    },
+    {
+      "evidence_id": "EV-tipitaka:para6",
+      "source_id": "V05-TIPITAKA-DHP-ATT",
+      "locator": "tipitaka:para6",
+      "selector": "all .ssr-para-pali nodes in document order",
+      "ssr_para_pali_node_ordinal_1_based": 6,
+      "ordinal_scope": "includes .ssr-para-heading titles and the numeral node; not a prose paragraph number",
+      "ssr_para_pali_node_sha256": "052ff9f0097f2e7e8817c2dbf2cf4ba19b2a932f02395684ca00c993a9a963c0",
+      "ssr_para_pali_node_chars": 52,
+      "original_text": "Tato naṃ dukkhamanveti, cakkaṃva vahato pada",
+      "verification": "cited_wording_verbatim_in_archived_ssr_para_pali_node",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "仅内部核对所引短语及定位；未清权、不得外发或当作教学许可；不是全注释或真实教师意见。"
+    },
+    {
+      "evidence_id": "EV-tipitaka:para7",
+      "source_id": "V05-TIPITAKA-DHP-ATT",
+      "locator": "tipitaka:para7",
+      "selector": "all .ssr-para-pali nodes in document order",
+      "ssr_para_pali_node_ordinal_1_based": 7,
+      "ordinal_scope": "includes .ssr-para-heading titles and the numeral node; not a prose paragraph number",
+      "ssr_para_pali_node_sha256": "e686a58e0c121780a65a80a56638b806ac02afca8bdf745913ba7cb236abb129",
+      "ssr_para_pali_node_chars": 82,
+      "original_text": "Ayaṃ dhammadesanā kattha bhāsitāti? Sāvatthiyaṃ. Kaṃ ārabbhāti? Cakkhupālattheraṃ.",
+      "verification": "cited_wording_verbatim_in_archived_ssr_para_pali_node",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "仅内部核对所引短语及定位；未清权、不得外发或当作教学许可；不是全注释或真实教师意见。"
+    },
+    {
+      "evidence_id": "EV-tipitaka:para12",
+      "source_id": "V05-TIPITAKA-DHP-ATT",
+      "locator": "tipitaka:para12",
+      "selector": "all .ssr-para-pali nodes in document order",
+      "ssr_para_pali_node_ordinal_1_based": 12,
+      "ordinal_scope": "includes .ssr-para-heading titles and the numeral node; not a prose paragraph number",
+      "ssr_para_pali_node_sha256": "5f5016aa92325d7f185a1a899361938d728ad3663ca9f8af29ec25908f486b25",
+      "ssr_para_pali_node_chars": 1628,
+      "original_text": "Buddhā ca nāma dhammaṃ desentā saraṇasīlapabbajjādīnaṃ upanissayaṃ oloketvā ajjhāsayavasena dhammaṃ desenti",
+      "verification": "cited_wording_verbatim_in_archived_ssr_para_pali_node",
+      "verified": true,
+      "language": "pi",
+      "use_limit": "仅内部核对所引短语及定位；未清权、不得外发或当作教学许可；不是全注释或真实教师意见。"
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "witnesses_expected": 11,
+    "hashes_ok": 11,
+    "evidence_anchors": 28,
+    "anchors_ok": 28
+  }
+}

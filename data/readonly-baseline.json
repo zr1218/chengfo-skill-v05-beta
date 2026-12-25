@@ -1,0 +1,748 @@
+{
+  "schema_version": "chengfo-v05-closeout-readonly-baseline-v0.1",
+  "generated_date": "2026-12-24",
+  "status": "pre_build_read_only_reference",
+  "scope": "All 22 upstream source trees and canonical ZIPs, the M4-13 workspace, plus the supplied execution plan. This candidate's directory and final archive are excluded.",
+  "row_count": 77,
+  "baseline_sha256": "bf4708b94dba11dbdeb79a650b4722e0f586b01372b2817cfac6b2f0f1278476",
+  "rows": [
+    {
+      "work_package": "M1",
+      "kind": "archive",
+      "path": "chengfo-v05-m1.zip",
+      "bytes": 7884,
+      "sha256": "5e94ca89b98bfa8635deb3d1e7387dd3436fe6e2b9704342b1d2f839c542db26",
+      "zip_bytes": 7884,
+      "zip_sha256": "5e94ca89b98bfa8635deb3d1e7387dd3436fe6e2b9704342b1d2f839c542db26",
+      "zip_member_count": 8,
+      "zip_file_member_count": 8,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M1",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m1",
+      "bytes": 14726,
+      "sha256": "f10bb6c688f5f13326ae440f2ed690ca9197b3374b0aebb98d3b15f93d35c435",
+      "tree_sha256": "f10bb6c688f5f13326ae440f2ed690ca9197b3374b0aebb98d3b15f93d35c435",
+      "file_count": 8
+    },
+    {
+      "work_package": "M2-1",
+      "kind": "archive",
+      "path": "chengfo-v05-m2-1.zip",
+      "bytes": 9563,
+      "sha256": "38380cc13963f12af274b8104f7eedc1e93f4c5ed6340cb4428e566af13d1358",
+      "zip_bytes": 9563,
+      "zip_sha256": "38380cc13963f12af274b8104f7eedc1e93f4c5ed6340cb4428e566af13d1358",
+      "zip_member_count": 6,
+      "zip_file_member_count": 6,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M2-1",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m2",
+      "bytes": 30833,
+      "sha256": "1d87cf5f86b6cb6593e370f3c657d00369b0e716f1cf41f12552cdb3d0e6c49e",
+      "tree_sha256": "1d87cf5f86b6cb6593e370f3c657d00369b0e716f1cf41f12552cdb3d0e6c49e",
+      "file_count": 6
+    },
+    {
+      "work_package": "M2-2",
+      "kind": "archive",
+      "path": "chengfo-v05-m2-2.zip",
+      "bytes": 13375,
+      "sha256": "82c84d15c50455ce0abed4aaf72d84e279162a4aa8b73b70c3ee60d2d52a8e84",
+      "zip_bytes": 13375,
+      "zip_sha256": "82c84d15c50455ce0abed4aaf72d84e279162a4aa8b73b70c3ee60d2d52a8e84",
+      "zip_member_count": 8,
+      "zip_file_member_count": 8,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M2-2",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m2-2",
+      "bytes": 32418,
+      "sha256": "0985c07d30ed86cc3c3a3096cbd3c3da0e6d2e088ecf6c86f3e2d8dd6d752c8e",
+      "tree_sha256": "0985c07d30ed86cc3c3a3096cbd3c3da0e6d2e088ecf6c86f3e2d8dd6d752c8e",
+      "file_count": 8
+    },
+    {
+      "work_package": "M2-3",
+      "kind": "archive",
+      "path": "chengfo-v05-m2-3.zip",
+      "bytes": 14353,
+      "sha256": "77df9a69941479751cc46acb3c9fe252c54b1850fe981eb95e8f773f9876a308",
+      "zip_bytes": 14353,
+      "zip_sha256": "77df9a69941479751cc46acb3c9fe252c54b1850fe981eb95e8f773f9876a308",
+      "zip_member_count": 10,
+      "zip_file_member_count": 10,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M2-3",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m2-3",
+      "bytes": 46664,
+      "sha256": "0f829a2ad136ddcc49b8ce6bf7ff3d49061dd91d465ddff53a0f723df953fab3",
+      "tree_sha256": "0f829a2ad136ddcc49b8ce6bf7ff3d49061dd91d465ddff53a0f723df953fab3",
+      "file_count": 10
+    },
+    {
+      "work_package": "M3-1",
+      "kind": "archive",
+      "path": "chengfo-v05-m3-1.zip",
+      "bytes": 11427,
+      "sha256": "0687bb943b44f7bce21470898d6cd88751020feae05276f0e31f62ef0eea1937",
+      "zip_bytes": 11427,
+      "zip_sha256": "0687bb943b44f7bce21470898d6cd88751020feae05276f0e31f62ef0eea1937",
+      "zip_member_count": 10,
+      "zip_file_member_count": 10,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M3-1",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m3",
+      "bytes": 23266,
+      "sha256": "64a0f404432e9959cfcc390d9c3fb3508667a380457f5b3c98989155f491e21c",
+      "tree_sha256": "64a0f404432e9959cfcc390d9c3fb3508667a380457f5b3c98989155f491e21c",
+      "file_count": 10
+    },
+    {
+      "work_package": "M3-2",
+      "kind": "archive",
+      "path": "chengfo-v05-m3-2.zip",
+      "bytes": 26971,
+      "sha256": "59706b818e71884845fbdfb19a302b6ef2748890248675132b72565e57bf4373",
+      "zip_bytes": 26971,
+      "zip_sha256": "59706b818e71884845fbdfb19a302b6ef2748890248675132b72565e57bf4373",
+      "zip_member_count": 20,
+      "zip_file_member_count": 20,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M3-2",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m3-2",
+      "bytes": 56964,
+      "sha256": "5f2c83ac28ee40e2c201d8715e5f6dd3554e9e53f46431ea32ec6feb36251c9d",
+      "tree_sha256": "5f2c83ac28ee40e2c201d8715e5f6dd3554e9e53f46431ea32ec6feb36251c9d",
+      "file_count": 20
+    },
+    {
+      "work_package": "M3-3",
+      "kind": "archive",
+      "path": "chengfo-v05-m3-3.zip",
+      "bytes": 50149,
+      "sha256": "2c1b0c638e191add5cdfa8c415480277c68a5f60c6979618a9da329d38f3b361",
+      "zip_bytes": 50149,
+      "zip_sha256": "2c1b0c638e191add5cdfa8c415480277c68a5f60c6979618a9da329d38f3b361",
+      "zip_member_count": 22,
+      "zip_file_member_count": 22,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M3-3",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m3-3",
+      "bytes": 178253,
+      "sha256": "c270bfb3ea199a21a349a3b95a741116ea5c75123f5daa7aeda151e112e909ca",
+      "tree_sha256": "c270bfb3ea199a21a349a3b95a741116ea5c75123f5daa7aeda151e112e909ca",
+      "file_count": 22
+    },
+    {
+      "work_package": "M3-4",
+      "kind": "archive",
+      "path": "chengfo-v05-m3-4.zip",
+      "bytes": 130128,
+      "sha256": "33836e2022afa509a4675c91fa0963ad8c940d268ef5113b6a5b45cedc4b7358",
+      "zip_bytes": 130128,
+      "zip_sha256": "33836e2022afa509a4675c91fa0963ad8c940d268ef5113b6a5b45cedc4b7358",
+      "zip_member_count": 62,
+      "zip_file_member_count": 62,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M3-4",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m3-4",
+      "bytes": 451915,
+      "sha256": "39d086d46a3c8ddc2a0c807e266e0041bd5bf3bee9cbd2dc297ea93e7f508d9c",
+      "tree_sha256": "39d086d46a3c8ddc2a0c807e266e0041bd5bf3bee9cbd2dc297ea93e7f508d9c",
+      "file_count": 62
+    },
+    {
+      "work_package": "M3-5",
+      "kind": "archive",
+      "path": "chengfo-v05-m3-5.zip",
+      "bytes": 189713,
+      "sha256": "cb81fd35a7f1302a19f72e30f72fbb8d2baa1e6468c957e966d077edcdf4c961",
+      "zip_bytes": 189713,
+      "zip_sha256": "cb81fd35a7f1302a19f72e30f72fbb8d2baa1e6468c957e966d077edcdf4c961",
+      "zip_member_count": 77,
+      "zip_file_member_count": 77,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M3-5",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m3-5",
+      "bytes": 721903,
+      "sha256": "9d430204e5dfed638868cef6df7ae7371c873f9322fb3f23c86e41f2c53302d5",
+      "tree_sha256": "9d430204e5dfed638868cef6df7ae7371c873f9322fb3f23c86e41f2c53302d5",
+      "file_count": 77
+    },
+    {
+      "work_package": "M4-1",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-1.zip",
+      "bytes": 68828,
+      "sha256": "259bdce13ac4b0723d9722106973f828c7ccf44d8a372a327a6c8cf111dfd78b",
+      "zip_bytes": 68828,
+      "zip_sha256": "259bdce13ac4b0723d9722106973f828c7ccf44d8a372a327a6c8cf111dfd78b",
+      "zip_member_count": 20,
+      "zip_file_member_count": 20,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-1",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-1",
+      "bytes": 300871,
+      "sha256": "2f79c5d53070176aa8a7a3a7ecd6226183b7aee136e15bc03dbc922b8edb27d7",
+      "tree_sha256": "2f79c5d53070176aa8a7a3a7ecd6226183b7aee136e15bc03dbc922b8edb27d7",
+      "file_count": 20
+    },
+    {
+      "work_package": "M4-10",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-10.zip",
+      "bytes": 135302,
+      "sha256": "b8bfa84655eac86148a92ea2247250541e8dc95a9353cfa6cdbf97d535cec562",
+      "zip_bytes": 135302,
+      "zip_sha256": "b8bfa84655eac86148a92ea2247250541e8dc95a9353cfa6cdbf97d535cec562",
+      "zip_member_count": 44,
+      "zip_file_member_count": 44,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-10",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-10",
+      "bytes": 459279,
+      "sha256": "de1b5a22b110fc8819a57b5557d5c560b495d6312a42aee040a66177449e8ab5",
+      "tree_sha256": "de1b5a22b110fc8819a57b5557d5c560b495d6312a42aee040a66177449e8ab5",
+      "file_count": 48
+    },
+    {
+      "work_package": "M4-11",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-11.zip",
+      "bytes": 161346,
+      "sha256": "6390f3081807f2e3d73452d7ddcdd0e1edaa9de2578dc86277a83efdff2221d9",
+      "zip_bytes": 161346,
+      "zip_sha256": "6390f3081807f2e3d73452d7ddcdd0e1edaa9de2578dc86277a83efdff2221d9",
+      "zip_member_count": 44,
+      "zip_file_member_count": 44,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-11",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-11",
+      "bytes": 616451,
+      "sha256": "4a1b51d9599f4a08c7ed22ac4b602c6803db34b515716dcbfa9bea2226e21855",
+      "tree_sha256": "4a1b51d9599f4a08c7ed22ac4b602c6803db34b515716dcbfa9bea2226e21855",
+      "file_count": 49
+    },
+    {
+      "work_package": "M4-12",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-12.zip",
+      "bytes": 179115,
+      "sha256": "be3ab07157fa5889091cb5eb6d1c4d7ed24534538b4c358d16aa8e3cd4b1a4f1",
+      "zip_bytes": 179115,
+      "zip_sha256": "be3ab07157fa5889091cb5eb6d1c4d7ed24534538b4c358d16aa8e3cd4b1a4f1",
+      "zip_member_count": 56,
+      "zip_file_member_count": 56,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-12",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-12",
+      "bytes": 600950,
+      "sha256": "f00ba8b6cb26749621de5efd9ea06b41870be4a5721c83541782aafaae20aa92",
+      "tree_sha256": "f00ba8b6cb26749621de5efd9ea06b41870be4a5721c83541782aafaae20aa92",
+      "file_count": 62
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-13.zip",
+      "bytes": 77603,
+      "sha256": "4abc6f3f09a20020a6f32585886b2dbc9c45c2191b31bf46b6514c9b01d3cff5",
+      "zip_bytes": 77603,
+      "zip_sha256": "4abc6f3f09a20020a6f32585886b2dbc9c45c2191b31bf46b6514c9b01d3cff5",
+      "zip_member_count": 32,
+      "zip_file_member_count": 32,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/chengfo.py",
+      "bytes": 3666,
+      "sha256": "bfb354ec350e807b8e58d15e3c3458756d10b4f924a6802f20e89731bf62658b"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/data/acceptance-matrix.json",
+      "bytes": 8572,
+      "sha256": "679bf5eebd8b80dc4a2ea95468347fb5a344b5ace12ae8a09a1b1e6026df4eef"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/data/baseline-hashes.json",
+      "bytes": 8430,
+      "sha256": "0cabdfcd24e1985bc655e927a3641fc700f7552071b372c3eb6e860dd5ac4376"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/data/coverage-matrix.json",
+      "bytes": 11734,
+      "sha256": "377d46d8062e44ddbccb0d157a1c47d562c28f690caf4b642bb69c5b5e64b644"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/data/dependency-graph.json",
+      "bytes": 3869,
+      "sha256": "2c5bf447676a337e9703f4dc736ee590b517be6ce3daca9cd73c191ab25206e2"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/data/evidence-index.json",
+      "bytes": 6836,
+      "sha256": "86f695c797cad27e871055abe300cde4131422920bfc81b4dea2355e61a2682f"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/data/gap-register.json",
+      "bytes": 8355,
+      "sha256": "90e141c4d374b43808d55e219c8571e20c10772642fe3105533e56021f8752ad"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/data/version-ledger.json",
+      "bytes": 17000,
+      "sha256": "92ab5ecd2e02b40ecc9052cf574a3c881fe7f885d39150e3b29e3b5ed8680456"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/install.py",
+      "bytes": 4020,
+      "sha256": "901e0924ef2b722460fb739582b8e9019ddea3cc3d8be41ef411f22320ad7bca"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/manifest.json",
+      "bytes": 4448,
+      "sha256": "65448b7412df1e87e2d87fab7b2e02cdc186040220160218d3c0ac85645a6d52"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/results/acceptance-recheck.json",
+      "bytes": 2699,
+      "sha256": "7732f6bf0e499dd0ce30927ba7334d263677e324c64559ed7e2d2eb8e71e8570"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/results/baseline-report.json",
+      "bytes": 5195,
+      "sha256": "7b3d0b58bb63101809a23b467949f0e1b9d0bde8a7ac523d78caf82000bee3c9"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/results/manifest-report.json",
+      "bytes": 115,
+      "sha256": "ceb2f5494604fc70f15b267b7662771060de9930b8e4c2f400ea243d16752c0d"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/results/run-summary.json",
+      "bytes": 1842,
+      "sha256": "7b33e5cddc50a783695046668c3d7d4a5c1efc8a408304a4f4be82f5151a069a"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/results/test-report.json",
+      "bytes": 181,
+      "sha256": "d9597e083ffef8faf31f0b084245c9fd6e0311ce6fba6fd74862ce4e793e7576"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/results/validator-report.json",
+      "bytes": 83333,
+      "sha256": "c6df8b4fd7ae00796a08f4bb691062afa77517a33015dd373c66999e7c8da19f"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/scripts/build_manifest.py",
+      "bytes": 1819,
+      "sha256": "83cb9adca3e9d711d8b3783cd8f4b55dc307e4d267c8d73c50776433b69de8bb"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/scripts/check_baseline.py",
+      "bytes": 3281,
+      "sha256": "5b62f923d53d299df256ab0b8b4e96de20e215b80958b8a82867b7b46ff16d0e"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/scripts/check_manifest.py",
+      "bytes": 2205,
+      "sha256": "37cc9d2ece66af42f9dd0cbccb7ac2afc8ed87b20f51f585b5c35b4621f58988"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/scripts/recompute_acceptance.py",
+      "bytes": 6096,
+      "sha256": "86cef9fa506480bd05e9637339af8147936af5194b9324cfd0942ddf27e6a731"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/scripts/run_all.py",
+      "bytes": 6194,
+      "sha256": "51d8b96f7ec2386bd3fbf214284ad31620dd29a6969209c43521cc49882f01db"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/scripts/validate.py",
+      "bytes": 14628,
+      "sha256": "a5c1c8cd82973af131241fc64bd0934eeeab11172fb834d65ec88419993f32f2"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/scripts/verify_archive.py",
+      "bytes": 7120,
+      "sha256": "f13ee273100cc31994c8d44d9f6a21c61cdf3de3402736ded4df98796cb55059"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/tests/test_m4_13.py",
+      "bytes": 14526,
+      "sha256": "c6cf9b8ab9d14a72794db6cb35c5c69c1341cb61037727e2060f1a424a260607"
+    },
+    {
+      "work_package": "M4-13",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-13",
+      "bytes": 263456,
+      "sha256": "aa0182e3bb099719d4a2b1f48350a8ebde5c7d7174e03b3a8b0e34a912de4801",
+      "tree_sha256": "aa0182e3bb099719d4a2b1f48350a8ebde5c7d7174e03b3a8b0e34a912de4801",
+      "file_count": 32
+    },
+    {
+      "work_package": "M4-13-handoff",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-batch-closeout.md",
+      "bytes": 4026,
+      "sha256": "f308ca4802648dbd8b602d1575d268a657a4b2116977d5c117a3675c1fe66bfd"
+    },
+    {
+      "work_package": "M4-13-handoff",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/README.md",
+      "bytes": 4929,
+      "sha256": "1aa83d21986aeefe3c4d55ada720aad70da10008eb909a2d0056e6ac7bc7fd9e"
+    },
+    {
+      "work_package": "M4-13-handoff",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/docs/claims-and-boundaries.md",
+      "bytes": 4261,
+      "sha256": "4e5c8e64be886391b290de078167b4e2abd97f5f76a5c84b489b454da0ea9ca5"
+    },
+    {
+      "work_package": "M4-13-handoff",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/docs/delivery-checklist.md",
+      "bytes": 4565,
+      "sha256": "69f0546486194e37cac836067c74484728c53d170d762bab29737279f48dd397"
+    },
+    {
+      "work_package": "M4-13-handoff",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/docs/handoff.md",
+      "bytes": 3939,
+      "sha256": "14469a51dfcb4a08ce7da1dc7226c8cc55524eb79794900385a62bc7d3f2e58a"
+    },
+    {
+      "work_package": "M4-13-handoff",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/docs/installation.md",
+      "bytes": 3925,
+      "sha256": "9c5dba8ff295dd3ded755e4e0e1ef72edc2f5492cb9725a36054fc7d3d465b0f"
+    },
+    {
+      "work_package": "M4-13-handoff",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/docs/readiness-summary.md",
+      "bytes": 6412,
+      "sha256": "253a873fe95d92335f9d084d27d2f0cb5442ab1f8a79c3787138ca3f13b1f398"
+    },
+    {
+      "work_package": "M4-13-handoff",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/docs/review-guide.md",
+      "bytes": 4934,
+      "sha256": "57a9583034df3cb072858eb3bbffabc782ce7deb4b3179a61f3f1f42cac06999"
+    },
+    {
+      "work_package": "M4-13-handoff",
+      "kind": "historical_control_file",
+      "path": "chengfo-v05-m4-13/docs/usage.md",
+      "bytes": 4327,
+      "sha256": "0bcffb5caac0bcb0f90a22530b7259e34502aa3aa405fd08beeae17c7f7b3a5a"
+    },
+    {
+      "work_package": "M4-2",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-2.zip",
+      "bytes": 96027,
+      "sha256": "23425f98fb1c57c934eb45c7e50f9bb00f37af31a47758afa9a02048ed1a9f3d",
+      "zip_bytes": 96027,
+      "zip_sha256": "23425f98fb1c57c934eb45c7e50f9bb00f37af31a47758afa9a02048ed1a9f3d",
+      "zip_member_count": 22,
+      "zip_file_member_count": 22,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-2",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-2",
+      "bytes": 663746,
+      "sha256": "7c0f23033aea1108e80a595a4a20c02a2385cffd90cd1cd2e482ead6033664b3",
+      "tree_sha256": "7c0f23033aea1108e80a595a4a20c02a2385cffd90cd1cd2e482ead6033664b3",
+      "file_count": 22
+    },
+    {
+      "work_package": "M4-3",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-3.zip",
+      "bytes": 145181,
+      "sha256": "92455db45cb40d1a465711ffc4d55823103ee50d7e3e3768ac046ba408be1413",
+      "zip_bytes": 145181,
+      "zip_sha256": "92455db45cb40d1a465711ffc4d55823103ee50d7e3e3768ac046ba408be1413",
+      "zip_member_count": 33,
+      "zip_file_member_count": 33,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-3",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-3",
+      "bytes": 713512,
+      "sha256": "d498dec7f21a70b3bbad5eb3bf613a918da6cdc80d18c8b5c4c89124a9b313f6",
+      "tree_sha256": "d498dec7f21a70b3bbad5eb3bf613a918da6cdc80d18c8b5c4c89124a9b313f6",
+      "file_count": 33
+    },
+    {
+      "work_package": "M4-4",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-4.zip",
+      "bytes": 134665,
+      "sha256": "4f33a3930efbf8aa289142b7a3695574f5edfa68a347d16281bb3fd3255dbcfe",
+      "zip_bytes": 134665,
+      "zip_sha256": "4f33a3930efbf8aa289142b7a3695574f5edfa68a347d16281bb3fd3255dbcfe",
+      "zip_member_count": 36,
+      "zip_file_member_count": 36,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-4",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-4",
+      "bytes": 441875,
+      "sha256": "62d9616823f97139696a85576a2cfad36aa66e480eb5d97cabe7f5796c4a7b1b",
+      "tree_sha256": "62d9616823f97139696a85576a2cfad36aa66e480eb5d97cabe7f5796c4a7b1b",
+      "file_count": 36
+    },
+    {
+      "work_package": "M4-5",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-5.zip",
+      "bytes": 103668,
+      "sha256": "b6f0b60e03d08f34d417a4ccba0d7881d52ff10f6efabe7cd99f27a0cf7e8285",
+      "zip_bytes": 103668,
+      "zip_sha256": "b6f0b60e03d08f34d417a4ccba0d7881d52ff10f6efabe7cd99f27a0cf7e8285",
+      "zip_member_count": 39,
+      "zip_file_member_count": 39,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-5",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-5",
+      "bytes": 315288,
+      "sha256": "344de83cf693eeb1142ededde48aaf796d2964dde45431c8929e72db94c506ae",
+      "tree_sha256": "344de83cf693eeb1142ededde48aaf796d2964dde45431c8929e72db94c506ae",
+      "file_count": 39
+    },
+    {
+      "work_package": "M4-6",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-6.zip",
+      "bytes": 126929,
+      "sha256": "9745f1ee3ac162b436af08991bc4c3278a6b5467ebf788112fb1f0e2562d6191",
+      "zip_bytes": 126929,
+      "zip_sha256": "9745f1ee3ac162b436af08991bc4c3278a6b5467ebf788112fb1f0e2562d6191",
+      "zip_member_count": 45,
+      "zip_file_member_count": 37,
+      "zip_directory_member_count": 8,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-6",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-6",
+      "bytes": 380120,
+      "sha256": "b661538565b85ca811c3a8e15c5c26fbcd9869d92bf4e256c66883f697cbf285",
+      "tree_sha256": "b661538565b85ca811c3a8e15c5c26fbcd9869d92bf4e256c66883f697cbf285",
+      "file_count": 37
+    },
+    {
+      "work_package": "M4-7",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-7.zip",
+      "bytes": 176852,
+      "sha256": "6d08e477e1bf89dd43d8d4c9931547bac5e833730c40ccf6af6867fe52cf8317",
+      "zip_bytes": 176852,
+      "zip_sha256": "6d08e477e1bf89dd43d8d4c9931547bac5e833730c40ccf6af6867fe52cf8317",
+      "zip_member_count": 44,
+      "zip_file_member_count": 44,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-7",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-7",
+      "bytes": 623709,
+      "sha256": "d22abeb446b771e5b3f1702e288dca5211219299ae94163d5c4d6e51ab0acf50",
+      "tree_sha256": "d22abeb446b771e5b3f1702e288dca5211219299ae94163d5c4d6e51ab0acf50",
+      "file_count": 44
+    },
+    {
+      "work_package": "M4-8",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-8.zip",
+      "bytes": 173263,
+      "sha256": "ad11aa01315e6d7fbca17ab037a20998afca1cc85460c5ed810eeb01c60b63a6",
+      "zip_bytes": 173263,
+      "zip_sha256": "ad11aa01315e6d7fbca17ab037a20998afca1cc85460c5ed810eeb01c60b63a6",
+      "zip_member_count": 52,
+      "zip_file_member_count": 52,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-8",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-8",
+      "bytes": 552200,
+      "sha256": "82175175bca5eba3333933939a2bebe22b830d96b8f02f578455f6672d75acfb",
+      "tree_sha256": "82175175bca5eba3333933939a2bebe22b830d96b8f02f578455f6672d75acfb",
+      "file_count": 52
+    },
+    {
+      "work_package": "M4-9",
+      "kind": "archive",
+      "path": "chengfo-v05-m4-9.zip",
+      "bytes": 198055,
+      "sha256": "c01f36b9a96dc4a3d92dbc3b26d6bc350c102ae706bc528bf920aac1e6c06761",
+      "zip_bytes": 198055,
+      "zip_sha256": "c01f36b9a96dc4a3d92dbc3b26d6bc350c102ae706bc528bf920aac1e6c06761",
+      "zip_member_count": 51,
+      "zip_file_member_count": 51,
+      "zip_directory_member_count": 0,
+      "zip_crc_ok": true,
+      "zip_duplicate_names": 0
+    },
+    {
+      "work_package": "M4-9",
+      "kind": "source_tree",
+      "path": "chengfo-v05-m4-9",
+      "bytes": 608181,
+      "sha256": "c24e3d58b195ec9623e330f8421272436cd5817e4b7f63a3d9173230b1ed94c6",
+      "tree_sha256": "c24e3d58b195ec9623e330f8421272436cd5817e4b7f63a3d9173230b1ed94c6",
+      "file_count": 56
+    }
+  ],
+  "note": "A matching recheck is byte-level evidence for these included files only; it is not an external immutable timestamp or proof about excluded files."
+}

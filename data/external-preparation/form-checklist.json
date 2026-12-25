@@ -1,0 +1,140 @@
+{
+  "schema": "chengfo-v05-form-checklist/1.0",
+  "observed_on": "2026-12-25",
+  "notice": "仅记录公开可观察入口或待准备材料。未提交、未接洽、未获回复、未获IRB/法务/平台批准；对未实际检查的字段一律不声称已核实，也不猜邮箱或未公开内线。",
+  "forms": [
+    {
+      "id": "FORM-84000-CONTACT",
+      "organization": "84000",
+      "route": "https://84000.co/ 或 https://github.com/84000/ 的当前官方联系／数据合作入口（本次官网超时，具体URL待发送前核验）",
+      "channel_type": "not_confirmed_due_to_timeout",
+      "fields_actually_observed": [],
+      "must_prepare": [
+        "发件人合法身份与机构/独立性",
+        "固定Toh210版本/hash",
+        "逐项许可场景和拟使用方式",
+        "内部阅读/公开免费/收费/AI与API区分",
+        "确认回复的权限人与书面形式"
+      ],
+      "submission_status": "not_submitted",
+      "blocked_by": [
+        "用户未授权对外联系",
+        "官网及官方条款未本次直连成功，须重新核验"
+      ]
+    },
+    {
+      "id": "FORM-KVP-CONTACT",
+      "organization": "Khyentse Vision Project",
+      "route": "https://www.khyentsevision.org/contact/",
+      "channel_type": "public_web_contact_form",
+      "fields_actually_observed": [],
+      "must_prepare": [
+        "姓名/有效联系邮箱/身份",
+        "B444固定版本、页码、hash与CC BY-NC-ND4.0原文",
+        "列明内部复制、公开免费教学、翻译/改写/音频、模型输入、收费与底本权利问题",
+        "请转交有许可权限者并保全回执"
+      ],
+      "submission_status": "not_submitted",
+      "blocked_by": [
+        "用户未授权对外联系",
+        "表单字段以实际打开时为准，本包未代提交"
+      ]
+    },
+    {
+      "id": "FORM-CBETA-EMAIL",
+      "organization": "CBETA／CBETA基金会",
+      "route": "service@cbeta.org（来自官方版权公告的公开搜索索引；发送前重新核对官网）",
+      "channel_type": "email_publicly_listed_pending_recheck",
+      "fields_actually_observed": [],
+      "must_prepare": [
+        "合法发件身份",
+        "固定T30n1564/T42n1824与既有X0549/T1712的精确ID、URL、commit/hash",
+        "电子校勘/底本/标点/衍生许可逐项问题",
+        "免费、平台费、捐赠、广告、收费与营利条件",
+        "授权人/书证/许可条件"
+      ],
+      "submission_status": "not_sent",
+      "blocked_by": [
+        "用户未授权对外联系",
+        "需重新确认收件地址和有权答复者"
+      ]
+    },
+    {
+      "id": "FORM-EXPERT-ROSTER",
+      "organization": "11位可邀公开候选专家（见experts.json；另有1位screened_out，不可邀请）",
+      "route": "按用户选择与现行官方页逐人确认；仅联系当前官方机构入口或经发送前核验的公开联系途径，不预置任何个人邮箱/电话。已筛出的Bhikkhu Anālayo不在本表邀请范围；Paul L. Swanson仅由NIRC页面当前官方入口核验联系；其余逐人复核。",
+      "channel_type": "multi_channel_pool_not_contacted",
+      "fields_actually_observed": [],
+      "must_prepare": [
+        "身份与发件主体",
+        "每人拟审模块/题号/交付，每模块各8题及版本哈希",
+        "付款主体、酬金与时间",
+        "COI、合同、保密、具名/匿名与引用许可",
+        "发送前复核公开官方机构入口；未答复不复催群发、不冒充机构推荐"
+      ],
+      "submission_status": "not_contacted",
+      "blocked_by": [
+        "用户未选定/授权人员",
+        "未设预算与合同流程",
+        "公开职位需发送前复核；未收录个人邮箱或电话，不把公开可得性直接当作受邀意愿"
+      ]
+    },
+    {
+      "id": "FORM-ETHICS-PRIVACY",
+      "organization": "待用户确定司法辖区和机构的REB/IRB/隐私负责人",
+      "route": "由用户指定机构官方入口；未选择、未申请、未获豁免",
+      "channel_type": "not_started",
+      "fields_actually_observed": [],
+      "must_prepare": [
+        "研究目的、人群、样本量、排除标准",
+        "学习/宗教/情绪/心理健康数据类别、风险与保护",
+        "成人知情同意/退出/删除/补偿/转介",
+        "数据处理/人工评分/AI与云供应商/跨境",
+        "伦理提交表和审批所需时长费用"
+      ],
+      "submission_status": "not_started",
+      "blocked_by": [
+        "无法域/机构",
+        "无研究方案与预算",
+        "用户未授权"
+      ]
+    },
+    {
+      "id": "FORM-LEGAL-CONTRACT-PAYMENT",
+      "organization": "待用户聘用律师/会计及合同相对方",
+      "route": "由用户选择正式执业渠道；未咨询、未签约、未付款",
+      "channel_type": "not_started",
+      "fields_actually_observed": [],
+      "must_prepare": [
+        "运营主体/法域/税务",
+        "版权底本链、许可/ND/NC/收费",
+        "专家及译者合同、发票、税款和外汇",
+        "隐私声明、消费者/退款/订阅/广告、保险与责任限制"
+      ],
+      "submission_status": "not_started",
+      "blocked_by": [
+        "无预算/合同授权",
+        "无运营主体与收费方案"
+      ]
+    },
+    {
+      "id": "FORM-PLATFORM-SAFETY",
+      "organization": "未来平台/云/支付供应商、临床安全和无障碍负责人",
+      "route": "尚未选平台或服务商，未申请接入、未提交支付或安全审查",
+      "channel_type": "not_started",
+      "fields_actually_observed": [],
+      "must_prepare": [
+        "数据存储/访问/日志/MFA/加密/删除和供应商AI训练条款",
+        "支付PCI/退款/订阅/税务与广告合规",
+        "冥想/创伤/自伤风险红线、转介和事故响应",
+        "无障碍测试和客服流程",
+        "渗透测试/安全认证/DPA或等效证明"
+      ],
+      "submission_status": "not_started",
+      "blocked_by": [
+        "未有公开或收费服务计划",
+        "无供应商选择和安全/预算批准"
+      ]
+    }
+  ]
+}

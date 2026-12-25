@@ -1,0 +1,110 @@
+{
+  "schema": "chengfo-v05-outreach-templates/1.0",
+  "status": "draft_not_sent_not_scheduled",
+  "notice": "以下是待用户批准、待指定发件身份与预算的草稿，不是已发送消息。发送前须核验当前公开渠道、替换全部方括号、由用户确认事实并删除不适用的请求。不得冒用高校、机构、具名专家或发件人身份。 专家模板仅指向经核验的当前官方入口；不预置个人邮箱。每个所选模块各附8题并写明版本绑定，不把多模块笼统写成“8题”。",
+  "templates": [
+    {
+      "id": "MSG-84000-RIGHTS-EN",
+      "audience": "84000数据合作／许可负责人",
+      "language": "en",
+      "delivery_route": "先经84000官网当前公开联系入口核验；本包没有已确认可用的收件邮箱，不猜地址",
+      "status": "draft_not_sent",
+      "subject": "[Draft] Permission scope inquiry for Toh 210 translation, introduction and notes in a limited Buddhist study project",
+      "body": "Dear 84000 team,\n\nMy name is [verified sender name], representing [legal entity or clearly identified individual project]. We are preparing a non-public, non-commercial internal review of a limited Buddhist study module and would like to clarify rights before deciding whether any public pilot is possible.\n\nWe consulted the pin of raw.githubusercontent.com/84000/data-tei/master/toh210.xml on 2026-12-25 (129,151 bytes; SHA-256 ae6af711abb0c9775ff92166e8af0feaca8e4be69fb0dafe12b659b7f569c2ba). Its imprint states CC BY-NC-ND 3.0, while search-indexed Terms of Use material appears to distinguish translation metadata from translation data/API cooperation. The official terms page did not load for us, so we are not relying on that summary as a licence.\n\nCould you confirm in writing, for the exact archived version and current version:\n1. Which licences or written agreements cover the Tibetan text, English translation, introduction, footnotes, glossary and TEI/API data separately?\n2. May a small internal panel store the file and quote limited passages for confidential scholarly review?\n3. Would a free public course, a fee-based course, or a platform that charges fees each require separate permission?\n4. Are machine retrieval, model input, adaptation, translation or derivative teaching notes permitted; if so, under what terms?\n5. Is a data/API agreement available, and who has authority to confirm the final scope?\n\nWe will not publish, redistribute the full file, use it commercially, or input it into a third-party AI service without your written direction. [Optional: We can send a one-page scope description and exact passages requested.]\n\nThank you,\n[verified sender name]\n[legal entity, address, email, telephone]\n[date if sent]"
+    },
+    {
+      "id": "MSG-KVP-RIGHTS-EN",
+      "audience": "Khyentse Vision Project编辑／许可负责人；必要时请转原藏文底本权利方",
+      "language": "en",
+      "delivery_route": "官方公开联系表 https://www.khyentsevision.org/contact/ ；尚未提交",
+      "status": "draft_not_sent",
+      "subject": "[Draft] Clarification of CC BY-NC-ND 4.0 scope for B444, The Light of Definitive Meaning",
+      "body": "Dear Khyentse Vision Project team,\n\nMy name is [verified sender name], representing [legal entity or clearly identified individual project]. We are checking whether we may use the publicly released PDF B444, The Light of Definitive Meaning: A Lamp That Illuminates the Profound Perfection of Wisdom (36 pages; downloaded 2026-12-25; SHA-256 13ee809d936603fcb0756a92ed9e91244005226dd2a20958f655b826f390b0de). Page 2 states CC BY-NC-ND 4.0. We have not redistributed the file and have not built a course around it.\n\nWe understand that public availability is not a final clearance for teaching. Could you confirm in writing:\n1. Which parts are original Tibetan, English translation, introduction, notes and design, and who holds or can license each part, including the underlying Kabum edition?\n2. Does ND prevent creating teaching summaries, modern-Chinese translations, subtitles, audio, or other adapted course material even when offered without charge?\n3. Is a free public course permitted; does a fee, donation request, advertising or platform fee make the use commercial?\n4. May the PDF or short extracts be stored in a restricted review system, quoted in an internal memo, or supplied as model input?\n5. Is commercial use possible through a separate licence, and who should we contact for terms and the correct attribution?\n\nIf some uses are not permitted, we will respect that and retain only bibliographic metadata or remove the material. [Optional: Our proposed internal/external use is described in the attached one-page scope note.]\n\nThank you,\n[verified sender name]\n[legal entity, address, email, telephone]\n[date if sent]"
+    },
+    {
+      "id": "MSG-CBETA-RIGHTS-ZH",
+      "audience": "CBETA基金会／版权负责人；必要时转底本版权者",
+      "language": "zh-Hans",
+      "delivery_route": "官方版权公告公开搜索索引显示 service@cbeta.org；发送前重新核验并抄送/改用官方现行渠道",
+      "status": "draft_not_sent",
+      "subject": "【草稿·未发送】咨询CBETA文本在内部编审、免费课程及未来收费场景下的授权范围",
+      "body": "CBETA团队／版权负责人：\n\n您好。我是[经核验的发送人姓名]，代表[机构全称或明确说明的个人项目]。我们正在筹备一个限定的佛教学习材料内部编审，希望先确认所用版本的许可，再决定是否可能开展免费公开试点。我们未公开分发或商业利用所查询文本。\n\n本次核对来自 cbeta-org/xml-p5 固定提交 7a838f655fbcc8232caccf9c155857e658452779 的 T30n1564.xml（709,395字节；SHA-256 c47722ff995becfd338e1b509b604ae1d3efa1bbce4ee75ec513b7eb9c8374de）、T42n1824.xml（1,321,820字节；SHA-256 12274e22c34751762928637118cb135b3a8ea6f8a82c7a01028b5b978e657f45），并参考既有归档的 X26n0549、T33n1712。归档XML标头可见非商业分发并保留标头的提示；贵会公开版权说明似区分非营利与营利。\n\n请书面确认以下各项，或告诉我们应查阅/签署的正式协议：\n1. 电子校勘、新式标点、CBETA转化工作与底本本身，各自的权利人与许可分别是什么？\n2. 内部受限专家审阅能否复制/引用固定XML；公开免费在线课程、下载讲义、翻译改编和收费课程分别是否允许？\n3. 非营利免费课程若由平台收取费用、接受捐赠、放广告或以后收费，是否仍属非营利？\n4. 保留版权标头、署名、同一许可或其他条件的具体要求是什么；是否允许衍生教学内容？\n5. 营利时除CBETA协会外，还需要哪些底本版权者同意；可否取得适用于商业场景的许可？\n6. 将文本输入第三方检索/AI或提供API给外部服务是否另需许可？\n\n我们理解网页版权说明不等于针对具体用途的许可书，也不会在收到正式答复前声称已清权。\n\n此致\n[经核验的发送人姓名]\n[机构/个人、地址、邮箱、电话]\n[若实际发送，填日期]"
+    },
+    {
+      "id": "MSG-EXPERT-T1-PALI-ZH",
+      "audience": "南传／巴利文语文学与注疏研究专家",
+      "language": "zh-Hans",
+      "delivery_route": "由用户选择并核验专家当前官方联系方式；本包未发送",
+      "status": "draft_not_sent",
+      "subject": "【拟邀函·未发送】南传巴利佛教学习材料限定范围独立审阅",
+      "body": "[专家姓名]教授／长老您好：\n\n我是[经核验的邀请人姓名]，代表[机构或明确说明的个人项目]。我们正在做南传巴利佛教入门至中级学习材料的作者侧准备，[不使用任何机构名义为该材料背书]。在公开发布前，我们希望对四圣谛、缘起、八正道、五蕴、业与无我以及经／注／现代解释的分层做限定范围的独立审阅。\n\n想请教您是否愿意承接，或是否方便推荐更合适的审稿人：\n- 审阅范围：[选择T1-L1、T1-L2、T1-L3中的一个或多个；每个所选模块各附8题，写明模块ID、题号与原题版本哈希；不把多模块说成总8题]。\n- 交付：对现有草稿或候选大纲逐题书面意见，标明版本/页码/引文，区分可保留、须更正、无法判断；说明阿含／尼柯耶、经注论藏与现代学术转译层次。\n- 时间：[起止日期]；形式：[书面为主/一次线上讨论可提议]。\n- 报酬：[拟酬金或请提供您的费率]；[是否有可承担付款的机构/合同流程]；[税费由何方承担]。\n- 独立性与利益冲突：请披露宗派、机构、商业关系及是否方便具名。\n- 同意边界：我们会另请确认是否可在不误称背书的前提下致谢；未同意不公开姓名，不接受匿名冒签。\n\n我们不会要求您确认自己未审的模块，也不会把回复用于宗教医疗、修行效果保证或商业宣传。如您不感兴趣，无须说明理由。\n\n谢谢您考虑。\n[经核验的发件身份、联系方式、日期]",
+      "question_set_modules": [
+        "T1-L1",
+        "T1-L2",
+        "T1-L3"
+      ],
+      "question_set_note": "仅附收件人同意且在其专长内的模块；每个所选模块各8题，列明模块ID、逐题编号、原题版本哈希；不可把多模块合并成笼统的“附件8题”，T4-L3仅为候选范围而非新增问题集。"
+    },
+    {
+      "id": "MSG-EXPERT-T2-HAN-ZH",
+      "audience": "汉传天台／华严及汉文佛教文献学专家",
+      "language": "zh-Hans",
+      "delivery_route": "由用户选择并核验专家当前官方联系方式；本包未发送",
+      "status": "draft_not_sent",
+      "subject": "【拟邀函·未发送】汉传天台／华严注疏与有限比较课程的独立审阅",
+      "body": "[专家姓名]教授您好：\n\n我是[经核验的邀请人姓名]，代表[机构或明确说明的个人项目]，正在准备[内部限定探究性审阅／不收费的试教范围与权利及伦理审核后试点]。想请教您是否愿意或有时间担任独立审阅人，并先确认专长范围。\n\n目前重点不在泛论『空』，而是核对以下文本层次：明代因缘生起组传法的《般若心经正眼》X0549（不可误署智顗）、法藏《般若波罗蜜多心经略疏》T1712（法藏为疏作者，其中转引智顗一心三观；勿误认为智顗作该疏，也勿把所引义理直接当作法藏自创或华严自宗定论）、青目释《中论》T1564、吉藏《中观论疏》T1824（三论学者，非天台/华严），以及南传SN12.15若作比较时的界限。\n\n请问：\n- 您的专长是否覆盖[选择具体文本/课程]？若不覆盖，是否可只审其中一部分或推荐他人分别审？\n- 可否就[附件中您同意审阅的每个模块各8题；写明模块ID、题号与版本哈希；未选模块不附]给逐题、具版本定位的书面意见，指出归宗、配句、异文和过度概括的问题？\n- 是否同意在最终审定前审阅我们的修订回应和剩余分歧？\n- 拟酬金/费率与时间为何？是否需要合同/发票？请披露宗派、机构、翻译项目商业关系及其他可能影响独立性的关系。\n- 我们是否可在写明范围且非背书的条件下致谢或公开引语？未获同意的信息不会公开。\n\n本信是征询，不是预约或承诺。即使您无法承接，我们也不会把沉默写为同意。谢谢。\n[经核验的身份、联系方式、日期]",
+      "question_set_modules": [
+        "T2-L1",
+        "T2-L2",
+        "T2-L3"
+      ],
+      "question_set_note": "仅附收件人同意且在其专长内的模块；每个所选模块各8题，列明模块ID、逐题编号、原题版本哈希；不可把多模块合并成笼统的“附件8题”，T4-L3仅为候选范围而非新增问题集。"
+    },
+    {
+      "id": "MSG-EXPERT-T3-TIBETAN-ZH",
+      "audience": "藏文语文学、藏传佛教思想史与具传承资格的审阅人（可分别约请）",
+      "language": "zh-Hans",
+      "delivery_route": "由用户选择并核验专家当前官方联系方式；涉及T3-L3传承资格须另行确认，本包未发送",
+      "status": "draft_not_sent",
+      "subject": "【拟邀函·未发送】藏文学习材料候选范围、限制与传承资格审阅",
+      "body": "[专家姓名／称谓]您好：\n\n我是[经核验的邀请人姓名]，代表[机构或明确说明的个人项目]。我们正在做藏传佛教相关学习材料的来源和教学边界准备，尚未编写高级实修课程，也尚未确定任何专家背书。\n\n希望您先审查候选方向：\n- T3-L2：84000的Toh 210《稻秆经》固定TEI作为中级阅读候选；区分经、印度注释、编辑者英译和未来教学改写。\n- T3-L3：KVP公开PDF B444《The Light of Definitive Meaning》为19世纪Jamyang Khyentse Wangpo所著候选，含大圆满／宁玛术语、修行附录。我们关切该文本是否适合自修、何种先备、哪位作者/传承背景的教师有资格作审阅，以及应否仅限闭门或直接排除。\n- 可另参考既有X0549/T1712及中观候选，但不将其等同藏传宗义。\n\n请告知：(1) 您的学术与传承背景中，哪些范围可实际判断；哪些须由特定传承教师另行审？(2) 是否愿意审[选择 T3-L2 和/或 T3-L3；每个所选模块各8题并写明题号、原题版本哈希；B444候选范围问题不冒充新增课程题]并以版本定位逐题书面反馈，明确保留、纠正、拒绝与担忧？(3) 鉴于宗派、传承、灌顶／上师瑜伽及心理健康风险，哪些内容绝不适合公开自学，安全转介和闭门规则应如何设？(4) 费率、时间、COI、是否具名与可公开致谢。\n\n我们不把学术教授视为自动具有传法资格，也不把具格教师的审阅视为学术史定论；可能需要分别聘任并保留分歧。若您不承接，请无须解释，谢谢。\n[经核验的身份、联系方式、日期]",
+      "question_set_modules": [
+        "T3-L2",
+        "T3-L3"
+      ],
+      "question_set_note": "仅附收件人同意且在其专长内的模块；每个所选模块各8题，列明模块ID、逐题编号、原题版本哈希；不可把多模块合并成笼统的“附件8题”，T4-L3仅为候选范围而非新增问题集。"
+    },
+    {
+      "id": "MSG-EXPERT-T4-COMPARE-ZH",
+      "audience": "跨传统中观／比较宗教学及文本教学目标专家（不含心理测量效度认证）",
+      "language": "zh-Hans",
+      "delivery_route": "由用户选择并核验专家当前官方联系方式；本包未发送",
+      "status": "draft_not_sent",
+      "subject": "[Draft] Cross-tradition dependent-arising/emptiness teaching scope and observable learning aims",
+      "body": "[专家姓名]教授您好：\n\n我是[经核验的邀请人姓名]，代表[机构或明确说明的个人项目]。我们在准备有限的佛教学习材料本地审阅，想邀请您判断下列范围是否在学术上可成立，而不是要求形成某一宗派统一答案。\n\n- T4-L1／L2为已有草稿的历史哲学与问题探究单元，需审代表性、概念差异、论证与偏见；T4-L3尚未写成课程，只是候选范围。\n- 候选材料：南传SN12.15；《中论》与青目释T1564；候选Toh210（84000英译）；B444（19世纪宁玛大圆满注释，非古印度论）；既有X0549（晚出因缘生起组天台注）和T1712（法藏华严疏，转引智顗）。T1564与T1824《中观论疏》不能互作同一文献。\n- 希望您审：比较主题如何限定，哪些近似文句不宜并列，翻译和宗派预设如何标明，哪些文本需更专门学者而非您一人包办；并就文本教学可观察目标提出内容教学建议，指出何种表现可反映解释或论证，而非宗派赞许、语言流畅或宗教阶位。本次只邀请您审文本与比较教学内容；这不是心理测量效度认证，rubric的心理测量效度须另行约聘合格教育测量专家独立完成。超出专长之处请明确不回答。\n\n可否告知是否愿意在[仅选择您专长的 T4-L1 或 T4-L2；每个所选模块各附8题并写明题号、版本哈希。T4-L3仅为候选范围，不冒充新增8题成稿]内书面审阅，逐项标记可判断/无法判断及保留意见；如需另聘南传或具格教师，是否推荐；您的费率、时间、利益冲突、署名与可公开致谢范围？感谢。\n[经核验的身份、联系方式、日期]",
+      "question_set_modules": [
+        "T4-L1",
+        "T4-L2"
+      ],
+      "question_set_note": "仅附收件人同意且在其专长内的模块；每个所选模块各8题，列明模块ID、逐题编号、原题版本哈希；不可把多模块合并成笼统的“附件8题”，T4-L3仅为候选范围而非新增问题集。"
+    },
+    {
+      "id": "MSG-GOVERNANCE-ETHICS-SCOPE-ZH",
+      "audience": "潜在伦理/IRB/隐私与法务责任方（仅作范围咨询草稿）",
+      "language": "zh-Hans",
+      "delivery_route": "用户先确定法域、机构及拟从事活动，再核验其官方入口；本包未代发、未申请",
+      "status": "draft_not_sent",
+      "subject": "【范围咨询草案·未申请未发送】佛教学习材料内部审阅与未来的研究评价活动",
+      "body": "[伦理办公室/隐私/法务负责人]您好：\n\n我是[经核验的申请人姓名]，所属[机构/独立项目说明]，拟在[司法辖区]开展[明确活动：仅内部审阅／未来真实成人学习与评分]。目前[尚未招募、未收集真实学习者数据／已有何数据]。\n\n请先协助判定活动性质及所需审查：\n1. 内部专家和律师审阅历史佛教文本、不接触学习者，是否属人类受试研究或需利益冲突/保密声明？\n2. 未来成人自学者试用、情绪/宗教体验问卷、学习前后比较及人工语义评分，需哪种知情同意、伦理提交或豁免？\n3. 宗教/心理健康数据、退出和删除、匿名化与人工评分保存各需何措施；是否可能涉及未成年人/强制参加？\n4. 第三方学习平台、视频会议、AI/云供应商的DPA、跨境和AI培训风险如何评估？\n5. 如需正式申请，请告知入口、表格/初始资料清单、时限与费用；我们不会把此咨询写成批准或豁免。\n\n本邮件只是范围询问草稿，待发送人确认；当前未有真实用户活动。\n[经核验的身份、联系方式、日期]"
+    },
+    {
+      "id": "MSG-EVIDENCE-RECEIPT-FOLLOWUP-ZH",
+      "audience": "已实际提交外部材料并需要补充原件、授权范围或可核验信息的责任方",
+      "language": "zh-Hans",
+      "delivery_route": "仅在用户已实际收到外部材料后，由有权证据保管人核验回执/发件人再回复；本包未收到材料、未发送",
+      "status": "draft_not_sent",
+      "subject": "【收件确认与补充请求草案·未发送】请补充可核验原件、权限范围与适用范围说明",
+      "body": "[责任方姓名／角色]您好：\n\n感谢您于[日期]通过[渠道]就[事项编号]提交[文件/回复摘要]。我们目前仅登记为[材料已收到，尚待核验／范围不足待补充]，不把它自动视为[项目清权、专家签署、伦理批准或验收通过]。\n\n为便于由[证据保管人角色]核验，请补充：\n1. 与原件一致的完整文件及可核验签名/发件身份，以及[日期、版本、页码/条款号]。\n2. 您的权限基础；若您仅能转交，请告知有权答复的机构/人员与正式渠道。\n3. 明确适用对象、地域、期限、用途（内部审阅／公开免费／未来收费）、是否允许改写/翻译/再许可、署名和撤回条件。\n4. 若这是专家意见：请确认审阅的[草稿版本与逐题编号]，哪些为保留、纠正、拒绝或无法判断，以及是否同意具名/匿名引用。\n5. 若这是伦理/法务/安全意见：请说明作出者是个人还是有权委员会/责任部门、所依据的法域与活动范围、是批准、豁免还是仅非正式范围意见。\n\n若前述信息不属贵方权限，请直接说明或转交，无须勉强答复。我们不会把本邮件或任何草稿当作真实批准。\n[经核验的发件身份、联系方式、日期]"
+    }
+  ]
+}

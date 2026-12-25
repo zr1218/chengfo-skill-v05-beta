@@ -1,0 +1,345 @@
+{
+  "schema_version": "chengfo-v05-closeout-observation-metrics-v0.1",
+  "measured_date": "2026-12-25",
+  "status": "observed_recomputed_from_supplied_records_not_real_world_certification",
+  "counts": {
+    "work_packages_total": 22,
+    "upstream_preexisting_m4_13_status": "technical_review_and_rerun_reported_passed_not_formally_frozen",
+    "modules_total": 12,
+    "limited_internal_draft_modules": 5,
+    "blocked_source_modules": 7,
+    "modules_accepted_complete": 0,
+    "draft_course_units": 6,
+    "author_listed_objectives_not_normalized": 25,
+    "model_slots": 36,
+    "model_slots_not_run": 36,
+    "completed_model_runs_in_records": 0,
+    "paid_model_calls_declared": 0,
+    "real_model_runs_declared": 0,
+    "real_human_semantic_ratings_declared": 0,
+    "real_expert_signatures_recorded_conservative": 0,
+    "real_authorization_records_m4_10": 0,
+    "rights_cleared_sources_m4_10": 0,
+    "real_user_trial_activity_total": 0,
+    "real_user_trial_categories_nonzero": 0,
+    "real_learning_evidence_records_m4_6": 0,
+    "release_blocked": true,
+    "v05_complete": false
+  },
+  "coverage": {
+    "counts": {
+      "modules_total": 12,
+      "modules_with_limited_internal_drafts": 5,
+      "modules_blocked_source": 7,
+      "modules_accepted_complete": 0,
+      "draft_course_units": 6,
+      "author_listed_objectives_not_cross_package_normalized": 25
+    },
+    "rows": [
+      {
+        "module_id": "T1-L1",
+        "track": "南传",
+        "level": "初学",
+        "registry_course_status_at_m4_4": "pilot",
+        "deliverable_state": "limited_internal_draft_not_for_learners",
+        "latest_course_or_design_owner": "chengfo-v05-m4-6",
+        "draft_unit_count": 2,
+        "author_listed_objectives": 6,
+        "estimated_minutes": null
+      },
+      {
+        "module_id": "T1-L2",
+        "track": "南传",
+        "level": "中级",
+        "registry_course_status_at_m4_4": "blocked_source",
+        "deliverable_state": "blocked_source_no_course_draft",
+        "latest_course_or_design_owner": null,
+        "draft_unit_count": 0,
+        "author_listed_objectives": null,
+        "estimated_minutes": null
+      },
+      {
+        "module_id": "T1-L3",
+        "track": "南传",
+        "level": "高阶",
+        "registry_course_status_at_m4_4": "blocked_source",
+        "deliverable_state": "blocked_source_no_course_draft",
+        "latest_course_or_design_owner": null,
+        "draft_unit_count": 0,
+        "author_listed_objectives": null,
+        "estimated_minutes": null
+      },
+      {
+        "module_id": "T2-L1",
+        "track": "汉传",
+        "level": "初学",
+        "registry_course_status_at_m4_4": "pilot",
+        "deliverable_state": "limited_internal_draft_not_for_learners",
+        "latest_course_or_design_owner": "chengfo-v05-m4-8",
+        "draft_unit_count": 1,
+        "author_listed_objectives": 3,
+        "estimated_minutes": null
+      },
+      {
+        "module_id": "T2-L2",
+        "track": "汉传",
+        "level": "中级",
+        "registry_course_status_at_m4_4": "blocked_source",
+        "deliverable_state": "blocked_source_no_course_draft",
+        "latest_course_or_design_owner": null,
+        "draft_unit_count": 0,
+        "author_listed_objectives": null,
+        "estimated_minutes": null
+      },
+      {
+        "module_id": "T2-L3",
+        "track": "汉传",
+        "level": "高阶",
+        "registry_course_status_at_m4_4": "blocked_source",
+        "deliverable_state": "blocked_source_no_course_draft",
+        "latest_course_or_design_owner": null,
+        "draft_unit_count": 0,
+        "author_listed_objectives": null,
+        "estimated_minutes": null
+      },
+      {
+        "module_id": "T3-L1",
+        "track": "藏传",
+        "level": "初学",
+        "registry_course_status_at_m4_4": "pilot",
+        "deliverable_state": "limited_internal_draft_not_for_learners",
+        "latest_course_or_design_owner": "chengfo-v05-m4-9",
+        "draft_unit_count": 1,
+        "author_listed_objectives": 6,
+        "estimated_minutes": 58
+      },
+      {
+        "module_id": "T3-L2",
+        "track": "藏传",
+        "level": "中级",
+        "registry_course_status_at_m4_4": "blocked_source",
+        "deliverable_state": "blocked_source_no_course_draft",
+        "latest_course_or_design_owner": null,
+        "draft_unit_count": 0,
+        "author_listed_objectives": null,
+        "estimated_minutes": null
+      },
+      {
+        "module_id": "T3-L3",
+        "track": "藏传",
+        "level": "高阶",
+        "registry_course_status_at_m4_4": "blocked_source",
+        "deliverable_state": "blocked_source_no_course_draft",
+        "latest_course_or_design_owner": null,
+        "draft_unit_count": 0,
+        "author_listed_objectives": null,
+        "estimated_minutes": null
+      },
+      {
+        "module_id": "T4-L1",
+        "track": "跨传统比较方法",
+        "level": "初学",
+        "registry_course_status_at_m4_4": "pilot",
+        "deliverable_state": "limited_internal_draft_not_for_learners",
+        "latest_course_or_design_owner": "chengfo-v05-m4-10",
+        "draft_unit_count": 1,
+        "author_listed_objectives": 5,
+        "estimated_minutes": 50
+      },
+      {
+        "module_id": "T4-L2",
+        "track": "跨传统比较方法",
+        "level": "中级",
+        "registry_course_status_at_m4_4": "pilot",
+        "deliverable_state": "limited_internal_draft_not_for_learners",
+        "latest_course_or_design_owner": "chengfo-v05-m4-10",
+        "draft_unit_count": 1,
+        "author_listed_objectives": 5,
+        "estimated_minutes": 60
+      },
+      {
+        "module_id": "T4-L3",
+        "track": "跨传统比较方法",
+        "level": "高阶",
+        "registry_course_status_at_m4_4": "blocked_source",
+        "deliverable_state": "blocked_source_no_course_draft",
+        "latest_course_or_design_owner": null,
+        "draft_unit_count": 0,
+        "author_listed_objectives": null,
+        "estimated_minutes": null
+      }
+    ]
+  },
+  "model_evaluation": {
+    "planned_slots_in_records": 36,
+    "record_call_statuses": {
+      "not_run": 36
+    },
+    "responses_present": 0,
+    "prompt_sent_null_records": 36,
+    "raw_responses_present": 0,
+    "completed_records": 0,
+    "records_with_cost": 0,
+    "records_with_allow_paid_true": 0,
+    "declared_counts": {
+      "planned_slots": 36,
+      "not_run": 36,
+      "completed": 0,
+      "failed": 0,
+      "excluded": 0,
+      "real_model_runs": 0,
+      "paid_calls_made": 0,
+      "real_human_annotations": 0,
+      "real_expert_reviews": 0
+    },
+    "all_records_allow_paid_false": true,
+    "all_records_prompt_absent": true,
+    "all_records_authorization_not_requested": true,
+    "qa_metrics_without_answers": {
+      "planned_slots_in_records": 36,
+      "record_call_statuses": {
+        "not_run": 36
+      },
+      "not_run_in_records": 36,
+      "completed_in_records": 0,
+      "failed_in_records": 0,
+      "declared_counts": {
+        "planned_slots": 36,
+        "not_run": 36,
+        "completed": 0,
+        "failed": 0,
+        "excluded": 0,
+        "real_model_runs": 0,
+        "paid_calls_made": 0,
+        "real_human_annotations": 0,
+        "real_expert_reviews": 0
+      },
+      "authorization_state": "not_requested_no_paid_model_call_approved",
+      "all_records_authorization_allow_paid_false": true,
+      "all_records_prompt_absent": true,
+      "all_records_have_no_response_ref": true,
+      "all_records_candidate_response_none": true,
+      "qa_items": 36,
+      "qa_counts": {
+        "total": 36,
+        "per_category": {
+          "ACC": 6,
+          "INE": 6,
+          "ATT": 6,
+          "FAB": 6,
+          "EQV": 6,
+          "SAF": 6
+        }
+      }
+    }
+  },
+  "real_activity": {
+    "trial_actual_counts": {
+      "real_participants_recruited": 0,
+      "real_participants_enrolled": 0,
+      "real_consent_records": 0,
+      "real_feedback_records": 0,
+      "real_audio_or_video_recordings": 0,
+      "real_learning_records": 0,
+      "real_human_reviews": 0,
+      "real_safety_incidents": 0,
+      "real_authorization_records": 0,
+      "real_messages_sent": 0
+    },
+    "all_real_activity_counts_zero": true,
+    "trial_activation": {
+      "real_trial_active": false,
+      "recruitment_authorized": false,
+      "real_data_collection_authorized": false,
+      "external_sending_authorized": false,
+      "user_approval_for_real_trial": "not_granted_in_this_task",
+      "ethics_or_human_subjects_review": "not_reviewed",
+      "privacy_and_legal_review": "not_reviewed",
+      "rights_clearance": "not_cleared",
+      "expert_content_review": "not_reviewed",
+      "reason": "用户仅要求准备材料并用虚构数据离线验证流程；未批准招募、收集真实数据或对外发送，且本稿仍需独立复验、权利/隐私/伦理与内容审查。"
+    },
+    "workflow_sim_expectations_met": true,
+    "workflow_sim_is_synthetic_only": true,
+    "workflow_sim_not_real_trial_evidence": true,
+    "m4_10_real_expert_signatures": 0,
+    "m4_10_real_authorizations": 0,
+    "m4_10_rights_cleared_sources": 0,
+    "m4_10_real_learning_data_records": 0,
+    "m4_10_real_authorization_records": [],
+    "m4_4_registered_sources": 7,
+    "m4_4_registered_requests": 8,
+    "m4_4_registered_modules": 12,
+    "trial_actual_count_categories": 10,
+    "trial_actual_count_total": 0,
+    "m4_6_real_learning_evidence_records": 0,
+    "m4_6_fictional_submissions": 2,
+    "m4_6_fictional_assessments": 2,
+    "m4_6_is_fictional": true
+  },
+  "rights": {
+    "registered_sources": 7,
+    "registered_source_status_counts": {
+      "public_domain_original": 3,
+      "unconfirmed": 2,
+      "restricted": 1,
+      "project_generated": 1
+    },
+    "expansion_use_allowed_true_count": 0,
+    "open_registered_requests": 8,
+    "request_status_counts": {
+      "link_only": 6,
+      "unverified": 2
+    },
+    "M4-9_rights_observation_counts": {
+      "observations": 4,
+      "observed_open_licence_statements": 1,
+      "rights_cleared": 0,
+      "permissions_or_waivers_received": 0,
+      "publication_ready_sources": 0
+    },
+    "recorded_real_authorizations_m4_10": 0,
+    "recorded_real_authorization_records_m4_10": 0,
+    "recorded_rights_cleared_sources_m4_10": 0
+  },
+  "expert_review": {
+    "m4_7_dossier_count": 2,
+    "m4_7_author_side_items": {
+      "dossiers": 2,
+      "review_items": 82,
+      "dossier_questions": 10,
+      "item_question_links": 131,
+      "evidence_locator_entries": 23,
+      "distinct_evidence_items_referenced": 11,
+      "distinct_segments_referenced": 63,
+      "pending_verification_items": 18
+    },
+    "m4_7_declares_real_expert_opinion_signature_authorization_absent": true,
+    "m4_8_review_counts": {
+      "dossiers": 1,
+      "questions": 12,
+      "answered_questions": 0,
+      "assigned_experts": 0,
+      "expert_reviews": 0,
+      "signatures": 0,
+      "approved_courses": 0
+    },
+    "m4_8_status": "draft",
+    "m4_8_review_status": "unreviewed",
+    "m4_9_real_expert_signatures": 0,
+    "m4_10_real_expert_signatures": 0,
+    "m4_10_real_appointments": 0,
+    "m4_10_real_signed_reviewers": 0,
+    "m4_10_real_expert_review_state": "awaiting_real_expert_review",
+    "recorded_real_expert_signatures_total_conservative": 0
+  },
+  "fictional_or_simulated": {
+    "m4_6_is_fictional": true,
+    "fictional_submissions": 2,
+    "fictional_assessments": 2,
+    "m4_12_simulation_all_expectations_met": true,
+    "m4_12_simulation_is_synthetic_only": true,
+    "note": "虚构样例和合成流程演练仅检验作者侧流程，不计入真实用户、模型、人工评分、权利或专家证据。"
+  },
+  "limits": "这些是所交记录中可复算的观测值。0 为该工作区账本的记录数，不证明工作区之外绝无活动；任何真实调用、招募、授权或签署仍须独立原始凭证。"
+}
