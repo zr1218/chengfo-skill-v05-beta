@@ -1,8 +1,15 @@
-# 成佛 Skill V0.5｜作者侧本地补齐 + GitHub 免费公开实验版
+# 成佛 Skill V0.5｜作者侧本地补齐 + GitHub 免费公开实验版（已发布）
 
-日期：2026-12-25。**作者可完成的本地材料已经补齐；这是项目所有者授权的免费公开实验测试版，可进入 GitHub 上传步骤。**
+日期：2026-12-25。**作者可完成的本地材料已经补齐；项目所有者授权的免费公开实验版已实际上线，本页随仓库主分支维护。**
 
 > **请分清两个状态。** （1）**公开实验版**：作者教学稿、练习和来源边界材料已收齐，供社区免费试读、指出误读、报告问题和提出修订建议；不需要先取得专家预签、项目清权或真实用户数据。（2）**正式 V0.5 课程标准**：仍未通过专家审阅、权利清证、真实模型/人工评测和真实用户验证，`release_decision=blocked`、`v05_complete=false`、`release_authorized=false`、验收完成 0、正式冻结未授予。本实验版不把作者稿宣称为专业审定教材、正式课程标准、心理治疗或效果证明。
+
+## 实际发布与反馈入口
+
+- **公开仓库：** <https://github.com/zr1218/chengfo-skill-v05-beta>（公开；Issues 与 Discussions 已启用）。
+- **预发布页：** <https://github.com/zr1218/chengfo-skill-v05-beta/releases/tag/v0.5.0-beta.1> 是首个已封存资产，ZIP **1,001,009 字节、135 个成员**，SHA-256 `646e39ad5e23b55a3d8c866e4666585dbf750534896eab5fbb8cbaef726b50f4`；从公开下载地址取回后的哈希与本地一致。
+- **本页更新：** 仓库主分支上的发布实况与入口修正作为后续维护提交保存，不移动 `v0.5.0-beta.1` 标签，也不改写其冻结资产。新版本资产见 Releases；每个发布附件的 SHA-256 以该页说明和包外报告为准。
+- **反馈：** 可在 [Issues](https://github.com/zr1218/chengfo-skill-v05-beta/issues) 报告具体错误或提出修订，在 [Discussions](https://github.com/zr1218/chengfo-skill-v05-beta/discussions) 讨论开放问题。提交前先读试读者指南；不要公开个人健康资料、未成年人信息、联系方式或未获同意的截图。真实反馈只有实际收到并保留原始记录后才计入。
 
 ## 当前可核读数
 
@@ -17,12 +24,12 @@
 
 机器读数以 `data/public-beta-readiness.json`、`data/local-completion-summary.json`、`data/local-completion-module-review.json` 和 `data/package-summary.json` 为准。它们是作者侧离线结构检查，不是独立专家或法律意见。
 
-## 试读与可做的事（本地已完成）
+## 试读与可做的事
 
 - **读者：** 先在 [GitHub 试读者指南](docs/GITHUB-BETA-TESTER-GUIDE.md) 看阅读安全和反馈边界，再从 [模块补齐索引](docs/local-completion/COURSE-EXPANSION-INDEX.md) 与本目录 `docs/local-completion/modules/` 进入 9 个模块；3 个简报在 `docs/local-completion/source-gaps/`，它们不是课程。
 - **教师/陪伴者（概念与边界草案）：** [教师与评价指南](docs/local-completion/TEACHER-ASSESSMENT-GUIDE.md) 只供理解作者稿的形成性用法，不提供资质、临床能力或真实课堂授权。
 - **真实专家、权利人、独立评测者或学习者如日后自愿参与：** [集中外部材料](docs/external-preparation/CENTRAL-EXTERNAL-CHECKLIST.md) 与 [真人最终收尾总清单](docs/local-completion/REAL-PERSON-FINAL-HANDOFF.md) 提供可选的质量改进/证据路径。它们不再是此次实验版的上传前置。实际联系、授权、签署、评分、招募尚未发生，不能写成已有。
-- **项目所有者：** 按 [公开实验版发布步骤](PUBLIC-BETA-RELEASE.md) 自己创建 GitHub 仓库、上传并选择是否启用 Issues/Discussions；完成后把仓库 URL、版本/提交和收到的反馈另行留痕。离线构建不会推送或联系任何人。
+- **项目所有者与后续维护者：** [公开实验版发布步骤](PUBLIC-BETA-RELEASE.md) 保留为发布审计记录；其中“创建仓库、首次上传”的历史步骤已经由项目所有者授权在本会话实际完成。后续发布使用新的预发布标签并保留旧标签与资产，不覆盖首个冻结版。收到的真实反馈另按日期、版本和原件留痕。
 
 ## 统一入口
 

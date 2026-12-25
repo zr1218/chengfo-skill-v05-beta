@@ -50,8 +50,8 @@
     "ok": true,
     "issues": [],
     "checked_files": 130,
-    "entries_sha256": "9cc37ca8ef260a83db3c074bacbff97533323da097d2adafb7f86c3ca732989a",
-    "manifest_sha256": "1516c82bcb6f4f0beb644e1609db9b5dcb552982bfd92149e62cb56558a3e3fc"
+    "entries_sha256": "7ec413bedb30b1a950d9355e9e62bcb67078ee0b0974a46e9aa87dc4a383ebb2",
+    "manifest_sha256": "c728ee0dea524bcedfd0dd9f2c6ba66b8e4d6380d5f7ca7918959ad61cf7b68a"
   },
   "public_beta_ready": true,
   "public_beta_decision": "ready_for_owner_github_upload",

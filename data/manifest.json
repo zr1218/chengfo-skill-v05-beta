@@ -13,18 +13,18 @@
     "archive and extracted copies"
   ],
   "file_count": 130,
-  "total_bytes": 3251559,
-  "entries_sha256": "9cc37ca8ef260a83db3c074bacbff97533323da097d2adafb7f86c3ca732989a",
+  "total_bytes": 3254125,
+  "entries_sha256": "7ec413bedb30b1a950d9355e9e62bcb67078ee0b0974a46e9aa87dc4a383ebb2",
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 8697,
-      "sha256": "a8892c787ae1c3433a6462932492b09cbf6f3f566a9e6848a0701829f96604c9"
+      "bytes": 10000,
+      "sha256": "e9be91536a50eaca9f681539bed6dd97345bdeb00b5d3b7ca706c72a02229eca"
     },
     {
       "path": "README.md",
-      "bytes": 6288,
-      "sha256": "02237a97f87ffdd1dcdb05ee9cf622493827aecd7c5f4cf1de6853d018199606"
+      "bytes": 7551,
+      "sha256": "781052c02167fd5899133b1dee3380aa3ea226f87d85fdb10246c3ae0f9b64c6"
     },
     {
       "path": "chengfo.py",
